@@ -88,8 +88,8 @@ header nav a{text-decoration:none;opacity:.85} header nav a:hover{opacity:1;colo
 .path-label{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--stone);margin-bottom:14px}
 .tile-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .tile{position:relative;aspect-ratio:3/3.6;overflow:hidden;border-radius:6px;text-decoration:none;color:var(--cream);display:block}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1) sepia(.28) hue-rotate(-12deg) saturate(1.1) brightness(.86) contrast(1.06);transition:filter .7s var(--ease),transform .9s var(--ease)}
-.tile:hover img,.tile:focus-visible img{filter:none;transform:scale(1.05)}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.14) brightness(.9) contrast(1.05);transition:filter .7s var(--ease),transform .9s var(--ease)}
+.tile:hover img,.tile:focus-visible img{filter:saturate(1.22) brightness(.96) contrast(1.05);transform:scale(1.05)}
 .tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,12,.08),rgba(20,16,12,.72))}
 .tile .t-body{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:20px}
 .tile .t-body h3{font-size:26px;margin-bottom:6px}
