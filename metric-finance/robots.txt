@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaspal000.github.io/metric-finance/sitemap.xml
