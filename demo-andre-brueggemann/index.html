@@ -83,6 +83,17 @@
   nav.main a.cta{color:var(--paper);background:var(--oxblood);padding:9px 18px;border-radius:2px;border:0}
   nav.main a.cta:hover{background:var(--oxblood-deep);color:var(--paper)}
 
+  /* ============ MASTHEAD — compact on phones (fix 2026-12-03: header too thick on mobile) ============ */
+  @media(max-width:760px){
+    .mast .nameplate{padding:14px var(--pad) 10px}
+    .mast .nameplate .np-over{font-size:10px;letter-spacing:.34em;margin-bottom:5px}
+    .mast .nameplate h1{font-size:31px}
+    .mast .nameplate .np-sub{margin-top:5px;font-size:11px;letter-spacing:.18em}
+    nav.main .wrap{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding-top:9px;padding-bottom:9px;gap:20px}
+    nav.main .wrap::-webkit-scrollbar{display:none}
+    nav.main a{flex-shrink:0;white-space:nowrap}
+  }
+
   /* ============ HERO ============ */
   .hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:var(--paper);padding:0;overflow:hidden;background:var(--dark)}
   .hero .plates{position:absolute;inset:0}
