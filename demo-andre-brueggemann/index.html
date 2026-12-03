@@ -27,7 +27,7 @@
     --pad:clamp(20px,5vw,76px);
   }
   *{margin:0;padding:0;box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;overflow-anchor:none}
   body{font-family:var(--sans);background:var(--paper);color:var(--ink);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
   ::selection{background:var(--oxblood);color:var(--paper)}
   :focus-visible{outline:2px solid var(--oxblood);outline-offset:3px}
@@ -599,11 +599,15 @@
 <script>
 (function(){
   "use strict";
-  /* ---------- Always start at the top (fix 2026-12-03: browser scroll restoration landed reopened tabs mid-page) ---------- */
-  function toTop(){ window.scrollTo(0,0); }
+  /* ---------- Always start at the top (fix 2026-12-03 v2: a restored tab carries a #fragment and Chrome re-anchors to it as layout settles, beating a single load-time scroll — so strip the fragment, kill scroll anchoring (CSS), and re-assert top through the settle window; first user touch releases the lock) ---------- */
+  if(location.hash){ try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){} }
+  var topLock=true;
+  function toTop(){ if(topLock) window.scrollTo({top:0,left:0,behavior:"instant"}); }
+  function releaseTop(){ topLock=false; }
+  ["touchstart","wheel","pointerdown","keydown"].forEach(function(ev){ window.addEventListener(ev, releaseTop, {passive:true, once:true}); });
   toTop();
-  window.addEventListener("load", toTop);
-  window.addEventListener("pageshow", function(e){ if(e.persisted) toTop(); });
+  window.addEventListener("load", function(){ toTop(); setTimeout(toTop,300); setTimeout(toTop,800); setTimeout(toTop,1600); });
+  window.addEventListener("pageshow", function(e){ if(e.persisted){ topLock=true; toTop(); } });
   /* ---------- Loader ---------- */
   var loader=document.getElementById("loader");
   function hideLoader(){ if(!loader) return; loader.classList.add("done"); try{sessionStorage.setItem("ab-seen","1")}catch(e){} }
