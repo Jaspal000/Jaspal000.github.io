@@ -445,8 +445,26 @@ html{scroll-behavior:auto}
 </section>
 
 <footer>
-<p class="fb">مجمع عيادات الملز الطبي</p>
-<p>الرياض — حي الملز — شارع مصعب بن عمير · <span class="num">011 4771515</span> · خدمات المرضى <span class="num">0543132676</span></p>
+<div class="fgrid">
+<div class="fbrand">
+<span class="fmark"><svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><path d="M32 4C18 14 10 22 10 34v26h44V34C54 22 46 14 32 4Z" stroke="#b98a3e" stroke-width="3"/><path d="M32 22v20M22 32h20" stroke="#f4ead9" stroke-width="5" stroke-linecap="round"/></svg></span>
+<div><p class="fb">مجمع عيادات الملز الطبي</p>
+<p>الرياض — حي الملز — شارع مصعب بن عمير</p></div>
+</div>
+<div class="fcol">
+<h4>أقسام المجمع</h4>
+<a href="#departments">الأقسام الطبية</a>
+<a href="#about">عن المجمع</a>
+<a href="#booking">حجز موعد</a>
+<a href="#visit">ساعات العمل والموقع</a>
+<a href="#faq">أسئلة شائعة</a>
+</div>
+<div class="fcol">
+<h4>تواصل معنا</h4>
+<a href="tel:+966114771515">الهاتف الرئيسي <span class="num">011 4771515</span></a>
+<a href="tel:+966543132676">خدمات المرضى <span class="num">0543132676</span></a>
+</div>
+</div>
 <p class="disc">إفصاح: هذه صفحة تجريبية أُعدّت لعرض تصميم موقع إلكتروني مقترح للمجمع، والصور المعروضة صور توضيحية للتصميم وليست صوراً فعلية من داخل المجمع. نموذج الحجز تجريبي ولا يرسل البيانات حالياً؛ للحجز الفعلي اتصل بالمجمع على الأرقام أعلاه.</p>
 </footer>
 </main>
@@ -590,7 +608,42 @@ document.getElementById('again').onclick=function(){sel.day=null;sel.time=null;d
 </script>
 
 <style>
-/* fixpass 2026-12-12 — nav badge clear space, hours/footer polish */
+/* uniformity 2026-12-12 — uniform tiles, flagship header/footer (supersedes fixpass block) */
+/* department tiles: identical structure, link pinned to same bottom line */
+.tile{display:flex;flex-direction:column}
+.tile .ph{flex:none}
+.tile .tx{display:flex;flex-direction:column;flex:1}
+.tile p{flex:1}
+.tile a{margin-top:12px}
+/* dept chips: equal heights, same anchor */
+.deptgrid div{height:100%;min-height:56px}
+/* trust stats: same anchor */
+.trust div{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}
+/* booking option buttons: equal heights, centered */
+.svcs button,.days button,.times button{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%}
+/* contact cards uniform */
+.ccard{display:flex;flex-direction:column;justify-content:center}
+/* header elevation — arch identity, gold hairline */
+.mhead{border-bottom:2px solid var(--gold)}
+.mhead .mcall{box-shadow:0 6px 16px rgba(185,138,62,.45)}
+.rail{border-inline-end:2px solid rgba(185,138,62,.55)}
+.rail nav a{position:relative}
+.rail nav a::before{content:"";position:absolute;inset-inline-start:0;top:50%;transform:translateY(-50%) rotate(45deg);width:7px;height:7px;background:var(--gold);opacity:0;transition:opacity .3s}
+.rail nav a:hover::before{opacity:1}
+/* footer elevation */
+footer{position:relative;padding:52px clamp(22px,4.5vw,64px) 34px}
+footer::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(to left,var(--gold),rgba(185,138,62,0) 65%)}
+.fgrid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:44px}
+.fbrand{display:flex;gap:16px;align-items:flex-start}
+.fmark svg{width:52px;height:52px;display:block}
+.fbrand .fb{margin-bottom:6px}
+.fbrand p{line-height:1.9}
+.fcol{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.fcol h4{color:#fff;font-size:15.5px;font-weight:700;display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.fcol h4::before{content:"";width:8px;height:8px;background:var(--gold);transform:rotate(45deg);flex:none}
+.fcol a{transition:color .3s}
+.fcol a .num{white-space:nowrap}
+.fcol a:hover{color:#f4ead9}
 @media(max-width:900px){
   .mnav{padding-inline-end:44px}
   .mnav::after{width:44px}
@@ -599,7 +652,9 @@ document.getElementById('again').onclick=function(){sel.day=null;sel.time=null;d
   .hours{padding:20px}
   .hours table{font-size:14px}
   .hours td{padding:8px 0}
-  footer{padding:38px 20px 30px}
+  .fgrid{grid-template-columns:1fr 1fr;gap:30px}
+  .fbrand{grid-column:1/-1}
+  footer{padding:42px 20px 30px}
 }
 </style>
 </body>
