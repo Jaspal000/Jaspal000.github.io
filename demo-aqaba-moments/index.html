@@ -208,4 +208,17 @@ if(location.hash)history.replaceState(null,'',location.pathname);
 const topLock=()=>{if(locked)scrollTo({top:0,behavior:'instant'})};
 addEventListener('load',topLock);[300,800,1600].forEach(t=>setTimeout(topLock,t));
 addEventListener('pageshow',e=>{if(e.persisted){locked=true;topLock()}});
-</script></body></html>
+</script>
+<style>
+/* fixpass 2026-12-12 — nav badge clear space, compact masthead, footer void */
+@media(max-width:760px){
+  .mast{gap:4px 12px;padding:8px 14px 2px}
+  .navwrap{padding-inline-end:40px}
+  nav{padding:8px 2px 10px 0;padding-inline-start:14px;mask-image:linear-gradient(to left,transparent,#000 30px);-webkit-mask-image:linear-gradient(to left,transparent,#000 30px)}
+  .navbadge{inset-inline-end:6px;pointer-events:none}
+  section{padding:40px 14px 4px}
+  .why{margin-top:40px}
+  footer{margin-top:44px;padding:36px 18px 26px}
+}
+</style>
+</body></html>
