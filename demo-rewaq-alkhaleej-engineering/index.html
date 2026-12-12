@@ -663,15 +663,41 @@ document.querySelectorAll('.tile[data-service]').forEach(function(tile){
 <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}.qstep{display:block;margin-bottom:30px}.plate:first-child{opacity:1}</style></noscript>
 
 <style>
-/* fixpass 2026-12-12 — nav badge clear space, ledger stack, counters, footer */
+/* uniformity 2026-12-12 — uniform tiles, flagship header/footer (supersedes fixpass block) */
+/* service tiles: titles start at the same line in every tile */
+.tile figcaption{display:flex;flex-direction:column;justify-content:flex-end;min-height:128px}
+.tile p{min-height:2.9em}
+.tile .go{font-size:0}
+.tile .go::before{content:"";width:15px;height:15px;border-top:2.2px solid currentColor;border-left:2.2px solid currentColor;transform:rotate(-45deg);margin-inline-start:5px}
+/* counters + ledger uniform anchors */
 .counters div{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}
+.ledger div{flex-direction:column;align-items:flex-start;justify-content:center;gap:3px}
+.ledger dd{white-space:nowrap}
+/* quote options: equal heights, price pinned to same bottom line */
+.opt{display:flex;flex-direction:column;height:100%}
+.opt em{margin-top:auto;padding-top:6px}
+/* price rows: price block same anchor */
+.prow .price{text-align:left;min-width:118px}
+.activities span{display:inline-flex;align-items:center;gap:8px}
+.activities span::before{content:"";width:6px;height:6px;background:var(--brass);transform:rotate(45deg);flex:none}
+/* header elevation — blueprint identity */
+header{border-bottom:2px solid var(--brass);background-image:linear-gradient(rgba(196,154,74,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(196,154,74,.06) 1px,transparent 1px);background-size:34px 34px}
+.mark{border:1.5px solid var(--brass);background:rgba(196,154,74,.1)}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;bottom:2px;inset-inline:12px;height:2.5px;background:var(--brass);transform:scaleX(0);transition:transform .35s var(--ease)}
+nav a:hover::after{transform:scaleX(1)}
+/* footer elevation */
+footer{position:relative}
+footer::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(to left,var(--brass),rgba(196,154,74,0) 65%)}
+footer h4{display:flex;align-items:center;gap:9px}
+footer h4::before{content:"";width:8px;height:8px;background:var(--brass);transform:rotate(45deg);flex:none}
 @media(max-width:640px){
   .navwrap{padding-inline-end:40px}
   nav{mask-image:linear-gradient(to left,transparent 0,#000 30px);-webkit-mask-image:linear-gradient(to left,transparent 0,#000 30px)}
   .navbadge{top:50%;inset-inline-end:4px;transform:translateY(-50%);pointer-events:none}
   @keyframes nudge{0%,100%{transform:translateY(-50%) translateX(0)}50%{transform:translateY(-50%) translateX(-4px)}}
-  .ledger div{flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;padding:12px 16px}
-  .ledger dd{white-space:nowrap}
+  .ledger div{padding:12px 16px}
+  .tile figcaption{min-height:118px}
   section{padding:48px 0}
   footer{padding-top:48px}
   .fgrid{gap:24px}
