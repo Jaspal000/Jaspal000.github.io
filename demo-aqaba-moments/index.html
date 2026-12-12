@@ -85,7 +85,7 @@ footer b{color:#fff;font-size:20px}.disc{font-size:13px;opacity:.75;max-width:12
 <div id="loader">لحظات العقبة<span> ●</span></div>
 <div class="route"><b>العقبة</b><i></i>البتراء<i></i>وادي رم<i></i>البحر الميت<i></i>عمّان<i></i>جرش</div>
 <header><div class="mast">
-<div class="brand">لحظات العقبة للسياحة والسفر<small>Aqaba Moments Travel — العقبة، الأردن</small></div>
+<div class="brand"><span class="bmark" aria-hidden="true"></span><span>لحظات العقبة للسياحة والسفر<small>Aqaba Moments Travel — العقبة، الأردن</small></span></div>
 <div class="navwrap"><nav><a href="#dest">الوجهات</a><a href="#pkgs">الباقات</a><a href="#why">لماذا نحن</a><a href="#book">احجز رحلتك</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل معنا</a></nav><span class="navbadge">›</span></div>
 <a class="callbtn" href="tel:+962799766980">+962 7 9976 6980</a>
 </div></header>
@@ -165,9 +165,27 @@ footer b{color:#fff;font-size:20px}.disc{font-size:13px;opacity:.75;max-width:12
 <p>يوميًا: 7:30 صباحًا – 10:00 مساءً</p><p class="open-now" id="openNow2"></p></div></div>
 </div></section>
 
-<footer><div class="in"><div><b>لحظات العقبة للسياحة والسفر</b><p>Aqaba Moments Travel — العقبة، الأردن</p></div>
-<div><p class="ltr">+962 7 9976 6980</p><p class="ltr">info@aqaba-moments.com</p></div></div>
-<p class="disc">موقع عرض تجريبي أعدّته PlanwellBudget لإظهار التصميم المقترح؛ الصور توضيحية مولّدة، والحجز الفعلي يتم بالتواصل المباشر مع الشركة.</p></footer>
+<footer>
+<div class="in">
+<div class="fbrand">
+<span class="bmark" aria-hidden="true"></span>
+<div><b>لحظات العقبة للسياحة والسفر</b><p>Aqaba Moments Travel — العقبة، الأردن</p></div>
+</div>
+<div class="fcol">
+<h4>وجهاتنا</h4>
+<a href="#dest">الوجهات</a>
+<a href="#pkgs">الباقات</a>
+<a href="#book">احجز رحلتك</a>
+<a href="#faq">الأسئلة الشائعة</a>
+</div>
+<div class="fcol">
+<h4>تواصل معنا</h4>
+<a class="ltr" href="tel:+962799766980">+962 7 9976 6980</a>
+<a class="ltr" href="mailto:info@aqaba-moments.com">info@aqaba-moments.com</a>
+</div>
+</div>
+<p class="disc">موقع عرض تجريبي أعدّته PlanwellBudget لإظهار التصميم المقترح؛ الصور توضيحية مولّدة، والحجز الفعلي يتم بالتواصل المباشر مع الشركة.</p>
+</footer>
 <script>
 const PKGS=[
 {n:"باقة ماليزيا — مناظر البحيرات",d:"5 ليالٍ – 6 أيام",p:899},
@@ -210,15 +228,63 @@ addEventListener('load',topLock);[300,800,1600].forEach(t=>setTimeout(topLock,t)
 addEventListener('pageshow',e=>{if(e.persisted){locked=true;topLock()}});
 </script>
 <style>
-/* fixpass 2026-12-12 — nav badge clear space, compact masthead, footer void */
+/* uniformity 2026-12-12 — uniform tiles, flagship header/footer (supersedes fixpass block) */
+/* destination + package cards: identical structure, aligned bottoms */
+.card{display:flex;flex-direction:column}
+.card .ph{flex:none}
+.card .bd{display:flex;flex-direction:column;flex:1}
+.card .bd p{flex:1}
+.card .bd .price{flex:none}
+.card .bd p:last-child{flex:none;margin-top:10px}
+/* why cols: uniform tick + anchor */
+.why .cols>div{border-top:3px solid var(--coral);padding-top:16px}
+.why .cols h3{min-height:2.2em}
+/* counters: equal cells, same anchor */
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.counters>div{display:flex;flex-direction:column;gap:2px}
+/* header elevation — route-dot identity, compact masthead */
+.bmark{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff 0 5px,var(--coral) 6px 11px,#fff 12px 13px,var(--sea) 14px);flex:none;display:inline-block}
+.brand{display:flex;align-items:center;gap:11px}
+header{box-shadow:0 10px 30px rgba(6,58,92,.10)}
+nav a{position:relative}
+nav a::after{content:"";position:absolute;bottom:0;inset-inline:10px;height:3px;border-radius:99px;background:var(--coral);transform:scaleX(0);transition:transform .35s var(--ease)}
+nav a:hover::after{transform:scaleX(1)}
+/* footer elevation */
+footer{position:relative}
+footer::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(to left,var(--coral),rgba(255,107,74,0) 65%)}
+footer .in{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+.fbrand{display:flex;gap:14px;align-items:flex-start}
+.fbrand .bmark{margin-top:4px}
+.fcol{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+.fcol h4{color:#fff;font-size:15.5px;display:flex;align-items:center;gap:9px;margin-bottom:6px}
+.fcol h4::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral);flex:none}
+.fcol a{transition:color .3s}
+.fcol a.ltr{white-space:nowrap;font-size:13.5px}
+.fcol a:hover{color:#fff}
+footer .disc{max-width:1240px;margin:30px auto 0;border-top:1px solid rgba(255,255,255,.16);padding-top:18px}
 @media(max-width:760px){
-  .mast{gap:4px 12px;padding:8px 14px 2px}
+  .mast{gap:2px 12px;padding:8px 14px 2px}
+  .brand{font-size:19px}
+  .bmark{width:30px;height:30px}
+  .callbtn{padding:8px 16px;font-size:14.5px}
   .navwrap{padding-inline-end:40px}
   nav{padding:8px 2px 10px 0;padding-inline-start:14px;mask-image:linear-gradient(to left,transparent,#000 30px);-webkit-mask-image:linear-gradient(to left,transparent,#000 30px)}
   .navbadge{inset-inline-end:6px;pointer-events:none}
   section{padding:40px 14px 4px}
   .why{margin-top:40px}
-  footer{margin-top:44px;padding:36px 18px 26px}
+  /* destination tiles: 2-col uniform grid on mobile */
+  #dest .grid{grid-template-columns:1fr 1fr;gap:12px}
+  #dest .card .ph{height:104px}
+  #dest .card .bd{padding:14px 15px 16px}
+  #dest .card h3{font-size:17.5px;margin-bottom:3px}
+  #dest .card p{font-size:13px;line-height:1.65}
+  .why .cols{gap:20px}
+  .why .cols h3{min-height:0}
+  .counters{gap:12px}
+  .counters b{font-size:30px}
+  footer{margin-top:44px;padding:40px 18px 28px}
+  footer .in{grid-template-columns:1fr 1fr;gap:28px}
+  .fbrand{grid-column:1/-1}
 }
 </style>
 </body></html>
