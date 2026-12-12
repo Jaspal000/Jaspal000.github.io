@@ -245,7 +245,7 @@ footer ul{list-style:none;display:grid;gap:9px;font-size:15px}
   <div class="trust">
    <div><b><span data-count="4.6" data-dec="1">4.6</span></b><span>Google rating</span></div>
    <div><b><span data-count="1178">1,178</span></b><span>patient reviews</span></div>
-   <div><b><span data-count="16">16</span> yrs</b><span>of excellence</span></div>
+   <div><b><span data-count="16">16</span></b><span>yrs of excellence</span></div>
    <div><b><span data-count="2">2</span></b><span>Doha branches</span></div>
   </div>
  </div>
@@ -434,7 +434,7 @@ footer ul{list-style:none;display:grid;gap:9px;font-size:15px}
 <footer>
  <div class="wrap">
   <div class="cols">
-   <div><h3>Al Dana Dental Center</h3><p>Reliable, compassionate dental care in Doha for 16 years — Al Sadd &amp; Al Nasr.</p></div>
+   <div class="fbrand"><span class="mark" aria-hidden="true">D</span><div><h3>Al Dana Dental Center</h3><p>Reliable, compassionate dental care in Doha for 16 years — Al Sadd &amp; Al Nasr.</p></div></div>
    <div><h3>Contact</h3><ul>
     <li><a href="tel:+97444340154">+974 4434 0154</a></li>
     <li>Hotline <a href="tel:+97433666039">+974 3366 6039</a></li>
@@ -557,16 +557,43 @@ function hoursFor(d){return d===5?[14,20]:[8,23]}
 </script>
 
 <style>
-/* fixpass 2026-12-12 — nav badge clear space, stat/team tile balance, footer */
-.num{display:flex;flex-direction:column;justify-content:center}
-.doc{display:flex;flex-direction:column;justify-content:center}
-@media(max-width:860px){
-  .navwrap{padding-right:46px}
+/* uniformity 2026-12-12 — uniform tiles, flagship header/footer (supersedes fixpass block) */
+/* treatment tiles: titles start at the same line in every tile */
+.tile .cap{display:flex;flex-direction:column;justify-content:flex-end;min-height:150px}
+.tile .cap p{min-height:2.9em}
+/* treatment groups: equal heights, rows aligned */
+.group{display:flex;flex-direction:column;height:100%}
+.group ul{flex:1;display:flex;flex-direction:column}
+.group li{flex:1}
+/* doctor cards: same top anchor in every card (no centering drift) */
+.doc{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;height:100%}
+.doc h3{min-height:2.5em;display:flex;align-items:flex-start;justify-content:center}
+.doc p{margin-top:auto;padding-top:4px}
+/* trust stats same anchor */
+.trust div{display:flex;flex-direction:column;gap:3px}
+/* branch cards equal */
+.branchcard{height:100%;display:flex;flex-direction:column}
+.branchcard a{margin-top:auto;padding-top:12px}
+/* header elevation — arch identity */
+header{border-bottom:2px solid var(--teal)}
+.mark{background:linear-gradient(165deg,var(--teal),#0b3b2e);box-shadow:0 8px 20px rgba(11,59,46,.28)}
+nav.main a{position:relative}
+nav.main a::after{content:"";position:absolute;bottom:-4px;left:0;right:0;height:3px;border-radius:99px;background:#c99a3c;transform:scaleX(0);transition:transform .35s var(--ease)}
+nav.main a:hover::after{transform:scaleX(1)}
+/* footer elevation */
+footer{position:relative}
+footer::before{content:"";position:absolute;inset-inline:0;top:0;height:3px;background:linear-gradient(to right,#c99a3c,rgba(201,154,60,0) 65%)}
+.fbrand{display:flex;gap:16px;align-items:flex-start}
+.fbrand .mark{flex:none}
+footer h3{display:flex;align-items:center;gap:10px}
+footer .cols>div:not(.fbrand) h3::before{content:"";width:22px;height:3.5px;border-radius:99px;background:#c99a3c;flex:none}
+@media(max-width:760px){
   .navrow{padding:9px 20px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}
-  .num b{font-size:36px;white-space:nowrap}
-  section{padding:52px 0}
+  .tile .cap{min-height:132px}
   footer{padding:48px 0 30px}
-  footer .cols{gap:26px}
+  footer .cols{grid-template-columns:1fr;gap:30px}
+  footer .cols>div{min-width:0}
+  footer a{overflow-wrap:anywhere}
 }
 </style>
 </body>
