@@ -661,5 +661,21 @@ document.querySelectorAll('.tile[data-service]').forEach(function(tile){
 })();
 </script>
 <noscript><style>#loader{display:none}.reveal{opacity:1;transform:none}.qstep{display:block;margin-bottom:30px}.plate:first-child{opacity:1}</style></noscript>
+
+<style>
+/* fixpass 2026-12-12 — nav badge clear space, ledger stack, counters, footer */
+.counters div{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}
+@media(max-width:640px){
+  .navwrap{padding-inline-end:40px}
+  nav{mask-image:linear-gradient(to left,transparent 0,#000 30px);-webkit-mask-image:linear-gradient(to left,transparent 0,#000 30px)}
+  .navbadge{top:50%;inset-inline-end:4px;transform:translateY(-50%);pointer-events:none}
+  @keyframes nudge{0%,100%{transform:translateY(-50%) translateX(0)}50%{transform:translateY(-50%) translateX(-4px)}}
+  .ledger div{flex-direction:column;align-items:flex-start;justify-content:center;gap:3px;padding:12px 16px}
+  .ledger dd{white-space:nowrap}
+  section{padding:48px 0}
+  footer{padding-top:48px}
+  .fgrid{gap:24px}
+}
+</style>
 </body>
 </html>
