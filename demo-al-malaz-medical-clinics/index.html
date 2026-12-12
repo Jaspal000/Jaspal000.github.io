@@ -588,5 +588,19 @@ showPane(4);
 document.getElementById('again').onclick=function(){sel.day=null;sel.time=null;daysEl.querySelectorAll('button').forEach(function(x){x.classList.remove('sel')});paintTimes();showPane(1)};
 })();
 </script>
+
+<style>
+/* fixpass 2026-12-12 — nav badge clear space, hours/footer polish */
+@media(max-width:900px){
+  .mnav{padding-inline-end:44px}
+  .mnav::after{width:44px}
+  .mnav .row{padding-inline-end:2px}
+  .deptgrid div{min-height:58px}
+  .hours{padding:20px}
+  .hours table{font-size:14px}
+  .hours td{padding:8px 0}
+  footer{padding:38px 20px 30px}
+}
+</style>
 </body>
 </html>
