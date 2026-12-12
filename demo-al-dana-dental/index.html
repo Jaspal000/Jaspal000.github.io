@@ -555,5 +555,19 @@ function hoursFor(d){return d===5?[14,20]:[8,23]}
  buildDays();sync();
 })();
 </script>
+
+<style>
+/* fixpass 2026-12-12 — nav badge clear space, stat/team tile balance, footer */
+.num{display:flex;flex-direction:column;justify-content:center}
+.doc{display:flex;flex-direction:column;justify-content:center}
+@media(max-width:860px){
+  .navwrap{padding-right:46px}
+  .navrow{padding:9px 20px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 30px),transparent)}
+  .num b{font-size:36px;white-space:nowrap}
+  section{padding:52px 0}
+  footer{padding:48px 0 30px}
+  footer .cols{gap:26px}
+}
+</style>
 </body>
 </html>
