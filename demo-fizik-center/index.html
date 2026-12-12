@@ -543,5 +543,34 @@ if(!reduced&&matchMedia('(pointer:fine)').matches){
 }
 })();
 </script>
+
+<style>
+/* fixpass 2026-12-12 — tile overflow, nav badge, voids, header/footer polish */
+.bento{grid-auto-rows:minmax(230px,auto)}
+.card{overflow:hidden}
+.tile .tx{width:100%}
+.counter{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px}
+@media(max-width:900px){
+  .bento{grid-auto-rows:minmax(210px,auto)}
+  section{padding:56px 18px}
+}
+@media(max-width:640px){
+  .bento{grid-auto-rows:minmax(190px,auto);gap:12px}
+  .card{padding:20px}
+  .tile .tx{padding:18px}
+  .navwrap{padding-inline-end:38px}
+  nav{padding-inline-end:0;mask-image:linear-gradient(to left,transparent,#000 30px);-webkit-mask-image:linear-gradient(to left,transparent,#000 30px)}
+  .navbadge{inset-inline-end:2px}
+  section{padding:52px 18px}
+  section:has(>.booking){padding-bottom:40px!important}
+  .vcard{padding:24px 20px}
+  .vcard h3 #openText2{display:block;margin-top:2px}
+  .contact-line{font-size:17px}
+  .contact-line .num{white-space:nowrap}
+  footer{padding:44px 18px 30px}
+  .foot{gap:22px}
+  .disclosure{margin-top:26px}
+}
+</style>
 </body>
 </html>
