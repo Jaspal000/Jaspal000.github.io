@@ -286,9 +286,19 @@ html{scroll-behavior:auto}.rv{opacity:1;transform:none}.plate{transform:none}
 @media(max-width:560px){.cat{padding:15px 12px}.cat .cn{font-size:18.5px}.pkg .pk-head{gap:12px}}
 </style>
 <noscript><style>#loader{display:none}.rv{opacity:1;transform:none}.slide{position:relative;opacity:1;transform:none;margin-bottom:24px}.pane{display:none}.pane:first-of-type{display:block}</style></noscript>
-</head>
+<style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#4a3428!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true"><svg class="mark" viewBox="0 0 64 76" fill="none" aria-hidden="true"><path d="M32 3C40 14 54 22 54 40v33H10V40C10 22 24 14 32 3Z" stroke="currentColor" stroke-width="2.6"/><path d="M32 13c5.5 7.5 14 12.5 14 25v27H18V38c0-12.5 8.5-17.5 14-25Z" stroke="currentColor" stroke-width="1.3" opacity=".55"/><path d="M32 30c4.6 5.8 7 9.6 7 13.4a7 7 0 1 1-14 0C25 39.6 27.4 35.8 32 30Z" fill="currentColor"/><circle cx="32" cy="57" r="2.2" fill="currentColor"/></svg><b>خضاب سبا</b><span>KEDHAB SPA</span></div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" viewBox="0 0 64 76" fill="none" aria-hidden="true"><path d="M32 3C40 14 54 22 54 40v33H10V40C10 22 24 14 32 3Z" stroke="currentColor" stroke-width="2.6"/><path d="M32 13c5.5 7.5 14 12.5 14 25v27H18V38c0-12.5 8.5-17.5 14-25Z" stroke="currentColor" stroke-width="1.3" opacity=".55"/><path d="M32 30c4.6 5.8 7 9.6 7 13.4a7 7 0 1 1-14 0C25 39.6 27.4 35.8 32 30Z" fill="currentColor"/><circle cx="32" cy="57" r="2.2" fill="currentColor"/></svg><div class="lf-name">خضاب سبا</div><div class="lf-tag">KEDHAB SPA — الرياض</div><div class="lf-bar"><i></i></div></div></div>
 
 <header>
 <div class="hbar">
