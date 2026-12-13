@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kesri Immigration &amp; Settlement Services — Mississauga, ON | Your new life in Canada starts here</title>
 <meta name="description" content="Kesri Immigration and Settlement Services, Mississauga — an ICCRC-registered Canadian immigration consulting firm. Visit, study, work, Express Entry, family sponsorship, appeals. Book a consultation online.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2048%2048%27%3E%3Crect%20width%3D%2748%27%20height%3D%2748%27%20rx%3D%2710%27%20fill%3D%27%23FFF7EC%27%2F%3E%3Cpath%20d%3D%27M7%2044V23C7%2012.5%2014.5%205%2024%205s17%207.5%2017%2018v21h-7.5V23c0-6.6-4.2-11-9.5-11S14.5%2016.4%2014.5%2023v21z%27%20fill%3D%27%230C3B2E%27%2F%3E%3Cpath%20d%3D%27M20.8%204.6h6.4l1.1%208.2h-8.6z%27%20fill%3D%27%23D9552C%27%2F%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2725%27%20r%3D%275.6%27%20fill%3D%27%23F2A33C%27%2F%3E%3Cpath%20d%3D%27M17.5%2044L22.3%2033.5h3.4L30.5%2044z%27%20fill%3D%27%23D9552C%27%2F%3E%3C%2Fsvg%3E">
 <script>history.scrollRestoration="manual";</script>
 <noscript><style>.loader{display:none!important}.rv{opacity:1!important;transform:none!important}.kb{animation:none!important;opacity:0!important}.kb.k1{opacity:1!important}.hero-block h1 .w>span{transform:none!important;animation:none!important}</style></noscript>
 <style>
@@ -303,16 +304,167 @@ footer a{color:var(--amber);text-decoration:none}
   .loader{display:none}
 }
 </style>
+<style>
+/* ===== UNIVERSAL FLAGSHIP UPGRADE 2026-12-13: bespoke gateway logo, uniform tiles, special header/footer ===== */
+.lg{display:block;flex:none}
+.lg-arch{fill:var(--pine)} .lg-key{fill:var(--terra)} .lg-sun{fill:var(--amber)} .lg-path{fill:var(--terra)}
+
+/* loader */
+.loader{background:linear-gradient(165deg,#E05F33 0%,var(--terra) 55%,var(--terra-deep) 100%);gap:12px}
+.lg-loader-mark{width:88px;height:88px;animation:rise .7s var(--ease) both}
+.loader .lg-arch{fill:var(--cream)} .loader .lg-key{fill:var(--amber)}
+.loader .lg-sun{fill:#fff} .loader .lg-path{fill:var(--amber-soft)}
+.loader .sub{letter-spacing:.2em;font-size:10.5px;padding:0 18px;text-align:center;line-height:1.8}
+
+/* header — arrival spectrum bar + gateway lockup */
+header{border-bottom:none;box-shadow:0 1px 0 var(--line),0 12px 32px rgba(7,42,32,.07)}
+header::before{content:"";display:block;height:4px;background:linear-gradient(90deg,var(--pine) 0 34%,var(--terra) 34% 67%,var(--amber) 67% 100%)}
+.hd-in{min-height:72px}
+.brand{gap:12px}
+.brand .lg{width:44px;height:44px}
+.brand .bname{font-size:26px}
+.brand .bsub{letter-spacing:.17em}
+.hd-book{display:none}
+nav.main a{padding:8px 2px}
+nav.main a::after{height:3px;border-radius:3px;background:linear-gradient(90deg,var(--terra),var(--amber))}
+
+/* hero — gateway-arch corner, uniform trust strip */
+.hero-inner{min-height:calc(100svh - 76px)}
+.hero-block{border-radius:110px 26px 0 0}
+.hero-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.hero-trust span{padding:1px 14px;border-left:1px solid rgba(255,255,255,.38);line-height:1.4}
+.hero-trust span:first-child{padding-left:0;border-left:none}
+
+/* path strip — one flat tile system, arch notch on every tile */
+.path-grid{border-radius:22px}
+.pstep{position:relative;padding:24px 24px 22px;min-height:150px}
+.pstep::after{content:"";position:absolute;top:16px;right:16px;width:20px;height:27px;border:3px solid currentColor;border-bottom:none;border-radius:12px 12px 0 0;opacity:.3}
+.pstep h3{font-size:19px}
+
+/* section kicker — mini gateway arch */
+.sec-kicker::before{width:20px;height:13px;background:none;border:3px solid var(--terra);border-bottom:none;border-radius:12px 12px 0 0}
+#book .sec-kicker::before{background:none;border-color:var(--amber)}
+
+/* pathway cards — identical media/bar/title/link anchors */
+.card .bar,.card .bar.b-pine,.card .bar.b-terra,.card .bar.b-amber{height:6px;background:linear-gradient(90deg,var(--terra),var(--amber))}
+
+/* consultation steps — uniform arch-number tiles */
+.cons-steps{gap:12px}
+.cstep,.cstep:first-child{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:17px 18px}
+.cstep .n{width:40px;height:45px;border-radius:21px 21px 9px 9px}
+.fee-note{border-radius:0 16px 16px 0}
+
+/* counters — uniform flat tiles, equal heights, anchored numerals */
+.counters{gap:16px;border-top:none;padding-top:0;margin-top:56px}
+.counter{position:relative;background:var(--cream);border:1px solid var(--line);border-radius:18px;padding:22px 20px 20px;display:flex;flex-direction:column}
+.counter::after{content:"";position:absolute;top:16px;right:16px;width:18px;height:24px;border:3px solid var(--terra);border-bottom:none;border-radius:11px 11px 0 0;opacity:.35}
+.counter .num{font-size:46px}
+.counter p{max-width:none;margin-top:9px;line-height:1.5}
+
+/* booking machine — uniform chips grid + step tiles */
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.chip{min-height:54px;padding:10px 14px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.25}
+.chip:last-child{grid-column:1/-1}
+.days{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 34px),transparent);padding-right:30px}
+
+/* FAQ — equal-height summary tiles */
+.faq-list summary{min-height:78px;padding:16px 22px;line-height:1.28}
+
+/* visit buttons — equal pair */
+.visit-btns{margin-top:22px;display:flex;gap:12px}
+.visit-btns .btn{flex:1}
+
+/* footer — gateway arch skyline, 3 even columns */
+footer{padding:0 0 38px}
+.foot-arches{height:38px;overflow:hidden;border-bottom:1px solid rgba(255,255,255,.09);margin-bottom:46px}
+.foot-arches svg{display:block;width:100%;height:100%}
+.foot-grid{grid-template-columns:1.5fr 1fr 1fr;gap:48px}
+.foot-brand{gap:13px}
+.foot-brand .lg{width:52px;height:52px}
+.foot-brand .lg-arch{fill:var(--cream)} .foot-brand .lg-path{fill:var(--amber)}
+.foot-brand .bname{font-size:29px;line-height:1;display:block}
+.foot-brand .bsub{display:block;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-soft);font-weight:700;margin-top:4px}
+.foot-ctas{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+footer h4{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+footer h4::before{content:"";width:16px;height:11px;border:3px solid var(--amber);border-bottom:none;border-radius:10px 10px 0 0;flex:none}
+footer li{padding:4px 0;line-height:1.5}
+.disclosure{margin-top:38px}
+
+@media (max-width:1020px){
+  .foot-grid{grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+}
+@media (max-width:860px){
+  /* compact special mobile header: lockup + Book pill, one nav row, badge in reserved clear zone */
+  .hd-wrap{padding:0 16px}
+  .brand{order:1;padding:5px 0;gap:10px}
+  .brand .lg{width:38px;height:38px}
+  .brand .bname{font-size:24px}
+  .brand .bsub{display:block;font-size:8.5px;letter-spacing:.13em;margin-top:2px;white-space:nowrap}
+  .bsub-city{display:none}
+  .hd-book{display:inline-flex;order:2;margin-left:auto;align-items:center;background:var(--terra);color:#fff;font-weight:700;font-size:14px;text-decoration:none;padding:9px 17px;border-radius:999px;box-shadow:0 6px 16px rgba(217,85,44,.35)}
+  .navwrap{order:3;flex:1 1 100%;position:relative;display:block;padding-right:50px}
+  .navwrap::before{content:"";position:absolute;right:46px;top:9px;bottom:9px;width:1px;background:var(--line)}
+  nav.main{gap:20px;padding:5px 36px 6px 2px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 38px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 38px),transparent)}
+  nav.main a{font-size:15px;line-height:1.35;padding:2px}
+  .nav-more{right:7px;width:32px;height:32px}
+
+  /* hero full-bleed arch card, first screen complete at 700 */
+  .hero .wrap{padding:0}
+  .hero-media{height:172px}
+  .hero-block{margin-top:-26px;border-radius:28px 28px 0 0;padding:20px 20px 18px}
+  .hero-block h1{font-size:31px}
+  .hero-block p.lede{line-height:1.52}
+  .hero-ctas{gap:9px;margin-top:16px}
+  .hero-ctas .btn{padding:12px 18px}
+  .hero-trust{font-size:11.5px;margin-top:14px;padding-top:12px;grid-template-columns:1.22fr .9fr 1.08fr}
+  .hero-trust span{padding:1px 8px;line-height:1.38}
+  .hero-trust span:last-child{white-space:nowrap}
+
+  /* path tiles: reserved 2-line title anchor, equal rows, no voids */
+  .pstep{min-height:0;padding:18px 16px 17px}
+  .pstep::after{top:14px;right:13px;width:17px;height:23px}
+  .pstep h3{font-size:16px;margin:8px 0 5px}
+  .pstep p{line-height:1.48}
+
+  .card h3{font-size:19px;letter-spacing:-.015em}
+  .counters{gap:12px;margin-top:44px}
+  .counter{padding:18px 16px 17px}
+  .counter .num{font-size:38px}
+  .counter p{font-size:13.5px}
+
+  /* machine steps stay one equal row; chips uniform 2-col grid */
+  .m-steps{flex-direction:row}
+  .m-step{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 4px 12px;font-size:12.5px;text-align:center;line-height:1.3}
+  .m-step .sn{margin-right:0;width:30px;height:30px;font-size:14px}
+  .chips{grid-template-columns:repeat(2,1fr);gap:9px}
+  .chip{min-height:58px;font-size:14.5px;padding:9px 10px}
+
+  .faq-list summary{min-height:82px;padding:15px 18px;font-size:17.5px}
+  .visit-btns{flex-direction:column}
+  .visit-btns .btn{width:100%}
+
+  /* footer: brand full width, pathways/visit even pair */
+  .foot-arches{margin-bottom:36px}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:34px 22px}
+  .foot-main{grid-column:1/-1}
+  .foot-brand .lg{width:48px;height:48px}
+  footer p,footer li{font-size:14.5px}
+  .foot-col li{font-size:13.5px}
+  .foot-brand .bsub{white-space:nowrap;font-size:8.5px;letter-spacing:.11em}
+  .foot-ctas .btn{flex:1;padding:12px 14px}
+}
+</style>
 </head>
 <body>
-<div class="loader" id="loader" aria-hidden="true"><div class="mark">K</div><div class="word">KESRI</div><div class="sub">Immigration &amp; Settlement — Mississauga</div></div>
+<div class="loader" id="loader" aria-hidden="true"><svg class="lg lg-loader-mark" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="lg-arch" d="M7 44V23C7 12.5 14.5 5 24 5s17 7.5 17 18v21h-7.5V23c0-6.6-4.2-11-9.5-11S14.5 16.4 14.5 23v21z"/><path class="lg-key" d="M20.8 4.6h6.4l1.1 8.2h-8.6z"/><circle class="lg-sun" cx="24" cy="25" r="5.6"/><path class="lg-path" d="M17.5 44L22.3 33.5h3.4L30.5 44z"/></svg><div class="word">KESRI</div><div class="sub">Immigration &amp; Settlement — Mississauga</div></div>
 
 <header>
   <div class="hd-wrap hd-in">
     <a class="brand" href="#top" aria-label="Kesri Immigration and Settlement Services — home">
-      <span class="mark">K</span>
-      <span><span class="bname">Kesri</span><span class="bsub">Immigration &amp; Settlement · Mississauga</span></span>
+      <svg class="lg" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="lg-arch" d="M7 44V23C7 12.5 14.5 5 24 5s17 7.5 17 18v21h-7.5V23c0-6.6-4.2-11-9.5-11S14.5 16.4 14.5 23v21z"/><path class="lg-key" d="M20.8 4.6h6.4l1.1 8.2h-8.6z"/><circle class="lg-sun" cx="24" cy="25" r="5.6"/><path class="lg-path" d="M17.5 44L22.3 33.5h3.4L30.5 44z"/></svg>
+      <span><span class="bname">Kesri</span><span class="bsub">Immigration &amp; Settlement<span class="bsub-city"> · Mississauga</span></span></span>
     </a>
+    <a class="hd-book" href="#book">Book</a>
     <div class="navwrap">
       <nav class="main" aria-label="Main navigation">
         <a href="#pathways">Pathways</a>
@@ -345,7 +497,7 @@ footer a{color:var(--amber);text-decoration:none}
         <a class="btn btn-amber" href="#book">Book a consultation</a>
         <a class="btn btn-ghost" href="mailto:info@kesri.ca">Email the office</a>
       </div>
-      <div class="hero-trust"><span><b>ICCRC-registered</b> firm</span><span>·</span><span>Mississauga office</span><span>·</span><span>Mon–Fri 9:00–5:00</span></div>
+      <div class="hero-trust"><span><b>ICCRC-registered</b> firm</span><span>Mississauga office</span><span>Mon–Fri 9:00–5:00</span></div>
     </div>
   </div>
   <div class="wrap path-strip">
@@ -560,7 +712,7 @@ footer a{color:var(--amber);text-decoration:none}
           <div class="hrow" data-dow="0"><span>Sunday</span><span>Closed</span></div>
         </div>
         <div class="live-line"><span class="open-pill" id="openPill2"><span class="pulse"></span><span id="openPill2Text">Open now</span></span><span id="localTime">Local time in Mississauga —</span></div>
-        <div style="margin-top:22px;display:flex;gap:12px;flex-wrap:wrap">
+        <div class="visit-btns">
           <a class="btn btn-amber" href="https://www.google.com/maps/search/?api=1&amp;query=4307+Village+Centre+Ct+Mississauga+ON" target="_blank" rel="noopener">Get directions →</a>
           <a class="btn btn-ghost" href="#book">Book a consultation</a>
         </div>
@@ -571,14 +723,18 @@ footer a{color:var(--amber);text-decoration:none}
 </main>
 
 <footer>
+  <div class="foot-arches" aria-hidden="true"><svg viewBox="0 0 1200 36" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><path d="M10 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M70 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M130 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M190 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#D9552C" stroke-width="3"/><path d="M250 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M310 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#F2A33C" stroke-width="3"/><path d="M370 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M430 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M490 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M550 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M610 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#D9552C" stroke-width="3"/><path d="M670 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M730 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#F2A33C" stroke-width="3"/><path d="M790 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M850 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M910 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M970 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M1030 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#D9552C" stroke-width="3"/><path d="M1090 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#17543F" stroke-width="3"/><path d="M1150 36V20a14 14 0 0 1 28 0v16" fill="none" stroke="#F2A33C" stroke-width="3"/></svg></div>
   <div class="wrap">
     <div class="foot-grid">
-      <div>
-        <div class="foot-brand"><span class="mark">K</span><span class="bname">Kesri</span></div>
-        <p style="margin-top:14px;max-width:52ch">Kesri Immigration &amp; Settlement Services — an ICCRC-registered Canadian immigration consulting firm in Mississauga, Ontario. Visit, study, work, permanent residence, family sponsorship and appeals.</p>
-        <p style="margin-top:12px">4307 Village Centre Ct, Mississauga, ON<br><a href="mailto:info@kesri.ca">info@kesri.ca</a> · Mon–Fri 9:00 AM – 5:00 PM</p>
+      <div class="foot-main">
+        <div class="foot-brand"><svg class="lg" viewBox="0 0 48 48" aria-hidden="true" focusable="false"><path class="lg-arch" d="M7 44V23C7 12.5 14.5 5 24 5s17 7.5 17 18v21h-7.5V23c0-6.6-4.2-11-9.5-11S14.5 16.4 14.5 23v21z"/><path class="lg-key" d="M20.8 4.6h6.4l1.1 8.2h-8.6z"/><circle class="lg-sun" cx="24" cy="25" r="5.6"/><path class="lg-path" d="M17.5 44L22.3 33.5h3.4L30.5 44z"/></svg><span><span class="bname">Kesri</span><span class="bsub">Immigration &amp; Settlement · Mississauga</span></span></div>
+        <p style="margin-top:16px;max-width:52ch">Kesri Immigration &amp; Settlement Services — an ICCRC-registered Canadian immigration consulting firm in Mississauga, Ontario. Visit, study, work, permanent residence, family sponsorship and appeals.</p>
+        <div class="foot-ctas">
+          <a class="btn btn-amber" href="#book">Book a consultation</a>
+          <a class="btn btn-ghost" href="mailto:info@kesri.ca">Email the office</a>
+        </div>
       </div>
-      <div>
+      <div class="foot-col">
         <h4>Pathways</h4>
         <ul>
           <li>Express Entry</li>
@@ -586,6 +742,16 @@ footer a{color:var(--amber);text-decoration:none}
           <li>Study &amp; Work Permits</li>
           <li>Visit in Canada</li>
           <li>Appeals &amp; Refugee Protection</li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>Visit us</h4>
+        <ul>
+          <li>4307 Village Centre Ct</li>
+          <li>Mississauga, ON, Canada</li>
+          <li><a href="mailto:info@kesri.ca">info@kesri.ca</a></li>
+          <li>Mon–Fri 9:00 AM – 5:00 PM</li>
+          <li>ICCRC-registered firm</li>
         </ul>
       </div>
     </div>
