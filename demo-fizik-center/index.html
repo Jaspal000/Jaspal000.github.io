@@ -127,9 +127,19 @@ h2{font-size:clamp(34px,5vw,54px);font-weight:900;line-height:1.25;margin:8px 0 
 .checks li{display:flex;gap:12px;font-weight:700;font-size:17px;align-items:flex-start}
 .checks .ck{flex:none;width:27px;height:27px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;font-size:15px;margin-top:3px}
 </style>
-</head>
+<style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}#loader .lf-mark{background:#ff6b4a;border-radius:50%;padding:22px;box-sizing:border-box}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true"><span class="loader-logo"><svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="#fff"><rect x="15" y="44" width="16" height="6.5" rx="3.25" transform="rotate(-28 23 47)"/><rect x="20" y="35" width="16" height="6.5" rx="3.25" transform="rotate(-10 28 38)"/><rect x="25" y="26" width="16" height="6.5" rx="3.25" transform="rotate(13 33 29)"/><rect x="30" y="17" width="16" height="6.5" rx="3.25" transform="rotate(34 38 20)"/></g><circle cx="48" cy="14" r="4.2" fill="#0d1b2e"/></svg></span><b>مركز فيزيك</b><span>للعلاج الطبيعي وإعادة التأهيل — جدة</span></div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="#fff"><rect x="15" y="44" width="16" height="6.5" rx="3.25" transform="rotate(-28 23 47)"/><rect x="20" y="35" width="16" height="6.5" rx="3.25" transform="rotate(-10 28 38)"/><rect x="25" y="26" width="16" height="6.5" rx="3.25" transform="rotate(13 33 29)"/><rect x="30" y="17" width="16" height="6.5" rx="3.25" transform="rotate(34 38 20)"/></g><circle cx="48" cy="14" r="4.2" fill="#0d1b2e"/></svg><div class="lf-name">مركز فيزيك</div><div class="lf-tag">للعلاج الطبيعي وإعادة التأهيل — جدة</div><div class="lf-bar"><i></i></div></div></div>
 
 <header><div class="pill">
   <a class="brand" href="#top"><span class="mark"><svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><g fill="#fff"><rect x="15" y="44" width="16" height="6.5" rx="3.25" transform="rotate(-28 23 47)"/><rect x="20" y="35" width="16" height="6.5" rx="3.25" transform="rotate(-10 28 38)"/><rect x="25" y="26" width="16" height="6.5" rx="3.25" transform="rotate(13 33 29)"/><rect x="30" y="17" width="16" height="6.5" rx="3.25" transform="rotate(34 38 20)"/></g><circle cx="48" cy="14" r="4.2" fill="#0d1b2e"/></svg></span><span><b>مركز فيزيك</b><small>علاج طبيعي وإعادة تأهيل</small></span></a>
