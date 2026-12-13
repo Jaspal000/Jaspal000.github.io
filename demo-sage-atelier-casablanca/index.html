@@ -326,9 +326,19 @@ html{scroll-behavior:auto}
 .plate{transition:none}
 }
 </style>
-</head>
+<style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true"><svg viewBox="0 0 64 64" role="img" aria-label="Logo Sage Atelier"><path d="M14 58 V30 a18 18 0 0 1 36 0 V58" fill="none" stroke="#a9854f" stroke-width="1.6"/><path d="M32 54 V30" stroke="#f7f3ea" stroke-width="1.8" stroke-linecap="round"/><path d="M32 42 C25 42 20.5 37.5 19.5 30.5 C26.5 30.5 31 35 32 42Z" fill="#a9bda0"/><path d="M32 36 C39 36 43.5 31.5 44.5 24.5 C37.5 24.5 33 29 32 36Z" fill="#cfe0c4"/><path d="M32 30 C28.5 26.5 28 21.5 29.5 16.5 C33.5 19.5 34.5 25 32 30Z" fill="#f7f3ea"/><path d="M10 58 H54" stroke="#a9854f" stroke-width="1.6" stroke-linecap="round"/></svg><div class="lw">Sage</div><div class="ls">Atelier · Casablanca</div></div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" viewBox="0 0 64 64" role="img" aria-label="Logo Sage Atelier"><path d="M14 58 V30 a18 18 0 0 1 36 0 V58" fill="none" stroke="#a9854f" stroke-width="1.6"/><path d="M32 54 V30" stroke="#f7f3ea" stroke-width="1.8" stroke-linecap="round"/><path d="M32 42 C25 42 20.5 37.5 19.5 30.5 C26.5 30.5 31 35 32 42Z" fill="#a9bda0"/><path d="M32 36 C39 36 43.5 31.5 44.5 24.5 C37.5 24.5 33 29 32 36Z" fill="#cfe0c4"/><path d="M32 30 C28.5 26.5 28 21.5 29.5 16.5 C33.5 19.5 34.5 25 32 30Z" fill="#f7f3ea"/><path d="M10 58 H54" stroke="#a9854f" stroke-width="1.6" stroke-linecap="round"/></svg><div class="lf-name">SAGE ATELIER</div><div class="lf-tag">Casablanca</div><div class="lf-bar"><i></i></div></div></div>
 <div class="util"><div class="wrap">
 <span><span class="dot" id="openDot"></span><span id="openNow">Tous les jours · 10h00 – 20h00</span></span>
 <span class="u-addr">134 Rue Attabari · Maârif, Casablanca</span>
