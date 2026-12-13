@@ -2,6 +2,21 @@
 <html lang="en-GB">
 <head>
 <meta charset="UTF-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%230a3636%22/%3E%3Cpath%20d%3D%22M38.5%208.5a19.5%2019.5%200%201%200%204.6%2017.6%22%20fill%3D%22none%22%20stroke%3D%22%238fb5a6%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22/%3E%3Ccircle%20cx%3D%2242.6%22%20cy%3D%2229.4%22%20r%3D%223.1%22%20fill%3D%22%23c8a24a%22/%3E%3Crect%20x%3D%2217.5%22%20y%3D%226.5%22%20width%3D%2214%22%20height%3D%225.2%22%20rx%3D%222.6%22%20fill%3D%22%23e7f0ec%22/%3E%3Crect%20x%3D%2213%22%20y%3D%2215%22%20width%3D%2218.5%22%20height%3D%225.2%22%20rx%3D%222.6%22%20fill%3D%22%23cfe0da%22/%3E%3Crect%20x%3D%2214.5%22%20y%3D%2223.5%22%20width%3D%2217%22%20height%3D%225.2%22%20rx%3D%222.6%22%20fill%3D%22%238fb5a6%22/%3E%3Crect%20x%3D%2218.5%22%20y%3D%2232%22%20width%3D%2212.5%22%20height%3D%225.2%22%20rx%3D%222.6%22%20fill%3D%22%235f9684%22/%3E%3C/svg%3E">
+<script>
+/* Start at top v2 */
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+(function(){var locked=true;
+ function top(){if(locked)window.scrollTo({top:0,left:0,behavior:'instant'});}
+ function release(){locked=false;}
+ ['touchstart','wheel','pointerdown','keydown'].forEach(function(ev){window.addEventListener(ev,release,{passive:true,once:true});});
+ if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+ top();
+ document.addEventListener('DOMContentLoaded',top);
+ window.addEventListener('load',function(){top();[300,800,1600].forEach(function(t){setTimeout(top,t);});});
+ window.addEventListener('pageshow',function(e){if(e.persisted){locked=true;top();[300,800,1600].forEach(function(t){setTimeout(top,t);});}});
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Lockwood Physiotherapy — Chorlton, South Manchester | Sam Lockwood, Chartered Physiotherapist</title>
 <meta name="description" content="Lockwood Physiotherapy in Chorlton, South Manchester. Chartered Physiotherapist Sam Lockwood — detailed assessment, hands-on treatment, rehabilitation and return to sport. 5.0 stars from 62 Google reviews. Initial assessment from £50.">
@@ -280,26 +295,112 @@ body > footer a{color:#fff}
     flex:0 0 38px;border-radius:50%;background:var(--teal);color:#fff;font-size:1.1rem}
   .brand-name{font-size:1rem}
 }
+
+/* ===== WAVE 15 UNIVERSAL FLAGSHIP UPGRADE ===== */
+html{overflow-anchor:none}
+.brand-mark{background:transparent;border-radius:0;width:46px;height:46px;flex:0 0 46px}
+.brand-mark svg{width:100%;height:100%;display:block}
+.brand-name{white-space:nowrap}
+header{border-bottom:0;box-shadow:0 1px 0 var(--line),0 10px 28px rgba(10,54,54,.06)}
+header::after{content:"";display:block;height:3px;background:linear-gradient(90deg,var(--teal-deep),var(--sage) 55%,var(--gold))}
+.nav-wrap{position:relative;display:flex;align-items:center}
+.nav-badge{display:none}
+.menu-btn{display:none!important}
+/* loader */
+#loader{position:fixed;inset:0;z-index:200;background:var(--teal-deep);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity .35s ease}
+#loader.done{opacity:0;pointer-events:none}
+#loader .brand-mark{width:84px;height:84px;flex-basis:84px;animation:loaderPulse .8s ease-in-out infinite alternate}
+@keyframes loaderPulse{from{transform:scale(.96);opacity:.85}to{transform:scale(1.03);opacity:1}}
+#loader .loader-name{font-family:Georgia,serif;font-weight:700;font-size:1.35rem;color:#fff}
+#loader .loader-sub{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#9dc3b6}
+/* uniform tiles */
+.services-grid .card{display:flex;flex-direction:column;height:100%}
+.services-grid .card h3{min-height:0}
+.services-media figure,.gallery figure{display:flex;flex-direction:column;height:100%}
+.services-media figcaption,.gallery figcaption{flex:1}
+.testi{height:100%}
+.stat b{font-size:clamp(1.9rem,3.4vw,2.6rem)}
+/* footer special */
+body>footer{position:relative}
+body>footer::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--sage) 45%,var(--teal))}
+body>footer .brand-sub{color:#9dc3b6}
+body>footer .brand-mark{width:52px;height:52px;flex-basis:52px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:40px}
+.footer-bottom{color:#9dc3b6}
+/* map pin svg */
+.map-box .pin svg{width:44px;height:44px}
+@media (max-width:960px){
+  html{scroll-padding-top:104px}
+  .header-in{flex-wrap:wrap;padding:8px 16px 0;gap:6px 12px}
+  .brand{gap:9px;min-width:0}
+  .brand-mark{width:38px;height:38px;flex-basis:38px}
+  .brand-name{font-size:1.02rem}
+  .brand-sub{display:block;font-size:.62rem}
+  .header-call{margin-left:auto}
+  .header-call .call-cta{padding:8px 14px;font-size:.88rem}
+  .nav-wrap{order:3;flex:1 0 100%;margin:2px -16px 0;padding:0 16px;border-top:1px solid var(--line)}
+  nav.main-nav{display:flex!important;position:static;flex-direction:row;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;
+    gap:2px;padding:4px 54px 4px 0;box-shadow:none;border-bottom:0;background:transparent;scrollbar-width:none;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent calc(100% - 44px));
+    mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent calc(100% - 44px))}
+  nav.main-nav::-webkit-scrollbar{display:none}
+  nav.main-nav a{white-space:nowrap;padding:5px 11px;font-size:.92rem}
+  .nav-badge{display:flex;align-items:center;justify-content:center;position:absolute;right:10px;top:50%;
+    transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;
+    font-size:1.15rem;font-weight:700;line-height:1;box-shadow:0 4px 12px rgba(10,54,54,.35);pointer-events:none;
+    animation:navNudge 1.6s ease-in-out infinite}
+  @keyframes navNudge{0%,100%{transform:translateY(-50%) translateX(0)}50%{transform:translateY(-50%) translateX(3px)}}
+  /* compact complete hero first screen */
+  .hero-grid{padding:22px 20px 40px;gap:28px}
+  .hero-rating{margin-bottom:10px}
+  .hero h1{font-size:1.92rem;margin:.2rem 0 .7rem;line-height:1.16}
+  .hero .lede{font-size:1.02rem;line-height:1.5}
+  .hero-cta{gap:10px;margin:18px 0 12px}
+  .hero-cta .btn{width:100%;padding:13px 20px}
+  .hero-note{font-size:.88rem;line-height:1.45;margin-bottom:0}
+  .hero-img img{min-height:260px}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .pricing-card .price span{display:block;font-size:1.05rem;margin-top:2px}
+}
+@media (max-width:600px){
+  .brand-sub{display:block}
+  .header-in{padding:8px 14px 0}
+  .nav-wrap{margin:2px -14px 0;padding:0 14px}
+}
+@media (max-width:380px){
+  .brand-name{font-size:.95rem}
+  .header-call .call-cta{display:block;padding:8px 12px}
+  .call-icon{display:none!important}
+}
+@media (prefers-reduced-motion:reduce){.nav-badge,#loader .brand-mark{animation:none}}
+
+@media (max-width:960px){
+  .nav-wrap{flex:1 1 100%;width:100%;min-width:0;max-width:100vw}
+  nav.main-nav{min-width:0;flex:1 1 auto}
+  .nav-badge{z-index:3}
+}
 </style>
 </head>
 <body>
+<div id="loader" aria-hidden="true"><span class="brand-mark loader-mark" aria-hidden="true"><svg viewBox="0 0 48 48" role="img" aria-label="Lockwood Physiotherapy logo"><path d="M38.5 8.5a19.5 19.5 0 1 0 4.6 17.6" fill="none" stroke="#8fb5a6" stroke-width="3.2" stroke-linecap="round"/><circle cx="42.6" cy="29.4" r="3.1" fill="#c8a24a"/><rect x="17.5" y="6.5" width="14" height="5.2" rx="2.6" fill="#e7f0ec"/><rect x="13" y="15" width="18.5" height="5.2" rx="2.6" fill="#cfe0da"/><rect x="14.5" y="23.5" width="17" height="5.2" rx="2.6" fill="#8fb5a6"/><rect x="18.5" y="32" width="12.5" height="5.2" rx="2.6" fill="#5f9684"/></svg></span><div class="loader-name">Lockwood Physiotherapy</div><div class="loader-sub">Chorlton · South Manchester</div></div>
+<script>setTimeout(function(){var l=document.getElementById('loader');if(l){l.classList.add('done');setTimeout(function(){l.remove();},400);}},650);</script>
 
 <header>
   <div class="header-in">
     <a class="brand" href="#top" aria-label="Lockwood Physiotherapy — home">
-      <span class="brand-mark" aria-hidden="true">L</span>
+      <span class="brand-mark header-mark" aria-hidden="true"><svg viewBox="0 0 48 48" role="img" aria-label="Lockwood Physiotherapy logo"><path d="M38.5 8.5a19.5 19.5 0 1 0 4.6 17.6" fill="none" stroke="#8fb5a6" stroke-width="3.2" stroke-linecap="round"/><circle cx="42.6" cy="29.4" r="3.1" fill="#c8a24a"/><rect x="17.5" y="6.5" width="14" height="5.2" rx="2.6" fill="#0a3636"/><rect x="13" y="15" width="18.5" height="5.2" rx="2.6" fill="#0f4c4c"/><rect x="14.5" y="23.5" width="17" height="5.2" rx="2.6" fill="#2a7a6e"/><rect x="18.5" y="32" width="12.5" height="5.2" rx="2.6" fill="#8fb5a6"/></svg></span>
       <span><span class="brand-name">Lockwood Physiotherapy</span>
       <span class="brand-sub">Chorlton · South Manchester</span></span>
     </a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="Menu">☰</button>
-    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+    <div class="nav-wrap"><nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="#services">Services</a>
       <a href="#about">About Sam</a>
       <a href="#reviews">Reviews</a>
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
       <a href="#contact">Contact</a>
-    </nav>
+    </nav><span class="nav-badge" aria-hidden="true">›</span></div>
     <a class="header-call" href="tel:07414452830" aria-label="Call Lockwood Physiotherapy on 07414 452830">
       <span class="call-num">07414 452830</span>
       <span class="call-cta">Call now</span>
@@ -336,10 +437,10 @@ body > footer a{color:#fff}
 <!-- STATS -->
 <section class="stats" aria-label="Clinic in numbers">
   <div class="wrap stats-grid">
-    <div class="stat"><b>5.0 ★</b><span>from 62 Google reviews</span></div>
-    <div class="stat"><b>10+ years</b><span>NHS &amp; private practice</span></div>
+    <div class="stat"><b>5.0</b><span>★ from 62 Google reviews</span></div>
+    <div class="stat"><b>10+</b><span>years in NHS &amp; private practice</span></div>
     <div class="stat"><b>25,000+</b><span>patients treated</span></div>
-    <div class="stat"><b>98.6%</b><span>patient satisfaction</span></div>
+    <div class="stat"><b>98.6</b><span>% patient satisfaction</span></div>
   </div>
 </section>
 
@@ -602,7 +703,7 @@ body > footer a{color:#fff}
         <div class="contact-line"><span class="label">Hours</span><span>Monday, Wednesday &amp; Thursday<br>9am – 5pm<br><span style="color:#9dc3b6">Call to check current availability.</span></span></div>
       </div>
       <div class="map-box" role="img" aria-label="Map placeholder showing the clinic location at 341 Barlow Moor Road, Chorlton, Manchester M21 7QH">
-        <div class="pin" aria-hidden="true">📍</div>
+        <div class="pin" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 44S9 31.5 9 19a15 15 0 1 1 30 0c0 12.5-15 25-15 25z" fill="#0f4c4c"/><circle cx="24" cy="19" r="6.5" fill="#e7f0ec"/><circle cx="24" cy="19" r="2.8" fill="#c8a24a"/></svg></div>
         <strong>341 Barlow Moor Road</strong>
         <p>Chorlton, South Manchester<br>M21 7QH</p>
         <p style="font-size:.85rem;margin-top:14px">Map loads on the live site.</p>
@@ -618,7 +719,7 @@ body > footer a{color:#fff}
     <div class="footer-grid">
       <div>
         <a class="brand" href="#top" style="margin-bottom:10px">
-          <span class="brand-mark" aria-hidden="true">L</span>
+          <span class="brand-mark footer-mark" aria-hidden="true"><svg viewBox="0 0 48 48" role="img" aria-label="Lockwood Physiotherapy logo"><path d="M38.5 8.5a19.5 19.5 0 1 0 4.6 17.6" fill="none" stroke="#8fb5a6" stroke-width="3.2" stroke-linecap="round"/><circle cx="42.6" cy="29.4" r="3.1" fill="#c8a24a"/><rect x="17.5" y="6.5" width="14" height="5.2" rx="2.6" fill="#e7f0ec"/><rect x="13" y="15" width="18.5" height="5.2" rx="2.6" fill="#cfe0da"/><rect x="14.5" y="23.5" width="17" height="5.2" rx="2.6" fill="#8fb5a6"/><rect x="18.5" y="32" width="12.5" height="5.2" rx="2.6" fill="#5f9684"/></svg></span>
           <span><span class="brand-name">Lockwood Physiotherapy</span>
           <span class="brand-sub">Chorlton · South Manchester</span></span>
         </a>
