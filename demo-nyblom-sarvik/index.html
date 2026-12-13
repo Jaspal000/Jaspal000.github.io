@@ -202,12 +202,19 @@ footer{background:var(--ink);color:#c3cedb;padding:64px 0 0}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero-strip img:first-child{opacity:1}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
-<style>/*parent-navfix-2026-12-13*/@media(max-width:760px){.mainnav .wrap{width:calc(100% - 54px)!important}}</style></head>
+<style>/*parent-navfix-2026-12-13*/@media(max-width:760px){.mainnav .wrap{width:calc(100% - 54px)!important}}</style><style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true">
-<svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#e8e2d5" stroke-width="2.4"><path d="M8 12h48M14 12v34M32 12v34M50 12v34M10 46h44M6 54h52"/></svg>
-<div class="lname">Nyblom &amp; Sarvik</div><div class="lsub">Advokater · Malmö · Sedan 1974</div>
-</div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#e8e2d5" stroke-width="2.4"><path d="M8 12h48M14 12v34M32 12v34M50 12v34M10 46h44M6 54h52"/></svg><div class="lf-name">Nyblom & Sarvik</div><div class="lf-tag">Advokater · Malmö</div><div class="lf-bar"><i></i></div></div></div>
 
 <header>
 <div class="topbar"><div class="wrap">
