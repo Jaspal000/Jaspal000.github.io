@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2072%2072%22%3E%3Crect%20width%3D%2272%22%20height%3D%2272%22%20rx%3D%2210%22%20fill%3D%22%230A1E28%22%2F%3E%3Cg%20transform%3D%22translate%286%2C12%29%20scale%280.88%29%22%3E%3Crect%20x%3D%222%22%20y%3D%226%22%20width%3D%2210%22%20height%3D%2234%22%20fill%3D%22%23F6F1E7%22%2F%3E%3Crect%20x%3D%2215.5%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2220%22%20fill%3D%22%23C8A24B%22%2F%3E%3Crect%20x%3D%2229%22%20y%3D%222%22%20width%3D%2210%22%20height%3D%2238%22%20fill%3D%22%23F6F1E7%22%2F%3E%3Crect%20x%3D%2242.5%22%20y%3D%2220%22%20width%3D%2210%22%20height%3D%2220%22%20fill%3D%22%23C8A24B%22%2F%3E%3Crect%20x%3D%2256%22%20y%3D%226%22%20width%3D%2210%22%20height%3D%2234%22%20fill%3D%22%23F6F1E7%22%2F%3E%3Crect%20x%3D%225%22%20y%3D%2212%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%225%22%20y%3D%2221%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%225%22%20y%3D%2230%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2218.5%22%20y%3D%2226%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2232%22%20y%3D%228%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2232%22%20y%3D%2217%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2232%22%20y%3D%2226%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2245.5%22%20y%3D%2226%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2259%22%20y%3D%2212%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2259%22%20y%3D%2221%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2259%22%20y%3D%2230%22%20width%3D%224%22%20height%3D%222.4%22%20fill%3D%22%230A1E28%22%2F%3E%3Crect%20x%3D%2229%22%20y%3D%220%22%20width%3D%2210%22%20height%3D%222.6%22%20fill%3D%22%23C8A24B%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2242.5%22%20width%3D%2268%22%20height%3D%223.2%22%20fill%3D%22%23C8A24B%22%2F%3E%3Crect%20x%3D%220%22%20y%3D%2248.2%22%20width%3D%2268%22%20height%3D%221.7%22%20fill%3D%22%23E3C078%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <title>Robert Watkins &amp; Company, P.A. — Tampa CPAs since 1980</title>
 <meta name="description" content="Robert Watkins & Company, P.A. — Certified Public Accountants in Tampa, Florida. Tax, accounting and campaign finance since 1980. Request a consultation.">
 <script>history.scrollRestoration="manual";</script>
@@ -245,15 +246,155 @@ footer .fine{margin-top:40px;padding-top:20px;border-top:1px solid rgba(246,241,
   .rv{opacity:1;transform:none}
   .hero h1 .w span{transform:none}
 }
+
+/* ===== UNIVERSAL FLAGSHIP UPGRADE 2026-12-13: bespoke logo, uniform tiles, special header/footer ===== */
+.logo-mark{width:52px;height:40px;flex:0 0 52px;display:block}
+.logo-loader{width:104px;height:80px;display:block;animation:rise .7s var(--ease) both}
+.logo-foot{width:58px;height:44px;flex:0 0 58px;display:block}
+.brand{gap:13px}
+.brand .nm{font-size:18px;letter-spacing:.05em}
+.brand .tg{color:var(--brass2)}
+/* header: ink ledger bar, double total-rule + skyline tick strip */
+header .bar{position:relative;border-bottom:3px solid var(--brass);box-shadow:inset 0 -5px 0 -4px var(--brass2)}
+header.scrolled .bar{box-shadow:inset 0 -5px 0 -4px var(--brass2),0 10px 30px rgba(0,0,0,.35)}
+nav.main a{padding:8px 2px}
+.phone-chip{border-radius:3px;box-shadow:inset 0 -3px 0 rgba(10,30,40,.35)}
+section[id],main[id]{scroll-margin-top:84px}
+/* trust strip: one uniform 3-cell ledger row */
+.trust{display:grid;grid-template-columns:repeat(3,1fr);max-width:820px}
+.trust div{margin:0;padding:4px 16px;line-height:1.55}
+.trust div:first-child{padding-left:0}
+/* stats: uniform flat tiles */
+.stats{padding:46px 0}
+.stats .grid{gap:14px;grid-auto-rows:1fr}
+.stat{background:var(--ink2);border:1px solid rgba(200,162,75,.32);border-top:4px solid var(--brass);padding:22px 20px 18px;display:flex;flex-direction:column;min-height:168px}
+.stat .n{font-size:clamp(38px,4vw,54px)}
+.stat p{margin-top:12px}
+.stat::after{content:"";margin-top:auto;padding-top:16px;height:6px;border-top:2px solid var(--brass);border-bottom:1px solid var(--brass2)}
+/* services: uniform ledger cards, all photo, same anchors */
+.svc-list{border-top:0;display:grid;gap:14px}
+.svc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brass);padding:22px;grid-template-columns:52px 1fr 210px 150px;gap:24px;align-items:stretch;min-height:178px}
+.svc .num{width:46px;height:46px;border:2px solid var(--brass);display:grid;place-items:center;font-size:15px;background:var(--paper)}
+.svc h3{min-height:2.1em}
+.svc p{min-height:4.65em}
+.svc .thumb{width:210px;height:134px;align-self:start}
+.svc .fee{align-self:end;padding-bottom:2px}
+/* firm facts: uniform tiles */
+.firm .facts{gap:12px;grid-auto-rows:1fr}
+.firm .facts div{background:var(--ink2);border:1px solid rgba(200,162,75,.3);border-top:3px solid var(--brass);padding:16px 18px;min-height:104px}
+/* steps: uniform tiles, bottom double-rule anchored */
+.steps .grid{grid-auto-rows:1fr}
+.step{display:flex;flex-direction:column;border-radius:3px;min-height:230px}
+.step h3{min-height:2.2em}
+.step::after{content:"";margin-top:auto;padding-top:18px;height:6px;border-top:2px solid var(--brass);border-bottom:1px solid var(--brass2)}
+/* booking chips: uniform squared ledger tiles */
+.chips{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.chip{border-radius:4px;min-height:104px;padding:16px;display:flex;flex-direction:column}
+.chip small{margin-top:auto;padding-top:12px}
+.b-step{white-space:nowrap}
+.day{min-height:64px;display:grid;place-content:center;gap:3px}
+.time{min-height:48px;display:grid;place-items:center}
+/* visit hours card + faq rows */
+.hours{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--brass);padding:4px 20px}
+.hours div{padding:14px 0}
+.hours div:last-child{border-bottom:0}
+.faq .list{border-top:2px solid var(--ink)}
+/* footer: skyline tick strip, logo lockup, even columns */
+footer{position:relative;padding:64px 0 42px;border-top:3px solid var(--brass)}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:16px;background:repeating-linear-gradient(90deg,rgba(200,162,75,.55) 0 10px,transparent 10px 17px,rgba(246,241,231,.28) 17px 24px,transparent 24px 34px);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+footer .cols{grid-template-columns:1.55fr 1fr .8fr 1fr;gap:36px}
+.foot-brand{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.foot-nm{display:block;font-family:"Archivo";font-weight:900;font-size:19px;letter-spacing:.05em;color:#F6F1E7;line-height:1.05}
+.foot-tg{display:block;font-family:"Archivo";font-weight:500;font-size:9.5px;letter-spacing:.3em;color:var(--brass2);text-transform:uppercase;margin-top:4px}
+footer h4{border-bottom:1px solid rgba(200,162,75,.4);padding-bottom:10px}
+footer .fine{border-top:3px double rgba(200,162,75,.55)}
+@media(max-width:900px){
+  section[id]{scroll-margin-top:112px}
+  header .bar{padding:8px 4vw}
+  .logo-mark{width:44px;height:34px;flex-basis:44px}
+  .brand{gap:11px}.brand .nm{font-size:15.5px}.brand .tg{font-size:8.5px;letter-spacing:.26em}
+  .navrow{padding:0;gap:0;border-top:1px solid rgba(200,162,75,.3)}
+  .navrow .links{padding:12px 16px 12px 4vw;gap:24px;mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent 100%);-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent 100%)}
+  .badge-wrap{flex:0 0 54px;display:grid;place-items:center;background:linear-gradient(90deg,transparent,rgba(8,22,31,.97) 34%);border-left:1px solid rgba(200,162,75,.25)}
+  .navrow .more{margin:0;width:34px;height:34px}
+  /* hero: content height, complete first screen at 390x700 */
+  .hero{min-height:0}
+  .hero .inner{padding:146px 0 0}
+  .hero h1{font-size:40px;margin:14px 0 12px}
+  .hero .lede{font-size:15px;line-height:1.55}
+  .hero .ctas{gap:10px;margin-top:18px}
+  .hero .ctas .btn{padding:15px 20px}
+  .trust{margin-top:18px;padding:11px 0 16px}
+  .trust div{font-size:9.5px;letter-spacing:.09em;padding:2px 10px}
+  .trust div:first-child{padding-left:0}
+  .stats{padding:34px 0}
+  .stats .grid{grid-template-columns:repeat(2,1fr);gap:12px}
+  .stat{min-height:178px;padding:18px 16px 14px}
+  .stat .n{font-size:36px}
+  .stat p{font-size:10.5px;letter-spacing:.1em;line-height:1.6}
+  .svc{grid-template-columns:48px 1fr;grid-template-areas:"thumb thumb" "num text" "num fee";grid-template-rows:auto auto auto;gap:14px 16px;padding:18px;min-height:0}
+  .svc .thumb{grid-area:thumb;width:100%;height:150px;margin:0}
+  .svc .num{grid-area:num;width:44px;height:44px}
+  .svc>div:not(.fee){grid-area:text}
+  .svc .fee{grid-area:fee;text-align:left;align-self:start}
+  .firm .photo{min-height:270px}
+  .firm .copy{padding:48px 6vw 52px}
+  .firm .facts{grid-template-columns:1fr 1fr;gap:10px}
+  .firm .facts div{min-height:132px;padding:14px}
+  .steps .grid{gap:14px}
+  .step{min-height:204px;padding:24px 22px}
+  .step h3{min-height:0}
+  .chips{grid-template-columns:1fr;gap:10px}
+  .chip{min-height:62px;padding:13px 16px;justify-content:center}
+  .chip small{margin-top:3px;padding-top:0}
+  .b-step{font-size:10px;letter-spacing:.07em}
+  footer{padding:52px 0 38px}
+  footer .cols{grid-template-columns:1fr 1fr;gap:30px 24px}
+  footer .cols>div:first-child{grid-column:1/-1}
+}
+@media(max-width:390px){.hero h1{font-size:39px}.trust div{font-size:9px}}
+
+/* flagship iteration 2 */
+.trust div{letter-spacing:.12em}
+.svc h3{min-height:1.05em}.svc p{min-height:3.1em}
+.step{min-height:216px}.step h3{min-height:1.1em}
+.firm .facts div{display:flex;flex-direction:column}
+.firm .facts div::after{content:"";margin-top:auto;padding-top:12px;height:5px;border-top:2px solid var(--brass);border-bottom:1px solid var(--brass2)}
+.faq .list{max-width:100%}
+.faq summary{min-height:44px;align-items:flex-start}
+.visit .grid{align-items:stretch}
+.visit .grid>div:first-child{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--brass);padding:30px 32px}
+@media(max-width:900px){
+  .navrow .links{gap:17px}
+  .navrow a{font-size:11px;letter-spacing:.09em}
+  .hero .inner{padding-top:118px}
+  .hero .ctas .btn{padding:14px 20px}
+  .trust{margin-top:14px;padding:10px 0 14px}
+  .stat{min-height:164px}
+  .svc{align-content:start}
+  .svc h3{min-height:2.1em}.svc p{min-height:4.65em}
+  .svc .fee{line-height:1.65}
+  .svc .fee br{display:block}
+  .svc .fee a{margin-left:0;white-space:nowrap}
+  .firm .facts div{min-height:140px}
+  .b-nav .btn{flex:1}
+  .visit .grid>div:first-child{padding:24px 22px}
+  footer .cols>div:last-child{grid-column:1/-1}
+  footer .cols>div:last-child ul{display:flex;flex-wrap:wrap;gap:4px 22px}
+}
+.trust{max-width:900px}.trust div{font-size:11px;letter-spacing:.1em;padding:4px 18px}.trust div:first-child{padding-left:0}
+@media(max-width:900px){.trust div{font-size:9.5px;letter-spacing:.09em;padding:2px 10px}.trust div:first-child{padding-left:0}}
+.svc-list{grid-auto-rows:1fr}
+@media(max-width:900px){.svc{grid-template-rows:auto 1fr auto}.svc .fee{align-self:end}}
 </style>
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="mark">WATKINS &amp; CO.</div><div class="sub">Tampa · Est. 1980</div></div>
+<div id="loader" aria-hidden="true"><svg class="logo-loader" viewBox="0 0 68 52" role="img" aria-label="" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="10" height="34" fill="#F6F1E7"/><rect x="15.5" y="20" width="10" height="20" fill="#C8A24B"/><rect x="29" y="2" width="10" height="38" fill="#F6F1E7"/><rect x="42.5" y="20" width="10" height="20" fill="#C8A24B"/><rect x="56" y="6" width="10" height="34" fill="#F6F1E7"/><rect x="5" y="12" width="4" height="2.4" fill="#0A1E28"/><rect x="5" y="21" width="4" height="2.4" fill="#0A1E28"/><rect x="5" y="30" width="4" height="2.4" fill="#0A1E28"/><rect x="18.5" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="8" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="17" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="45.5" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="12" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="21" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="30" width="4" height="2.4" fill="#0A1E28"/><rect x="29" y="0" width="10" height="2.6" fill="#C8A24B"/><rect x="0" y="42.5" width="68" height="3.2" fill="#C8A24B"/><rect x="0" y="48.2" width="68" height="1.7" fill="#E3C078"/></svg><div class="mark">WATKINS &amp; CO.</div><div class="sub">Tampa · Est. 1980</div></div>
 
 <header id="siteHeader">
   <div class="bar">
     <a class="brand" href="#top" aria-label="Robert Watkins and Company — home">
-      <span class="mono">W</span>
+      <svg class="logo-mark" viewBox="0 0 68 52" role="img" aria-label="Robert Watkins and Company logo" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="10" height="34" fill="#F6F1E7"/><rect x="15.5" y="20" width="10" height="20" fill="#C8A24B"/><rect x="29" y="2" width="10" height="38" fill="#F6F1E7"/><rect x="42.5" y="20" width="10" height="20" fill="#C8A24B"/><rect x="56" y="6" width="10" height="34" fill="#F6F1E7"/><rect x="5" y="12" width="4" height="2.4" fill="#0A1E28"/><rect x="5" y="21" width="4" height="2.4" fill="#0A1E28"/><rect x="5" y="30" width="4" height="2.4" fill="#0A1E28"/><rect x="18.5" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="8" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="17" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="45.5" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="12" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="21" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="30" width="4" height="2.4" fill="#0A1E28"/><rect x="29" y="0" width="10" height="2.6" fill="#C8A24B"/><rect x="0" y="42.5" width="68" height="3.2" fill="#C8A24B"/><rect x="0" y="48.2" width="68" height="1.7" fill="#E3C078"/></svg>
       <span><span class="nm">WATKINS &amp; CO.</span><br><span class="tg">Tampa · Est. 1980</span></span>
     </a>
     <nav class="main" aria-label="Primary">
@@ -265,7 +406,7 @@ footer .fine{margin-top:40px;padding-top:20px;border-top:1px solid rgba(246,241,
     <div class="links" id="navLinks">
       <a href="#services">What we do</a><a href="#firm">The firm</a><a href="#how">How it works</a><a href="#booking">Consultation</a><a href="#visit">Visit</a><a href="#faq">FAQ</a>
     </div>
-    <button class="more" id="navMore" aria-label="More sections">›</button>
+    <span class="badge-wrap"><button class="more" id="navMore" aria-label="More sections">›</button></span>
   </div>
 </header>
 
@@ -464,7 +605,7 @@ footer .fine{margin-top:40px;padding-top:20px;border-top:1px solid rgba(246,241,
   <div class="wrap">
     <div class="cols">
       <div>
-        <h4>Watkins &amp; Co.</h4>
+        <div class="foot-brand"><svg class="logo-foot" viewBox="0 0 68 52" role="img" aria-label="Robert Watkins and Company logo" xmlns="http://www.w3.org/2000/svg"><rect x="2" y="6" width="10" height="34" fill="#F6F1E7"/><rect x="15.5" y="20" width="10" height="20" fill="#C8A24B"/><rect x="29" y="2" width="10" height="38" fill="#F6F1E7"/><rect x="42.5" y="20" width="10" height="20" fill="#C8A24B"/><rect x="56" y="6" width="10" height="34" fill="#F6F1E7"/><rect x="5" y="12" width="4" height="2.4" fill="#0A1E28"/><rect x="5" y="21" width="4" height="2.4" fill="#0A1E28"/><rect x="5" y="30" width="4" height="2.4" fill="#0A1E28"/><rect x="18.5" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="8" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="17" width="4" height="2.4" fill="#0A1E28"/><rect x="32" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="45.5" y="26" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="12" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="21" width="4" height="2.4" fill="#0A1E28"/><rect x="59" y="30" width="4" height="2.4" fill="#0A1E28"/><rect x="29" y="0" width="10" height="2.6" fill="#C8A24B"/><rect x="0" y="42.5" width="68" height="3.2" fill="#C8A24B"/><rect x="0" y="48.2" width="68" height="1.7" fill="#E3C078"/></svg><span><span class="foot-nm">WATKINS &amp; CO.</span><span class="foot-tg">Tampa · Est. 1980</span></span></div>
         <p>Robert Watkins &amp; Company, P.A. — Certified Public Accountants, Tampa, Florida. Serving businesses, families and candidates since 1980.</p>
       </div>
       <div>
@@ -474,6 +615,16 @@ footer .fine{margin-top:40px;padding-top:20px;border-top:1px solid rgba(246,241,
           <li>Tampa, FL 33606</li>
           <li><a href="tel:+18132543369">(813) 254-3369</a></li>
           <li><a href="mailto:nwatkins@robertwatkins.com">nwatkins@robertwatkins.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sections</h4>
+        <ul>
+          <li><a href="#services">What we do</a></li>
+          <li><a href="#firm">The firm</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#booking">Consultation</a></li>
+          <li><a href="#visit">Visit</a></li>
         </ul>
       </div>
       <div>
