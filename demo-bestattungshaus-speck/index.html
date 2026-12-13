@@ -225,12 +225,19 @@ html{scroll-behavior:auto}
 .hero .plate{transition:none}
 }
 </style>
-</head>
+<style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true">
-<svg width="58" height="70" viewBox="0 0 64 76" fill="none"><path d="M10 72 V32 a22 22 0 0 1 44 0 V72" stroke="#e9e2cf" stroke-width="3"/><path d="M32 22 c6 7.5 6 13.5 0 19 c-6-5.5-6-11.5 0-19z" fill="#c8a15a"/><path d="M32 52 c-7-2-11-7-12-14 c7 1 11 5 12 14z M32 52 c7-2 11-7 12-14 c-7 1-11 5-12 14z" fill="#8fa382"/></svg>
-<div class="lname">Bestattungshaus Speck</div><div class="lsub">Kassel · Vellmar</div>
-</div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" width="58" height="70" viewBox="0 0 64 76" fill="none"><path d="M10 72 V32 a22 22 0 0 1 44 0 V72" stroke="#e9e2cf" stroke-width="3"/><path d="M32 22 c6 7.5 6 13.5 0 19 c-6-5.5-6-11.5 0-19z" fill="#c8a15a"/><path d="M32 52 c-7-2-11-7-12-14 c7 1 11 5 12 14z M32 52 c7-2 11-7 12-14 c-7 1-11 5-12 14z" fill="#8fa382"/></svg><div class="lf-name">Bestattungshaus Speck</div><div class="lf-tag">Kassel · Vellmar</div><div class="lf-bar"><i></i></div></div></div>
 
 <header>
 <div class="hbar">
