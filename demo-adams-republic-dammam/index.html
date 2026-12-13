@@ -127,6 +127,12 @@ section{padding:84px 0;scroll-margin-top:128px}
 .stat .lbl{color:var(--mut);font-size:15px;margin-top:4px}
 /* services uniform photo tiles */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 0 26px}
+.cat-tile{border:1px solid rgba(201,163,92,.26);background:rgba(12,24,48,.6);border-radius:16px;padding:16px 14px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:86px}
+.cat-tile b{color:var(--cream);font-size:16.5px}
+.cat-tile span{font-family:'Cinzel',serif;font-size:10.5px;letter-spacing:.22em;color:var(--sky);direction:ltr}
+.cat-note{text-align:center;color:var(--mut);font-size:15px;margin:-8px auto 24px;max-width:680px}
+@media(max-width:640px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
 .svc{background:var(--panel);border:1px solid rgba(201,163,92,.24);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--ease),border-color .5s var(--ease),box-shadow .5s var(--ease)}
 .svc:hover{transform:translateY(-6px);border-color:var(--brass);box-shadow:0 22px 44px rgba(0,0,0,.5)}
 .svc .ph{height:178px;background-size:cover;background-position:center;position:relative;flex:none}
@@ -409,8 +415,17 @@ footer::before{content:"";display:block;height:3px;background:linear-gradient(90
 <section id="services">
   <div class="wrap">
     <div class="chapter rv"><div class="no">CHAPTER I</div><h2>الخدمات والأسعار</h2>
-      <p>أسعار ومدد معلنة كما هي على Fresha — اختر خدمتك واحجز مباشرة. تتوفر 18 خدمة تشمل الباقات وخدمات الشعر والذقن والعناية بالوجه والبشرة.</p>
+      <p>أسعار ومدد معلنة كما هي على Fresha — اختر خدمتك واحجز مباشرة. تتوفر 18 خدمة، ونطاق الأسعار المعلن على Fresha من 15 إلى 500 ريال.</p>
       <div class="orn"><span class="dia"></span></div></div>
+    <div class="cat-grid rv" aria-label="فئات الخدمات على Fresha">
+      <div class="cat-tile"><b>الباقات الموقّعة</b><span>SIGNATURE PACKAGES</span></div>
+      <div class="cat-tile"><b>خدمات الشعر</b><span>HAIR SERVICES</span></div>
+      <div class="cat-tile"><b>خدمات الذقن</b><span>BEARD SERVICES</span></div>
+      <div class="cat-tile"><b>العناية بالوجه</b><span>FACIAL CARE</span></div>
+      <div class="cat-tile"><b>العناية المتقدمة بالشعر</b><span>ADVANCED HAIR CARE</span></div>
+      <div class="cat-tile"><b>علاجات الشعر وفروة الرأس</b><span>HAIR &amp; SCALP TREATMENTS</span></div>
+    </div>
+    <p class="cat-note">الخدمات والباقات أدناه بأسعارها ومددها المعلنة على Fresha. لأسعار العناية بالوجه والعلاجات المتقدمة وباقي الخدمات الـ18، اطّلع على قائمة Fresha الكاملة أو اتصل بنا على <span class="ltr">+966 50 095 0343</span>.</p>
     <div class="svc-grid" id="svcGrid"></div>
   </div>
 </section>
@@ -526,7 +541,7 @@ footer::before{content:"";display:block;height:3px;background:linear-gradient(90
       <article class="branch rv">
         <div class="ph" style="background-image:var(--img-interior)"><span class="en">AL-SHATI</span><h3>فرع الشاطئ</h3></div>
         <div class="bd">
-          <div class="row"><span class="dia"></span><span><b>العنوان:</b> طريق محمد بن فهد، كافالا بلازا، حي الشاطئ، الدمام</span></div>
+          <div class="row"><span class="dia"></span><span><b>العنوان:</b> طريق محمد بن فهد، كافالا بلازا، حي الشاطئ، الدمام <span class="ltr">32413</span></span></div>
           <div class="row"><span class="dia"></span><span><b>الهاتف:</b> <a href="tel:+966500950343"><span class="ltr">+966 50 095 0343</span></a></span></div>
           <div class="row"><span class="dia"></span><span><b>الأوقات:</b> يومياً 12 ظهراً – 12 منتصف الليل · الجمعة 12:30 ظهراً – 11 مساءً</span></div>
           <div class="row"><span class="dia"></span><span><b>التقييم:</b> <span class="ltr">4.9 ★</span> على Fresha · <span class="ltr">4,202</span> تقييم</span></div>
@@ -537,7 +552,7 @@ footer::before{content:"";display:block;height:3px;background:linear-gradient(90
         <div class="ph" style="background-image:var(--img-tools)"><span class="en">AL SHULAH</span><h3>فرع الشعلة</h3></div>
         <div class="bd">
           <div class="row"><span class="dia"></span><span><b>العنوان:</b> طريق الأمير متعب، بجوار أسواق المزرعة، حي الشعلة، الدمام</span></div>
-          <div class="row"><span class="dia"></span><span><b>التقييم:</b> <span class="ltr">4.9 ★</span> على Fresha · حائز <span class="ltr">Best in Class</span></span></div>
+          <div class="row"><span class="dia"></span><span><b>التقييم:</b> <span class="ltr">4.9 ★</span> على Fresha · <span class="ltr">1,329</span> تقييم · حائز <span class="ltr">Best in Class</span></span></div>
           <div class="row"><span class="dia"></span><span><b>الخدمات:</b> قص شعر، حلاقة ذقن، بروتين الشعر وتسريح — بنفس أسعار Fresha المعلنة</span></div>
           <div class="row"><span class="dia"></span><span><b>الحجز:</b> عبر Fresha أو بالاتصال بفرع الشاطئ <span class="ltr">+966 50 095 0343</span></span></div>
           <a class="btn btn-ghost" href="tel:+966500950343">اتصل للاستفسار</a>
@@ -573,8 +588,8 @@ footer::before{content:"";display:block;height:3px;background:linear-gradient(90
       <a href="#services">الخدمات</a><a href="#packages">الباقات</a><a href="#book">الحجز</a><a href="#team">الفريق</a><a href="#reviews">التقييمات</a><a href="#branches">الفروع</a><a href="#faq">الأسئلة الشائعة</a>
     </nav>
     <div class="foot-grid">
-      <div class="foot-cell"><h4>فرع الشاطئ</h4><p>طريق محمد بن فهد، كافالا بلازا<br>حي الشاطئ، الدمام</p></div>
-      <div class="foot-cell"><h4>تواصل معنا</h4><p><a href="tel:+966500950343"><span class="ltr">+966 50 095 0343</span></a><br>إنستغرام <a href="https://www.instagram.com/adams_republic/" target="_blank" rel="noopener"><span class="ltr">@adams_republic</span></a></p></div>
+      <div class="foot-cell"><h4>فرع الشاطئ</h4><p>طريق محمد بن فهد، كافالا بلازا<br>حي الشاطئ، الدمام <span class="ltr">32413</span></p></div>
+      <div class="foot-cell"><h4>تواصل معنا</h4><p><a href="tel:+966500950343"><span class="ltr">+966 50 095 0343</span></a><br>إنستغرام <a href="https://www.instagram.com/adams_republic/" target="_blank" rel="noopener"><span class="ltr">@adams_republic</span></a> · نحو <span class="ltr">5.2K</span> متابع</p></div>
       <div class="foot-cell"><h4>أوقات العمل</h4><p>يومياً: 12 ظهراً – 12 منتصف الليل<br>الجمعة: 12:30 ظهراً – 11 مساءً</p></div>
     </div>
     <p class="disclosure">إفصاح: هذه صفحة عرض تجريبية (Demo) أُعدّت لعرض تصميم مقترح لموقع Adam's Republic، وليست الموقع الرسمي بعد. الأسعار والأوقات والتقييمات مأخوذة من صفحة الصالون على Fresha (4.9 ★ · 4,202 تقييم · Best in Class 2026)، والصور توضيحية مولّدة وليست صوراً حقيقية من داخل الصالون، ونظام الحجز في الصفحة محاكاة للعرض ولا يرسل طلباً فعلياً. للحجز الحقيقي: <span class="ltr">+966 50 095 0343</span>.</p>
@@ -624,9 +639,9 @@ var SERVICES=[
  {id:"wash",ar:"غسيل الشعر",en:"HAIR SHAMPOO",price:15,dur:"5 دقائق",img:"var(--img-shave)",pos:"78% 20%"}
 ];
 var PACKAGES=[
- {id:"pkg1",ar:"الباقة الكلاسيكية",en:"CLASSIC PACKAGE",price:139,dur:"ساعة واحدة",items:["3 خدمات في جلسة واحدة","وفّر 7% على Fresha"],icon:"✦"},
- {id:"pkg2",ar:"باقة رجال الأعمال",en:"BUSINESS MEN PACKAGE",price:184,dur:"ساعة و20 دقيقة",items:["4 خدمات في جلسة واحدة","وفّر 5% على Fresha"],icon:"♛",featured:true},
- {id:"pkg3",ar:"باقة رئيس الجمهورية",en:"MR. PRESIDENT PACKAGE",price:399,dur:"ساعتان",items:["6 خدمات في جلسة واحدة","وفّر 9% على Fresha"],icon:"♜"}
+ {id:"pkg1",ar:"الباقة الكلاسيكية",en:"CLASSIC PACKAGE",price:139,dur:"ساعة واحدة",items:["3 خدمات في جلسة واحدة","من الباقات الموقّعة على Fresha"],icon:"✦"},
+ {id:"pkg2",ar:"باقة رجال الأعمال",en:"BUSINESS MEN PACKAGE",price:184,dur:"ساعة و20 دقيقة",items:["4 خدمات في جلسة واحدة","من الباقات الموقّعة على Fresha"],icon:"♛",featured:true},
+ {id:"pkg3",ar:"باقة رئيس الجمهورية",en:"MR. PRESIDENT PACKAGE",price:399,dur:"ساعتان",items:["6 خدمات في جلسة واحدة","من الباقات الموقّعة على Fresha"],icon:"♜"}
 ];
 var TEAM=[{ar:"هشام",en:"HISHAM"},{ar:"أيمن",en:"AYMAN"},{ar:"أكرم",en:"AKRAM"},{ar:"موها",en:"MOHA"},{ar:"أمين",en:"AMEEN"}];
 var REVIEWS=[
@@ -635,7 +650,7 @@ var REVIEWS=[
  {q:"«خدمه مميزه»",who:"Marwan Q"},
  {q:"“Great as always!”",who:"Abdulah A"},
  {q:"“The best in the area”",who:"Ahmed R"},
- {q:"«ممتاز»",who:"عبد السلام"}
+ {q:"“Had a fantastic experience getting my haircut and full grooming services done with Ayman…”",who:"Anonymous · Fresha"}
 ];
 function el(html){var d=document.createElement("div");d.innerHTML=html;return d.firstElementChild;}
 /* services tiles */
