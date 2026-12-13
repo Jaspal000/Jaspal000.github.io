@@ -315,11 +315,55 @@ footer a{color:var(--brass2);text-decoration:none}
   .hero-band .kb:nth-child(1){opacity:1}
   .ws .w,.rise{opacity:1;transform:none}
 }
+
+/* ===== WAVE5 UNIVERSAL FLAGSHIP UPGRADE 2026-12-13 ===== */
+.nameplate{display:flex;align-items:center;gap:14px}
+.np-mark{--logo-a:#0F1F33;--logo-b:#B08D57;width:56px;height:56px;flex:none}
+.np-wm{display:block}
+#loader .loader-mark{--logo-a:#F7F2E8;--logo-b:#C9A86A;width:92px;height:92px}
+.mast{border-bottom:2px solid var(--brass)}
+footer{border-top:3px solid var(--brass)}
+footer .wrap{align-items:center}
+footer .f-lock{display:flex;align-items:center;gap:13px;flex:1 1 100%;padding-bottom:18px;border-bottom:1px solid var(--line-dark)}
+footer .f-mark{--logo-a:#F7F2E8;--logo-b:#C9A86A;width:52px;height:52px;flex:none}
+footer .f-name{font-family:"Cormorant",Georgia,serif;font-weight:700;font-size:25px;color:var(--paper);line-height:1.05}
+footer .f-name em{color:var(--brass2)}
+footer .f-name small{display:block;font-family:inherit;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:rgba(247,242,232,.6);margin-top:5px}
+/* uniform ledger rows + tiles + members */
+.rows .row{align-items:center}
+.row .num{text-align:left}
+.row .arr{justify-self:end;width:40px;text-align:center}
+.tile-grid{align-items:stretch}
+.tile{display:flex;flex-direction:column;height:100%}
+.tile figure{display:flex;flex-direction:column;height:100%;margin:0}
+.tile figcaption{flex:1;display:flex;flex-direction:column}
+.tile figcaption b{min-height:2.3em}
+.tile figcaption span{flex:1}
+.team-grid{align-items:stretch}
+.member{height:100%;box-sizing:border-box}
+.counters .c-row{align-items:center}
+@media (max-width:640px){
+  .np-mark{width:44px;height:44px}
+  .nameplate{gap:11px}
+  nav.main{padding-right:52px}
+  nav.main .wrap{
+    -webkit-mask-image:linear-gradient(90deg,#000 74%,transparent 99%);mask-image:linear-gradient(90deg,#000 74%,transparent 99%)}
+  nav.main::after{right:10px;width:30px;height:30px}
+  .tile figcaption b{min-height:0}
+  footer .f-name{font-size:22px}
+}
+
+/* WAVE5 fix round 2 */
+
+.counters .c-num .count{font-size:inherit}
 </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23F7F2E8%22%2F%3E%3Cpath%20d%3D%22M7%2042V24l6-6%206%206v18%22%20fill%3D%22none%22%20stroke%3D%22%230F1F33%22%20stroke-width%3D%223.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M23%2042V16l4-5%205%205%204-5%205%205v26%22%20fill%3D%22none%22%20stroke%3D%22%23B08D57%22%20stroke-width%3D%223.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M45%2042V24l6-6%206%206v18%22%20fill%3D%22none%22%20stroke%3D%22%230F1F33%22%20stroke-width%3D%223.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M29%2042V30h6v12M11%2032h4M49%2032h4%22%20stroke%3D%22%23B08D57%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M5%2050q7-6%2014%200t14%200%2014%200%2012%200%22%20fill%3D%22none%22%20stroke%3D%22%23B08D57%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M12%2057q7-5%2013%200t13%200%2014%200%22%20fill%3D%22none%22%20stroke%3D%22%230F1F33%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.75%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="bra-mark" viewBox="0 0 64 64"><path d="M7 42V24l6-6 6 6v18" fill="none" stroke="var(--logo-a)" stroke-width="3.4" stroke-linejoin="round"/><path d="M23 42V16l4-5 5 5 4-5 5 5v26" fill="none" stroke="var(--logo-b)" stroke-width="3.4" stroke-linejoin="round"/><path d="M45 42V24l6-6 6 6v18" fill="none" stroke="var(--logo-a)" stroke-width="3.4" stroke-linejoin="round"/><path d="M29 42V30h6v12M11 32h4M49 32h4" stroke="var(--logo-b)" stroke-width="2.6"/><path d="M5 50q7-6 14 0t14 0 14 0 12 0" fill="none" stroke="var(--logo-b)" stroke-width="3.2" stroke-linecap="round"/><path d="M12 57q7-5 13 0t13 0 14 0" fill="none" stroke="var(--logo-a)" stroke-width="2.6" stroke-linecap="round" opacity=".75"/></symbol></defs></svg>
 
 <div id="loader" aria-hidden="true">
+  <svg class="loader-mark" aria-hidden="true"><use href="#bra-mark"/></svg>
   <div class="l-name">De Brabandere <em>&amp; Partners</em></div>
   <div class="l-sub">Advocaten · Gent</div>
   <div class="l-bar"><i></i></div>
@@ -335,8 +379,8 @@ footer a{color:var(--brass2);text-decoration:none}
 <header class="mast">
   <div class="wrap">
     <a class="nameplate" href="#top" aria-label="De Brabandere en Partners — naar boven">
-      <span class="np-name">De Brabandere <em>&amp; Partners</em></span>
-      <span class="np-sub">Advocatenkantoor · Gent</span>
+      <svg class="np-mark" aria-hidden="true"><use href="#bra-mark"/></svg><span class="np-wm"><span class="np-name">De Brabandere <em>&amp; Partners</em></span>
+      <span class="np-sub">Advocatenkantoor · Gent</span></span>
     </a>
     <a class="mast-cta" href="mailto:info@debrabandere-partners.be"><span class="mail">✉</span> info@debrabandere-partners.be</a>
   </div>
@@ -562,6 +606,7 @@ footer a{color:var(--brass2);text-decoration:none}
 
 <footer>
   <div class="wrap">
+    <div class="f-lock"><svg class="f-mark" aria-hidden="true"><use href="#bra-mark"/></svg><span class="f-name">De Brabandere <em>&amp; Partners</em><small>Advocatenkantoor · Gent</small></span></div>
     <div class="disclosure">Demo-website, gebouwd ter illustratie voor De Brabandere &amp; Partners. De foto's zijn illustratief en tonen niet het echte kantoor of de echte advocaten. Tarieven, openingsuren en rechtsgebieden worden bij de live versie ingevuld met de gegevens van het kantoor.</div>
     <div>© 2026 De Brabandere &amp; Partners — demo</div>
   </div>
