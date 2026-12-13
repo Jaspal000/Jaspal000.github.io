@@ -244,20 +244,160 @@ footer .fine{max-width:1240px;margin:0 auto;padding:0 24px 30px;font-size:11.5px
   .hero .plate .frame img:nth-child(n+2){display:none}
 }
 </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2210%22%20fill%3D%22%23f4efe4%22%2F%3E%3Cg%20stroke%3D%22%23101e2c%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M7%2047%20C13%206%2051%206%2057%2047%22%20stroke-width%3D%224%22%2F%3E%3Cpath%20d%3D%22M32%2017%20V47%22%20stroke-width%3D%223.5%22%2F%3E%3Cpath%20d%3D%22M17%2029%20H47%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M17%2029%20L11.5%2038%20M17%2029%20L22.5%2038%20M47%2029%20L41.5%2038%20M47%2029%20L52.5%2038%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M10.5%2038%20Q17%2043.5%2023.5%2038%20M40.5%2038%20Q47%2043.5%2053.5%2038%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M4%2047%20H60%22%20stroke-width%3D%223.5%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M8%2054%20q6-4.5%2012%200%20t12%200%20t12%200%20t12%200%22%20fill%3D%22none%22%20stroke%3D%22%23a5854f%22%20stroke-width%3D%222.5%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2212.5%22%20r%3D%223.2%22%20fill%3D%22%23a5854f%22%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#101e2c">
+
+<style id="flagship-override">
+/* ===== Universal Flagship upgrade 2026-12-13: bespoke logo, uniform tiles, special header/footer ===== */
+/* --- logo lockup --- */
+.lockup{display:inline-flex;align-items:center;gap:13px;text-decoration:none;color:var(--ink)}
+.lockup .mark{width:48px;height:48px;flex:0 0 auto}
+.lockup .wm{display:flex;flex-direction:column;gap:3px}
+.lockup .wordmark{font-size:31px;line-height:1;white-space:nowrap}
+.lockup .wm-sub{font-family:var(--sans);font-size:9px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--brass-d);white-space:nowrap}
+footer .lockup{color:var(--paper)}
+footer .lockup .mark{width:46px;height:46px}
+footer .lockup .wordmark{font-size:27px;color:var(--paper)}
+footer .lockup .wm-sub{color:#c9a45c}
+#loader .mark{width:92px;height:92px;color:var(--paper)}
+#loader .mono{font-size:27px;letter-spacing:.02em}
+/* --- special header: brass double rule, compact --- */
+.masthead{border-bottom:4px double var(--brass-d)}
+.masthead .wrap{padding:13px 24px 12px;align-items:center;flex-wrap:nowrap}
+.topbar .wrap{padding:7px 24px}
+/* --- hero CTAs equal, trust even --- */
+.hero .ctas{display:grid;grid-template-columns:1fr 1fr;max-width:540px}
+.hero .ctas .btn{text-align:center;padding:15px 10px}
+.hero .trust{justify-content:space-between;gap:14px;max-width:540px}
+.hero .trust>span{white-space:nowrap}
+.rail .rail-cta{font-size:12px;letter-spacing:.1em;padding:13px 6px;white-space:nowrap}
+/* --- counters: fix nested-div bug, uniform system --- */
+.counters>div{padding:24px 22px 22px;border-right:1px solid var(--line-l);display:flex;flex-direction:column}
+.counters>div:last-child{border-right:0}
+.counters>div>.n,.counters>div>.l{padding:0;border:0!important}
+.counters .n{font-size:42px}
+.counters .n::before{content:"";display:block;width:26px;height:2px;background:var(--brass);margin-bottom:12px}
+.counters .l{margin-top:10px}
+/* --- journey: fix nested-div bug, uniform tiles, bottom-anchored motif --- */
+.journey>div{padding:22px 20px 20px;border-right:1px solid var(--line);background:var(--card);display:flex;flex-direction:column}
+.journey>div:last-child{border-right:0}
+.journey>div>.n{padding:0;border:0!important;display:flex;justify-content:space-between;align-items:center}
+.journey>div>.n::after{content:"◆";font-size:8px;color:var(--brass)}
+.journey h3{margin:10px 0 7px}
+.journey p{flex:1}
+.journey>div::after{content:"";width:26px;height:2px;background:var(--brass);margin-top:16px}
+/* --- firm tiles: uniform media chip, equal heights, anchored caption rule --- */
+.tiles{counter-reset:tile}
+.tiles figure{display:flex;flex-direction:column;height:100%}
+.tiles .im{position:relative;flex:0 0 auto}
+.tiles .im::after{counter-increment:tile;content:counter(tile,decimal-leading-zero);position:absolute;top:12px;left:12px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;background:var(--ink);color:var(--paper);border:1px solid var(--brass);font-family:var(--serif);font-weight:700;font-size:15px}
+.tiles figcaption{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.tiles figcaption p{flex:1;margin-top:6px}
+.tiles figcaption::after{content:"";width:26px;height:2px;background:var(--brass);margin-top:14px}
+/* --- booking service tiles: uniform numbered system --- */
+.svcgrid{counter-reset:svc}
+.svcbtn{position:relative;padding:16px 18px 16px 56px;min-height:78px;color:var(--ink)}
+.svcbtn::before{counter-increment:svc;content:counter(svc,decimal-leading-zero);position:absolute;left:17px;top:17px;font-family:var(--serif);font-weight:700;font-size:17px;color:var(--brass-d)}
+.svcbtn.sel::before{color:#c9a45c}
+/* --- FAQ uniform indicator --- */
+.faq summary{position:relative;padding-right:36px}
+.faq summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-family:var(--sans);font-size:22px;font-weight:400;color:var(--brass-d)}
+.faq details[open] summary::after{content:"–"}
+/* --- special footer: brass double rule, even columns --- */
+footer{border-top:4px double var(--brass)}
+footer .wrap{padding:44px 24px 30px;align-items:start}
+footer h4::after{content:"";display:block;width:26px;height:2px;background:var(--brass);margin-top:9px}
+footer p,footer li{line-height:1.7}
+footer .fine{padding:0 24px 28px}
+/* --- mobile --- */
+@media (max-width:900px){
+  .topbar .wrap{padding:6px 20px}
+  .topbar,.openpill{font-size:10.5px;letter-spacing:.12em}
+  .masthead .wrap{padding:10px 20px 9px}
+  .lockup{gap:10px}
+  .lockup .mark{width:38px;height:38px}
+  .lockup .wordmark{font-size:22.5px}
+  .lockup .wm-sub{font-size:7.5px;letter-spacing:.26em}
+  /* nav: badge in clear space, outside the fade mask */
+  .mobilenav .row{padding:0 54px 0 20px;-webkit-mask-image:linear-gradient(90deg,#000 84%,transparent 97%);mask-image:linear-gradient(90deg,#000 84%,transparent 97%)}
+  .mobilenav a{padding:11px 14px 11px 0;font-size:12px}
+  .mobilenav .more{right:9px;width:32px;height:32px;background:var(--ink);color:#c9a45c;font-size:18px;box-shadow:0 2px 8px rgba(16,30,44,.35)}
+  .kicker{font-size:10.5px;letter-spacing:.2em;white-space:nowrap}
+  .kicker::before{width:24px;margin-right:8px}
+  .hero{padding:20px 0 38px;gap:24px}
+  .hero .ctas{grid-template-columns:1fr;max-width:none}
+  .hero .ctas .btn{padding:14px 10px}
+  .hero .trust{font-size:12px;gap:8px;max-width:none}
+  .hero .trust .stars{font-size:12.5px;letter-spacing:.06em}
+  /* counters 2x2 uniform */
+  .counters>div{padding:20px 18px 18px}
+  .counters>div:nth-child(2){border-right:0}
+  .counters>div:nth-child(1),.counters>div:nth-child(2){border-bottom:1px solid var(--line-l)}
+  .counters .n{font-size:38px}
+  .counters .l{min-height:2.7em;line-height:1.5}
+  /* ledger: uniform stacked rows, no squeezed column */
+  .ledger thead{display:none}
+  .ledger,.ledger tbody{display:block}
+  .ledger tr{display:grid;grid-template-columns:42px 1fr auto;grid-template-areas:"no svc go" ". fee fee";column-gap:12px;padding:17px 2px 15px;border-bottom:1px solid var(--line);align-items:start}
+  .ledger td{padding:0;border-bottom:0}
+  .ledger td.no{grid-area:no;font-size:20px;padding-top:2px}
+  .ledger td.svc{grid-area:svc;font-size:19.5px}
+  .ledger td.svc small{max-width:none;margin-top:4px}
+  .ledger td.fee{grid-area:fee;margin-top:9px;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass-d)}
+  .ledger td:nth-child(4){display:block;grid-area:go;padding-top:4px}
+  .ledger .go{font-size:12px}
+  /* journey 2x2 uniform */
+  .journey>div{padding:19px 16px 17px}
+  .journey>div:nth-child(2){border-right:0}
+  .journey>div:nth-child(1),.journey>div:nth-child(2){border-bottom:1px solid var(--line)}
+  .journey h3{font-size:19px;min-height:2.5em}
+  .journey p{font-size:13px;line-height:1.6}
+  /* tiles stacked uniform */
+  .tiles{gap:18px}
+  .tiles figcaption p{min-height:42px}
+  .booker .steps span{font-size:10.5px;letter-spacing:.12em;white-space:nowrap;padding:13px 4px}
+  .svcbtn{min-height:74px;padding:15px 16px 15px 54px}
+  .svcbtn b{font-size:18.5px}
+  /* footer even, no voids */
+  footer .wrap{padding:36px 20px 24px;gap:27px}
+  footer .lockup .mark{width:42px;height:42px}
+  footer .lockup .wordmark{font-size:24px}
+  footer h4{margin-bottom:9px}
+  footer p,footer li{line-height:1.65}
+  footer .fine{padding:0 20px 26px}
+}
+
+/* WAVE5 FIX 2026-12-13: mobile nav reserved clear zone — scroll row ends 54px before edge, text fades inside row, badge sits in clear paper space */
+@media (max-width:900px){
+  .mobilenav{padding-right:54px}
+  .mobilenav .row{padding:0 8px 0 20px;-webkit-mask-image:linear-gradient(90deg,#000 76%,transparent 99%);mask-image:linear-gradient(90deg,#000 76%,transparent 99%)}
+  .mobilenav .more{right:11px}
+}
+</style>
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="mono">TALF</div><div class="rule"></div><div class="sub">The Associate Law Firm · Newcastle</div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="talf-mark" viewBox="0 0 64 64">
+<path d="M7 47 C13 6 51 6 57 47" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+<path d="M15.5 30 V47 M48.5 30 V47" stroke="currentColor" stroke-width="2" opacity=".5"/>
+<path d="M32 17 V47" stroke="currentColor" stroke-width="3.5"/>
+<path d="M17 29 H47" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path d="M17 29 L11.5 38 M17 29 L22.5 38 M47 29 L41.5 38 M47 29 L52.5 38" stroke="currentColor" stroke-width="2"/>
+<path d="M10.5 38 Q17 43.5 23.5 38 M40.5 38 Q47 43.5 53.5 38" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+<path d="M4 47 H60" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M8 54 q6-4.5 12 0 t12 0 t12 0 t12 0" fill="none" stroke="#b08d57" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="32" cy="12.5" r="3.2" fill="#b08d57"/>
+</symbol></defs></svg>
+<div id="loader" aria-hidden="true"><svg class="mark" aria-hidden="true"><use href="#talf-mark"/></svg><div class="mono">The Associate <span style="color:#c9a45c">Law Firm</span></div><div class="rule"></div><div class="sub">The Associate Law Firm · Newcastle</div></div>
 
 <div class="topbar"><div class="wrap"><span>Solicitors <span class="dot">·</span> Heaton, Newcastle upon Tyne</span><span class="openpill" id="openPillTop"><i></i><span id="openTextTop">—</span></span></div></div>
 <header class="masthead"><div class="wrap">
-  <a class="wordmark" href="#top">The Associate <em>Law Firm</em></a>
+  <a class="lockup" href="#top" aria-label="The Associate Law Firm — home"><svg class="mark" aria-hidden="true"><use href="#talf-mark"/></svg><span class="wm"><span class="wordmark">The Associate <em>Law Firm</em></span><span class="wm-sub">Solicitors · Heaton, Newcastle</span></span></a>
   <div class="meta"><b>SRA No. 487841</b> &nbsp;·&nbsp; Est. 2008<br>184 Chillingham Road, NE6 5BU</div>
 </div></header>
 
 <nav class="mobilenav" aria-label="Sections"><div class="row" id="mnavRow">
   <a href="#services">Services</a><a href="#matter">Your matter</a><a href="#firm">The firm</a><a href="#reviews">Reviews</a><a href="#book">Book</a><a href="#visit">Visit</a><a href="#faq">Questions</a>
-  <span class="more" aria-hidden="true">›</span>
-</div></nav>
+</div><span class="more" aria-hidden="true">›</span></nav>
 
 <div class="shell" id="top">
   <aside class="rail" aria-label="Dossier">
@@ -467,7 +607,7 @@ footer .fine{max-width:1240px;margin:0 auto;padding:0 24px 30px;font-size:11.5px
 
 <footer>
   <div class="wrap">
-    <div><a class="wordmark" href="#top">The Associate <em>Law Firm</em></a>
+    <div><a class="lockup" href="#top" aria-label="The Associate Law Firm — back to top"><svg class="mark" aria-hidden="true"><use href="#talf-mark"/></svg><span class="wm"><span class="wordmark">The Associate <em>Law Firm</em></span><span class="wm-sub">Solicitors · Heaton, Newcastle</span></span></a>
       <p style="margin-top:12px">Solicitors — wills, probate, family law and property. Heaton, Newcastle upon Tyne. SRA No. 487841.</p></div>
     <div><h4>Contact</h4><ul><li>184 Chillingham Road, Heaton</li><li>Newcastle upon Tyne NE6 5BU</li><li><a href="tel:+441916403822">0191 640 3822</a></li><li><a href="mailto:info@talf.co.uk">info@talf.co.uk</a></li><li>Mon–Fri, 9am–5pm</li></ul></div>
     <div><h4>Practice areas</h4><ul><li>Wills &amp; Estate Planning</li><li>Probate &amp; Estate Administration</li><li>Contentious Probate</li><li>Family Law</li><li>Purchase &amp; Sale of Properties</li></ul></div>
