@@ -288,10 +288,71 @@ footer .disc{padding-top:20px;font-size:13px;line-height:1.7;color:#8fa8a3}
   .rv{opacity:1;transform:none}
   .hero-card h1 .w i{transform:none}
 }
+
+/* ===== WAVE5 UNIVERSAL FLAGSHIP UPGRADE 2026-12-13 ===== */
+.logo-mark{--logo-a:#0b3b3e;--logo-b:#fff;padding:5px;box-sizing:border-box}
+#loader .loader-mark{--logo-a:#ffc400;--logo-b:#fff;width:76px;height:76px}
+header{border-bottom:3px solid var(--teal);box-shadow:0 3px 0 var(--yellow)}
+.brand .bn span{color:var(--teal2)}
+footer{border-top:5px solid var(--yellow)}
+footer .f-lock{display:flex;gap:14px;align-items:center}
+footer .f-mark{--logo-a:#ffc400;--logo-b:#fff;width:52px;height:52px;flex:none;background:#ffffff14;border:1px solid #ffffff2e;border-radius:10px;padding:6px;box-sizing:border-box}
+footer .f-top{align-items:start}
+footer .f-top>div:last-child{line-height:1.9;text-align:right}
+/* uniform tile system: 3x2, every tile media band + title anchor + pinned link */
+.tiles{grid-template-columns:repeat(3,1fr);align-items:stretch}
+.tile{height:100%}
+.tile .ph{aspect-ratio:16/10;flex:none;position:relative}
+.tile .ph-graphic{display:flex;align-items:center;justify-content:space-between;padding:0 26px;box-sizing:border-box}
+.tile.solid .ph-graphic{background:linear-gradient(135deg,var(--teal3),var(--teal))}
+.tile.yellow .ph-graphic{background:linear-gradient(135deg,var(--yellow2),var(--yellow))}
+.tile .tile-mark{width:74px;height:74px}
+.tile.solid .tile-mark{--logo-a:#ffc400;--logo-b:#fff}
+.tile.yellow .tile-mark{--logo-a:#0b3b3e;--logo-b:#fff}
+.tile .ph-graphic .num{font-size:56px}
+.tile .tx h3{min-height:2.3em}
+.tile .tx a{margin-top:auto;padding-top:10px}
+.steps{align-items:stretch}.step{display:flex;flex-direction:column;height:100%;box-sizing:border-box}
+.step h3{min-height:2.2em}.step p{flex:1}
+.stats .s-in{align-items:stretch}
+.stat{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:6px}
+.stat span{min-height:2.6em;display:flex;align-items:flex-start}
+@media (max-width:560px){
+  .hd{padding-bottom:0}
+  nav.main{flex:1 1 calc(100% - 40px);margin:8px 26px 0 -14px;padding:0 6px 8px 14px;
+    -webkit-mask-image:linear-gradient(90deg,#000 74%,transparent 99%);mask-image:linear-gradient(90deg,#000 74%,transparent 99%)}
+  .navfade{right:5px;bottom:12px;width:30px;height:30px;font-size:17px}
+  .tiles{gap:12px}
+  .tile .ph{aspect-ratio:4/3}
+  .tile .ph-graphic{padding:0 14px}
+  .tile .tile-mark{width:46px;height:46px}
+  .tile .ph-graphic .num{font-size:34px}
+  .tile .tx h3{min-height:2.3em}
+  footer .f-top>div:last-child{text-align:left}
+  footer .f-lock{align-items:flex-start}
+}
+
+/* WAVE5 fix round 2 */
+
+.stat b .count,.stat b .st{font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;min-height:0;display:inline}
+.stat>span{min-height:2.6em}
+@media (max-width:900px){.tiles{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tiles{grid-template-columns:1fr 1fr;gap:12px}.tile .tx h3{font-size:14.5px;overflow-wrap:anywhere}}
+
+/* WAVE5 fix round 3 */
+
+@media (max-width:560px){
+  .hd{gap:8px}.brand{gap:8px}.mark{width:36px;height:36px}
+  .brand .bn strong{font-size:14.5px;white-space:nowrap}
+  .brand .bn span{font-size:9px;letter-spacing:.19em;white-space:nowrap}
+  .hd .callbtn{padding:8px 11px;font-size:13px}
+}
 </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23ffc400%22%2F%3E%3Cpath%20d%3D%22M48%2019A19%2019%200%201%200%2048%2045%22%20fill%3D%22none%22%20stroke%3D%22%230b3b3e%22%20stroke-width%3D%227%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M43%2025A11.5%2011.5%200%201%200%2043%2039%22%20fill%3D%22none%22%20stroke%3D%22%23ffffff%22%20stroke-width%3D%225%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M32%2024c3.6%204.6%205.4%207.4%205.4%2010.2a5.4%205.4%200%201%201-10.8%200C26.6%2031.4%2028.4%2028.6%2032%2024z%22%20fill%3D%22%230b3b3e%22%2F%3E%3Cpath%20d%3D%22M45%2014v10M45%2040v10%22%20stroke%3D%22%230b3b3e%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="lmark">CC <b>PLUMBING</b></div><div class="lsub">Liverpool · Open 24 Hours</div><div class="lbar"><i></i></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="cc-mark" viewBox="0 0 64 64"><path d="M48 19A19 19 0 1 0 48 45" fill="none" stroke="var(--logo-a)" stroke-width="7" stroke-linecap="round"/><path d="M43 25A11.5 11.5 0 1 0 43 39" fill="none" stroke="var(--logo-b)" stroke-width="5" stroke-linecap="round"/><path d="M32 24c3.6 4.6 5.4 7.4 5.4 10.2a5.4 5.4 0 1 1-10.8 0C26.6 31.4 28.4 28.6 32 24z" fill="var(--logo-a)"/><path d="M45 14v10M45 40v10" stroke="var(--logo-a)" stroke-width="4" stroke-linecap="round"/></symbol></defs></svg>
+<div id="loader" aria-hidden="true"><svg class="loader-mark" aria-hidden="true"><use href="#cc-mark"/></svg><div class="lmark">CC <b>PLUMBING</b></div><div class="lsub">Liverpool · Open 24 Hours</div><div class="lbar"><i></i></div></div>
 
 <div class="util"><div class="u-in">
   <span><span class="dot"></span><b>Open now</b> — 24 hours a day, 7 days a week</span>
@@ -301,7 +362,7 @@ footer .disc{padding-top:20px;font-size:13px;line-height:1.7;color:#8fa8a3}
 
 <header><div class="hdwrap hd">
   <a class="brand" href="#top" aria-label="CC Plumbing Services Ltd — home">
-    <span class="mark">CC</span>
+    <svg class="mark logo-mark" aria-hidden="true"><use href="#cc-mark"/></svg>
     <span class="bn"><strong>CC Plumbing Services</strong><span>Plumbing · Heating · Bathrooms</span></span>
   </a>
   <a class="callbtn" href="tel:+447766021893">Call Jay</a>
@@ -363,10 +424,12 @@ footer .disc{padding-top:20px;font-size:13px;line-height:1.7;color:#8fa8a3}
       <div class="tx"><h3>Kitchen plumbing</h3><p>Sinks, taps, dishwashers and waste — fitted and left working, not just connected.</p><a href="#book" data-service="Kitchen plumbing">Request a kitchen visit →</a></div>
     </article>
     <article class="tile solid rv">
-      <div class="tx"><span class="num">01</span><h3>Leaks, taps &amp; cisterns</h3><p>Dripping taps, running cisterns, slow leaks — the small jobs that quietly cost you money, sorted fast.</p><a href="#book" data-service="Dripping tap">Request a repair visit →</a></div>
+      <div class="ph ph-graphic"><svg class="tile-mark" aria-hidden="true"><use href="#cc-mark"/></svg><span class="num">01</span></div>
+      <div class="tx"><h3>Leaks, taps &amp; cisterns</h3><p>Dripping taps, running cisterns, slow leaks — the small jobs that quietly cost you money, sorted fast.</p><a href="#book" data-service="Dripping tap">Request a repair visit →</a></div>
     </article>
     <article class="tile yellow rv">
-      <div class="tx"><span class="num">02</span><h3>Showers &amp; hot water</h3><p>Showers that run cold, weak pressure, no hot water — back to normal, usually the same visit.</p><a href="#book" data-service="No hot water">Request a hot-water visit →</a></div>
+      <div class="ph ph-graphic"><svg class="tile-mark" aria-hidden="true"><use href="#cc-mark"/></svg><span class="num">02</span></div>
+      <div class="tx"><h3>Showers &amp; hot water</h3><p>Showers that run cold, weak pressure, no hot water — back to normal, usually the same visit.</p><a href="#book" data-service="No hot water">Request a hot-water visit →</a></div>
     </article>
   </div>
 </section>
@@ -507,7 +570,7 @@ footer .disc{padding-top:20px;font-size:13px;line-height:1.7;color:#8fa8a3}
 <footer>
   <div class="f-in">
     <div class="f-top">
-      <div><strong>CC Plumbing Services Ltd</strong><br>Plumbing, heating &amp; bathroom installations · Liverpool</div>
+      <div class="f-lock"><svg class="f-mark" aria-hidden="true"><use href="#cc-mark"/></svg><span><strong>CC Plumbing Services Ltd</strong><br>Plumbing, heating &amp; bathroom installations · Liverpool</span></div>
       <div><a href="tel:+447766021893">07766 021893</a><br><a href="mailto:ccplumbingservices@outlook.com">ccplumbingservices@outlook.com</a><br>152 Dwerryhouse Lane, Liverpool L11 2SD</div>
     </div>
     <p class="disc">Demonstration website for CC Plumbing Services Ltd, built to show how the firm's own website could look and work. The booking flow above is a demonstration: it does not send a real booking or take payment. On the live site, requests go straight to the firm and visits are confirmed by Jay with a fair quote before any work starts. Photography on this page is illustrative; the finished site carries the firm's own photography. Company No. 13886106. Member of the Association of Plumbing &amp; Heating Contractors. Reviews shown are verbatim from Yell.</p>
