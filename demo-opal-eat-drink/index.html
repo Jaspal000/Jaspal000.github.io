@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23122619%22%2F%3E%3Cg%20transform%3D%22translate%288%208%29%22%3E%3Cpath%20d%3D%22M9%2044V23a15%2015%200%200%201%2030%200v21%22%20fill%3D%22none%22%20stroke%3D%22%23d9b26a%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M5%2044h38%22%20stroke%3D%22%23d9b26a%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M24%2013%2034%2025%2024%2025Z%22%20fill%3D%22%238e2f38%22%2F%3E%3Cpath%20d%3D%22M24%2013%2014%2025%2024%2025Z%22%20fill%3D%22%232c5240%22%2F%3E%3Cpath%20d%3D%22M14%2025%2024%2039%2024%2025Z%22%20fill%3D%22%231d3a2d%22%2F%3E%3Cpath%20d%3D%22M34%2025%2024%2039%2024%2025Z%22%20fill%3D%22%23d9b26a%22%2F%3E%3Cpath%20d%3D%22M24%2013%2034%2025%2024%2039%2014%2025Z%22%20fill%3D%22none%22%20stroke%3D%22%23f6efe1%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<script>history.scrollRestoration="manual";</script>
 <title>O'Pal Eat &amp; Drink — Frühstück, Galettes &amp; Brunch in Wien-Neubau</title>
 <meta name="description" content="O'Pal Eat & Drink in der Kandlgasse 35, 1070 Wien: Frühstück, französische Galettes aus Bio-Buchweizen, Brunch am Wochenende und Bio-Kaffee. Tisch reservieren.">
 <style>
@@ -276,6 +278,7 @@ nav.main a:hover{border-color:var(--brass)}
 footer{background:var(--green-deep);color:rgba(246,239,225,.8);padding:56px 0 110px}
 footer .grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}
 footer .brand .name{color:var(--cream)}
+footer .brand .tag{color:rgba(246,239,225,.65);margin-top:3px}
 footer h4{font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-soft);margin-bottom:16px}
 footer a{color:var(--cream);text-decoration:none}
 footer a:hover{color:var(--brass-soft)}
@@ -297,6 +300,97 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
   .hero h1 .w span{transform:none}
   .marquee .track{animation:none}
 }
+
+/* ===== WAVE11 UNIVERSAL FLAGSHIP OVERRIDES ===== */
+html{overflow-anchor:none}
+.logo-mark{width:42px;height:42px;flex:0 0 auto;display:block}
+.logo-mark-loader{width:96px;height:96px}
+.brand{flex-direction:row;align-items:center;gap:12px}
+.brand-text{display:flex;flex-direction:column;line-height:1}
+#loader .mark{font-size:clamp(2.6rem,8vw,3.8rem)}
+/* special header: brass double-rule, diamond nav */
+.topbar{border-bottom:1px solid rgba(217,178,106,.45)}
+header.site{box-shadow:inset 0 -3px 0 rgba(185,137,47,.55);border-bottom:1px solid rgba(185,137,47,.35)}
+.navwrap{position:relative;display:flex;align-items:center}
+nav.main{gap:22px;font-size:.88rem;letter-spacing:.04em}
+nav.main a{white-space:nowrap;position:relative}
+nav.main a+a::before{content:"◆";position:absolute;left:-14px;top:50%;transform:translateY(-50%);font-size:.42rem;color:var(--brass)}
+.navbadge{display:none}
+/* hero contrast scrim */
+.hero .plate::after{background:linear-gradient(180deg,rgba(18,38,25,.58) 0%,rgba(18,38,25,.34) 42%,rgba(18,38,25,.84) 100%),linear-gradient(90deg,rgba(18,38,25,.5),rgba(18,38,25,0) 65%)}
+.hero .kicker{color:#eccd8a;text-shadow:0 1px 10px rgba(18,38,25,.8)}
+.hero h1 em{color:#eccd8a}
+.hero h1,.hero .stand,.hero .proof{text-shadow:0 1px 14px rgba(18,38,25,.45)}
+/* uniform counters */
+.counters{grid-auto-rows:1fr}
+.counter{display:flex;flex-direction:column;padding:22px 20px}
+.counter .num{line-height:1}
+.counter .lbl{margin-top:6px;font-size:.74rem;letter-spacing:.1em;line-height:1.5}
+/* uniform menu rows: name+price anchored, desc full width below */
+.mitem{display:grid;grid-template-columns:1fr auto;column-gap:16px;row-gap:2px;align-items:baseline;padding:14px 0}
+.mitem .nm{grid-column:1}
+.mitem .pr{grid-column:2;grid-row:1;text-align:right}
+.mitem .ds{grid-column:1/-1}
+.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:4px;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;white-space:nowrap}
+/* uniform gallery tiles: one card system */
+.tiles{align-items:stretch}
+.tile{display:flex}
+.tile figure{display:flex;flex-direction:column;width:100%;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 10px 28px rgba(18,38,25,.08)}
+.tile img{border-radius:0;flex:0 0 auto}
+.tile .cap{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+.tile .cap .tag{display:block}
+.tile .cap h3{margin-top:6px}
+.tile .cap p{margin-top:6px}
+/* carousel: anchored bars/nav, no void */
+.car{display:flex;flex-direction:column;min-height:0}
+.car .panel.on{flex:1}
+.car .bars{margin-top:26px}
+/* booking opts/days uniform */
+.opts{align-items:stretch}
+.opt{display:flex;flex-direction:column;min-height:96px}
+.opt .o-sub{margin-top:4px}
+.day{min-height:64px;display:flex;flex-direction:column;justify-content:center}
+.time{min-height:46px}
+.steps .step{text-align:left}
+/* special footer: scalloped brass arch strip */
+footer{position:relative;padding-top:64px}
+footer::before{content:"";position:absolute;top:0;left:0;right:0;height:14px;background:radial-gradient(circle at 10px -4px,transparent 12px,rgba(217,178,106,.5) 13px,transparent 14px);background-size:28px 14px;background-repeat:repeat-x}
+footer .brand .name{color:var(--cream)}
+footer .grid{align-items:start}
+footer ul{line-height:2}
+@media(max-width:900px){
+  .topbar .wrap{padding-top:6px;padding-bottom:6px;font-size:.78rem}
+  .topbar .right a:first-child{display:inline}
+  .topbar .right a:last-child{display:none}
+  header.site .wrap{flex-wrap:wrap;gap:0 14px;padding-top:8px;padding-bottom:0}
+  .brand{gap:9px}
+  .logo-mark{width:34px;height:34px}
+  .brand .name{font-size:1.55rem}
+  .brand .tag{font-size:.54rem;letter-spacing:.28em;margin-top:2px}
+  header.site .btn{padding:9px 15px;font-size:.82rem;margin-left:auto}
+  .navwrap{flex:1 1 100%;min-width:0;order:3;margin:6px -20px 0;padding:0 54px 0 20px;border-top:1px solid var(--line);background:rgba(251,247,238,.96)}
+  nav.main{display:flex;flex:1 1 auto;min-width:0;gap:24px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:8px 0;-webkit-mask-image:linear-gradient(90deg,#000 84%,transparent);mask-image:linear-gradient(90deg,#000 84%,transparent)}
+  nav.main::-webkit-scrollbar{display:none}
+  nav.main a{flex:0 0 auto;padding:2px 0}
+  nav.main a+a::before{left:-15px}
+  .navbadge{display:flex;align-items:center;justify-content:center;position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:var(--brass);color:#fff;font-size:1.25rem;font-weight:700;line-height:1;box-shadow:0 6px 16px rgba(18,38,25,.3);z-index:5;animation:navNudge 1.8s var(--ease) infinite;pointer-events:none}
+  @keyframes navNudge{0%,100%{transform:translateY(-50%) translateX(0)}50%{transform:translateY(-50%) translateX(3px)}}
+  .hero{min-height:0}
+  .hero .inner{padding-top:18px;padding-bottom:80px}
+  .hero h1{font-size:2.08rem;line-height:1.05;margin:8px 0 10px}
+  .hero .stand{font-size:.95rem;line-height:1.45}
+  .hero .proof{margin:13px 0 15px;gap:4px 16px;font-size:.85rem}
+  .hero .ctas{flex-direction:column;align-items:stretch;gap:10px}
+  .hero .ctas .btn{width:100%;padding:11px 20px}
+  .tile img{aspect-ratio:16/10}
+  .tile .cap h3{min-height:0}
+  .opt{min-height:88px}
+  footer{padding-top:48px}
+  footer .grid{gap:30px}
+}
+@media(prefers-reduced-motion:reduce){.navbadge{animation:none}}
 </style>
 <noscript><style>
   #loader{display:none}.rv{opacity:1;transform:none}.hero h1 .w span{transform:none}
@@ -306,7 +400,7 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
 </style></noscript>
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="mark">O<em>'</em>Pal</div><div class="rule"></div><div class="sub">Eat &amp; Drink · Wien</div></div>
+<div id="loader" aria-hidden="true"><svg class="logo-mark logo-mark-loader" viewBox="0 0 48 48" role="img" aria-label="O'Pal Logo" xmlns="http://www.w3.org/2000/svg"><path d="M9 44V23a15 15 0 0 1 30 0v21" fill="none" stroke="#d9b26a" stroke-width="2.6" stroke-linecap="round"/><path d="M5 44h38" stroke="#d9b26a" stroke-width="2.6" stroke-linecap="round"/><path d="M24 13 34 25 24 25Z" fill="#8e2f38"/><path d="M24 13 14 25 24 25Z" fill="#2c5240"/><path d="M14 25 24 39 24 25Z" fill="#1d3a2d"/><path d="M34 25 24 39 24 25Z" fill="#d9b26a"/><path d="M24 13 34 25 24 39 14 25Z" fill="none" stroke="#f6efe1" stroke-width="1.4" stroke-linejoin="round"/><path d="M35.5 9l1.1 2.9 2.9 1.1-2.9 1.1-1.1 2.9-1.1-2.9-2.9-1.1 2.9-1.1Z" fill="#d9b26a"/></svg><div class="mark">O<em>'</em>Pal</div><div class="rule"></div><div class="sub">Eat &amp; Drink · Wien</div></div>
 
 <div class="topbar"><div class="wrap">
   <span class="status"><span class="dot" id="statusDot"></span><span id="statusText">Heute: Frühstück 9:00–12:00</span></span>
@@ -314,10 +408,10 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
 </div></div>
 
 <header class="site"><div class="wrap">
-  <a class="brand" href="#top"><span class="name">O<em>'</em>Pal</span><span class="tag">Eat &amp; Drink · Wien</span></a>
-  <nav class="main" aria-label="Hauptnavigation">
-    <a href="#speisekarte">Speisekarte</a><a href="#brunch">Brunch</a><a href="#galerie">Galerie</a><a href="#besuch">Anfahrt</a>
-  </nav>
+  <a class="brand" href="#top"><svg class="logo-mark" viewBox="0 0 48 48" role="img" aria-label="O'Pal Logo" xmlns="http://www.w3.org/2000/svg"><path d="M9 44V23a15 15 0 0 1 30 0v21" fill="none" stroke="#b9892f" stroke-width="2.6" stroke-linecap="round"/><path d="M5 44h38" stroke="#b9892f" stroke-width="2.6" stroke-linecap="round"/><path d="M24 13 34 25 24 25Z" fill="#8e2f38"/><path d="M24 13 14 25 24 25Z" fill="#2c5240"/><path d="M14 25 24 39 24 25Z" fill="#1d3a2d"/><path d="M34 25 24 39 24 25Z" fill="#d9b26a"/><path d="M24 13 34 25 24 39 14 25Z" fill="none" stroke="#f6efe1" stroke-width="1.4" stroke-linejoin="round"/><path d="M35.5 9l1.1 2.9 2.9 1.1-2.9 1.1-1.1 2.9-1.1-2.9-2.9-1.1 2.9-1.1Z" fill="#b9892f"/></svg><span class="brand-text"><span class="name">O<em>'</em>Pal</span><span class="tag">Eat &amp; Drink · Wien</span></span></a>
+  <div class="navwrap"><nav class="main" aria-label="Hauptnavigation">
+    <a href="#speisekarte">Speisekarte</a><a href="#brunch">Brunch</a><a href="#galerie">Galerie</a><a href="#warum">Warum O'Pal</a><a href="#besuch">Anfahrt</a><a href="#fragen">Fragen</a><a href="#reservieren">Reservieren</a>
+  </nav><span class="navbadge" aria-hidden="true">›</span></div>
   <a class="btn btn-green" href="#reservieren">Tisch reservieren</a>
 </div></header>
 
@@ -360,10 +454,10 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
     <p class="lead rv">O'Pal ist ein Café zum Ankommen: morgens Melange und Croissant, mittags eine Galette aus Bio-Buchweizen, am Wochenende ein Brunch, der sich Zeit nimmt.</p>
     <p class="rv">Die Galettes werden aus Bio-Buchweizen gebacken und sind glutenfrei. Kaffee und Tee kommen in Bio-Qualität, mit Bio-Kuhmilch oder Haferdrink. Und die Torten? Die wechseln fast täglich — am besten einfach das Team fragen.</p>
     <div class="counters">
-      <div class="counter rv"><div class="num"><span data-count="4.7" data-dec="1">0</span><small> / 5</small></div><div class="lbl">Bewertung auf Google</div></div>
+      <div class="counter rv"><div class="num"><span data-count="4.7" data-dec="1">0</span></div><div class="lbl">Bewertung auf Google (von 5)</div></div>
       <div class="counter rv"><div class="num"><span data-count="316">0</span></div><div class="lbl">Bewertungen gesamt</div></div>
       <div class="counter rv"><div class="num"><span data-count="11">0</span></div><div class="lbl">Galettes auf der Karte</div></div>
-      <div class="counter rv"><div class="num"><span data-count="19.9" data-dec="1">0</span><small> €</small></div><div class="lbl">Brunch am Wochenende</div></div>
+      <div class="counter rv"><div class="num"><span data-count="19.9" data-dec="1">0</span></div><div class="lbl">Brunch am Wochenende (€)</div></div>
     </div>
   </div>
   <figure class="rv">
@@ -531,7 +625,7 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
 </div></section>
 
 <!-- WHY / CAROUSEL -->
-<section class="why"><div class="wrap grid">
+<section class="why" id="warum"><div class="wrap grid">
   <div>
     <p class="eyebrow rv" style="color:var(--brass)">Warum O'Pal</p>
     <h2 class="rv">Vier Gründe, <em>vorbeizukommen.</em></h2>
@@ -647,7 +741,7 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
 </div></section>
 
 <!-- FAQ -->
-<section class="faq"><div class="wrap" style="max-width:860px">
+<section class="faq" id="fragen"><div class="wrap" style="max-width:860px">
   <p class="eyebrow rv" style="color:var(--brass)">Gut zu wissen</p>
   <h2 class="rv">Fragen, <em>kurz beantwortet.</em></h2>
   <details class="rv"><summary>Sind die Galettes wirklich glutenfrei?</summary><p>Ja. Alle Galettes und Crêpes werden aus Bio-Buchweizen gebacken und sind glutenfrei — so steht es in der Speisekarte des Cafés. Bei Allergien und Unverträglichkeiten informiert das Team gerne vor Ort.</p></details>
@@ -660,7 +754,7 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
 
 <footer><div class="wrap grid">
   <div>
-    <a class="brand" href="#top"><span class="name">O<em>'</em>Pal</span><span class="tag">Eat &amp; Drink · Wien</span></a>
+    <a class="brand" href="#top"><svg class="logo-mark logo-mark-light" viewBox="0 0 48 48" role="img" aria-label="O'Pal Logo" xmlns="http://www.w3.org/2000/svg"><path d="M9 44V23a15 15 0 0 1 30 0v21" fill="none" stroke="#d9b26a" stroke-width="2.6" stroke-linecap="round"/><path d="M5 44h38" stroke="#d9b26a" stroke-width="2.6" stroke-linecap="round"/><path d="M24 13 34 25 24 25Z" fill="#8e2f38"/><path d="M24 13 14 25 24 25Z" fill="#2c5240"/><path d="M14 25 24 39 24 25Z" fill="#1d3a2d"/><path d="M34 25 24 39 24 25Z" fill="#d9b26a"/><path d="M24 13 34 25 24 39 14 25Z" fill="none" stroke="#f6efe1" stroke-width="1.4" stroke-linejoin="round"/><path d="M35.5 9l1.1 2.9 2.9 1.1-2.9 1.1-1.1 2.9-1.1-2.9-2.9-1.1 2.9-1.1Z" fill="#d9b26a"/></svg><span class="brand-text"><span class="name">O<em>'</em>Pal</span><span class="tag">Eat &amp; Drink · Wien</span></span></a>
     <p style="margin-top:16px;max-width:38ch">Frühstück, Galettes aus Bio-Buchweizen, Brunch und Bio-Kaffee — in der Kandlgasse 35, 1070 Wien.</p>
   </div>
   <div>
@@ -682,6 +776,14 @@ footer .disc{grid-column:1/-1;border-top:1px solid rgba(246,239,225,.18);padding
 <script>
 (function(){
 "use strict";
+/* start at top */
+(function(){ if(location.hash) history.replaceState(null,"",location.pathname+location.search);
+ var lock=true, off=function(){lock=false;};
+ ["touchstart","wheel","pointerdown","keydown"].forEach(function(e){addEventListener(e,off,{passive:true,once:true});});
+ var top=function(){ if(lock) scrollTo({top:0,behavior:"instant"}); };
+ top(); addEventListener("load",top); [300,800,1600].forEach(function(t){setTimeout(top,t);});
+ addEventListener("pageshow",function(e){ if(e.persisted){lock=true;top();} });
+})();
 var RM = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 var FINE = window.matchMedia("(pointer: fine)").matches;
 
