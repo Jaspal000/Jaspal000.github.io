@@ -148,13 +148,19 @@ h2 .hl{color:transparent;-webkit-text-stroke:2px var(--ink)}
 @media(max-width:1020px){.svcgrid{grid-template-columns:repeat(2,1fr)}.svc:last-child{grid-column:1/-1}}
 @media(max-width:560px){.svcgrid{gap:12px}.svc{padding:16px 14px 14px;border-radius:14px}.svc h3{font-size:19px;min-height:40px}.svc .desc{font-size:12.5px;margin:8px 0 12px}.svc .price{font-size:19px;white-space:nowrap}.svc .price small{white-space:nowrap}.svc .book{padding:9px 11px;font-size:12px;white-space:nowrap}.svc .foot{gap:6px}.svc .tag{font-size:9px;padding:3px 7px;letter-spacing:.12em}}
 </style>
-</head>
+<style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true">
-  <svg class="mark" viewBox="0 0 64 64" role="img" aria-label="GOAT Barber mark"><path d="M16 5C7 11 6 24 15 30" fill="none" stroke="#aef01a" stroke-width="5" stroke-linecap="round"/><path d="M48 5c9 6 10 19 1 25" fill="none" stroke="#aef01a" stroke-width="5" stroke-linecap="round"/><path d="M13 27l9 3-6 8z" fill="#fff"/><path d="M51 27l-9 3 6 8z" fill="#fff"/><path d="M22 15h20l-2.5 23L32 50l-7.5-12z" fill="#fff"/><path d="M25.5 27l4.5 1.6-4.5 1.6z" fill="#0a0a0a"/><path d="M38.5 27L34 28.6l4.5 1.6z" fill="#0a0a0a"/><path d="M27 41h10l-5 15z" fill="#aef01a"/></svg>
-  <div class="word anton">GOAT <b>BARBER</b></div>
-  <div class="bar"><i></i></div>
-</div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" viewBox="0 0 64 64" role="img" aria-label="GOAT Barber mark"><path d="M16 5C7 11 6 24 15 30" fill="none" stroke="#aef01a" stroke-width="5" stroke-linecap="round"/><path d="M48 5c9 6 10 19 1 25" fill="none" stroke="#aef01a" stroke-width="5" stroke-linecap="round"/><path d="M13 27l9 3-6 8z" fill="#fff"/><path d="M51 27l-9 3 6 8z" fill="#fff"/><path d="M22 15h20l-2.5 23L32 50l-7.5-12z" fill="#fff"/><path d="M25.5 27l4.5 1.6-4.5 1.6z" fill="#0a0a0a"/><path d="M38.5 27L34 28.6l4.5 1.6z" fill="#0a0a0a"/><path d="M27 41h10l-5 15z" fill="#aef01a"/></svg><div class="lf-name">GOAT BARBER</div><div class="lf-tag">مسقط — Muscat</div><div class="lf-bar"><i></i></div></div></div>
 <header>
   <div class="hrow">
     <a class="logo" href="#top" aria-label="GOAT Barber home"><svg class="mark" viewBox="0 0 64 64" role="img" aria-label="GOAT Barber mark"><path d="M16 5C7 11 6 24 15 30" fill="none" stroke="#aef01a" stroke-width="5" stroke-linecap="round"/><path d="M48 5c9 6 10 19 1 25" fill="none" stroke="#aef01a" stroke-width="5" stroke-linecap="round"/><path d="M13 27l9 3-6 8z" fill="#fff"/><path d="M51 27l-9 3 6 8z" fill="#fff"/><path d="M22 15h20l-2.5 23L32 50l-7.5-12z" fill="#fff"/><path d="M25.5 27l4.5 1.6-4.5 1.6z" fill="#0a0a0a"/><path d="M38.5 27L34 28.6l4.5 1.6z" fill="#0a0a0a"/><path d="M27 41h10l-5 15z" fill="#aef01a"/></svg><span class="lt"><span class="a">GOAT <b>BARBER</b></span><br><span class="b">BAWSHAR · MUSCAT</span></span></a>
