@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%2307332f%22%2F%3E%3Cpath%20fill%3D%22%23fff6e3%22%20d%3D%22M7%2043V23a17%2017%200%200%201%2034%200v20h-8.5V23a8.5%208.5%200%200%200-17%200v20Z%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2218.5%22%20r%3D%224.6%22%20fill%3D%22%23f2a93b%22%2F%3E%3Cpath%20fill%3D%22%23f2a93b%22%20d%3D%22M20.8%2043l2.1-13.5h2.2L27.2%2043Z%22%2F%3E%3C%2Fsvg%3E">
 <title>CIES Professionals — Study, Work &amp; Settle in Australia | Melbourne</title>
 <meta name="description" content="CIES Professionals, Melbourne — education and migration consultancy on Little Collins Street since 2008. Student visas, skilled migration, employer-sponsored visas, Professional Year and OSHC. Registered migration agent MARN 0849447.">
 <script>history.scrollRestoration="manual";document.documentElement.classList.add("js");</script>
@@ -299,14 +300,131 @@ footer a{color:var(--amber);text-decoration:none}
   #loader{display:none}
 }
 </style>
+<style>
+/* ===== Universal Flagship upgrade 2026-12-13: bespoke gateway logo, uniform tiles, special header/footer ===== */
+/* loader lockup */
+#loader{flex-direction:column;gap:14px}
+#loader .ld-logo{width:92px;height:92px;animation:ldrise .7s var(--ease) both}
+#loader .ld-mark{font-size:52px;line-height:1}
+#loader .ld-sub{position:static;margin-top:0}
+/* special header: gateway pill with amber pathway underline */
+.hd-pill{border:1px solid rgba(10,94,88,.16);box-shadow:0 14px 40px rgba(7,51,47,.22),inset 0 -3px 0 var(--amber)}
+.brand{gap:10px}
+.brand-logo{width:42px;height:42px;flex-shrink:0;display:block}
+.brand-name{font-size:19px}
+.brand-name small{color:var(--teal);border-top:2px solid var(--amber);padding-top:3px;display:block;width:fit-content}
+.hd nav a{position:relative}
+.hd nav a::after{content:"";position:absolute;left:13px;right:13px;bottom:5px;height:3px;border-radius:99px;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.hd nav a:hover::after{transform:scaleX(1)}
+/* uniform tile system: doors */
+.doors{align-items:stretch}
+.door{height:100%}
+.door .ph{aspect-ratio:4/3;flex-shrink:0}
+.door .bd{padding:20px 22px 22px}
+.door .no{display:inline-flex;align-items:center;justify-content:center;width:38px;height:26px;border-radius:999px;background:rgba(242,169,59,.22);color:var(--amber-deep);font-size:13.5px;letter-spacing:.06em}
+.door h3{margin:12px 0 8px;min-height:1.04em}
+.door p{flex:1}
+.door .go{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+/* steps */
+.steps{align-items:stretch}
+.step{display:flex;flex-direction:column;height:100%}
+.step::before{display:inline-flex;align-items:center;justify-content:center;width:38px;height:26px;border-radius:999px;background:rgba(242,169,59,.22);font-size:13.5px;letter-spacing:.06em}
+.step h3{margin:14px 0 8px;min-height:2.08em}
+.step p{flex:1}
+/* stats */
+.stats-in{align-items:stretch}
+.stat{display:flex;flex-direction:column;height:100%}
+.stat .num{min-height:46px;display:flex;align-items:flex-start;gap:7px}
+.stat .lbl{margin-top:auto;padding-top:10px}
+/* detail columns + rows */
+.detail-grid{align-items:stretch}
+.dcol{display:flex;flex-direction:column;height:100%}
+.dcol ul{flex:1;display:flex;flex-direction:column}
+.dcol li{flex:1;min-height:54px;align-items:center;gap:12px;justify-content:flex-start}
+.dcol li::before{content:"";width:9px;height:9px;border-radius:50% 50% 2px 2px;background:var(--amber);flex-shrink:0}
+.dcol li span{margin-left:auto;max-width:46%}
+.dnote{align-items:stretch}
+.dnote>div{display:flex;flex-direction:column}
+.dnote h4{min-height:1.2em}
+.dnote p{flex:1}
+/* adviser + visit cards */
+.adv{align-items:stretch}
+.adv-card,.adv-side{height:100%}
+.adv-mono{border-radius:46px 46px 18px 18px}
+.chips{align-items:stretch}
+.chip{display:inline-flex;align-items:center;min-height:42px}
+.visit-grid{align-items:stretch}
+.vcard{display:flex;flex-direction:column;height:100%}
+.vcard .vlinks{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.vcard .open-pill{align-self:flex-start}
+.vcard address{margin-top:2px}
+.hours td{padding:8.5px 0}
+.vcard .hours{flex:1}
+/* enquiry service tiles */
+.svc-grid{align-items:stretch}
+.svc{display:flex;flex-direction:column;justify-content:flex-start;min-height:92px;height:100%}
+.svc small{margin-top:auto;padding-top:6px}
+.daygrid{align-items:stretch}
+.day{min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.enq-steps .st{min-height:34px}
+/* kicker motif */
+.kicker{display:flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:22px;height:3px;border-radius:99px;background:var(--amber);flex-shrink:0}
+.rev-wrap .kicker,.enq .kicker{justify-content:flex-start}
+.confirm .kicker{justify-content:center}
+/* special footer: gateway lockup, door chips, pathway top edge */
+footer{position:relative;padding:58px 0 40px;border-top:4px solid var(--amber)}
+footer .f-in{display:grid;grid-template-columns:1.25fr 1fr;gap:36px 56px;align-items:start}
+.f-brand{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.f-logo{width:56px;height:56px;flex-shrink:0;display:block}
+.f-word strong{display:block;font-family:"Bricolage",sans-serif;font-weight:800;font-size:25px;line-height:1.05;color:var(--cream)}
+.f-word small{display:inline-block;margin-top:5px;font-size:10.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);border-top:2px solid rgba(242,169,59,.65);padding-top:4px}
+footer h4{margin-bottom:14px}
+.f-doors{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.f-doors span{border:1.5px solid rgba(242,169,59,.55);color:var(--cream);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px;line-height:1}
+footer .disc{margin-top:38px}
+@media (max-width:1080px){
+  .step h3{min-height:0}
+  .stat .num{min-height:46px}
+}
+@media (max-width:640px){
+  /* compact special mobile header */
+  .hd{top:10px;padding:0 12px}
+  .hd-pill{gap:8px;padding:7px 8px 9px 10px}
+  .brand{gap:8px;min-width:0}
+  .brand-logo{width:34px;height:34px}
+  .brand-name{font-size:15.5px}
+  .brand-name small{font-size:8px;letter-spacing:.18em}
+  .hd-cta .btn{padding:9px 13px;font-size:12.5px;white-space:nowrap}
+  /* nav badge in clear space: wider fade + reserved clear zone, no text under badge */
+  .mnav{top:62px}
+  .mnav-in{background:rgba(255,253,246,.97);border:1px solid rgba(7,51,47,.08);box-shadow:0 10px 26px rgba(7,51,47,.18)}
+  .mnav-in::after{right:48px;width:46px;background:linear-gradient(90deg,rgba(255,253,246,0) 0,rgba(255,253,246,.96) 55%,rgba(255,253,246,1) 82%);border-radius:0}
+  .mnav-row{background:transparent;border:none;box-shadow:none;padding:6px 20px 6px 8px;width:calc(100% - 48px)}
+  .mnav-badge{right:9px;width:30px;height:30px}
+  .trust .dot{display:none}
+  .trust{gap:5px 16px}
+  .stat .num{min-height:34px}
+  .door .bd{padding:18px 20px 20px}
+  .step{padding:24px 22px}
+  .svc{min-height:82px}
+  .enq-steps .st{font-size:12px;letter-spacing:0;min-height:30px}
+  .dcol li{min-height:52px;font-size:15px}
+  .dcol li span{font-size:12.5px;max-width:42%}
+  footer{padding:46px 0 34px}
+  footer .f-in{grid-template-columns:1fr;gap:30px}
+  .f-logo{width:50px;height:50px}
+  .f-word strong{font-size:23px}
+}
+</style>
 </head>
 <body id="top">
-<div id="loader" aria-hidden="true"><div class="ld-mark">CIES</div><div class="ld-sub">Melbourne · Since 2008</div></div>
+<div id="loader" aria-hidden="true"><svg class="ld-logo" viewBox="0 0 48 48" role="img" aria-label="CIES Professionals logo" focusable="false"><path fill="#fff6e3" d="M7 43V23a17 17 0 0 1 34 0v20h-8.5V23a8.5 8.5 0 0 0-17 0v20Z"/><circle cx="24" cy="18.5" r="4.6" fill="#f2a93b"/><path fill="#f2a93b" d="M20.8 43l2.1-13.5h2.2L27.2 43Z"/><path fill="#fff6e3" d="M21.9 36.2h4.2l.5 2.6h-5.2Z" opacity=".55"/></svg><div class="ld-mark">CIES</div><div class="ld-sub">Melbourne · Since 2008</div></div>
 
 <header class="hd">
   <div class="hd-pill">
     <a class="brand" href="#top" aria-label="CIES Professionals — home">
-      <span class="brand-mark">CIES</span>
+      <svg class="brand-logo" viewBox="0 0 48 48" role="img" aria-label="CIES Professionals logo" focusable="false"><path fill="#0a5e58" d="M7 43V23a17 17 0 0 1 34 0v20h-8.5V23a8.5 8.5 0 0 0-17 0v20Z"/><circle cx="24" cy="18.5" r="4.6" fill="#f2a93b"/><path fill="#f2a93b" d="M20.8 43l2.1-13.5h2.2L27.2 43Z"/><path fill="#0a5e58" d="M21.9 36.2h4.2l.5 2.6h-5.2Z" opacity=".55"/></svg>
       <span class="brand-name">CIES Professionals<small>Melbourne · Est. 2008</small></span>
     </a>
     <nav aria-label="Main">
@@ -613,13 +731,14 @@ footer a{color:var(--amber);text-decoration:none}
 <footer>
   <div class="wrap">
     <div class="f-in">
-      <div>
-        <h4>CIES Professionals</h4>
+      <div class="f-col">
+        <div class="f-brand"><svg class="f-logo" viewBox="0 0 48 48" role="img" aria-label="CIES Professionals logo" focusable="false"><path fill="#fff6e3" d="M7 43V23a17 17 0 0 1 34 0v20h-8.5V23a8.5 8.5 0 0 0-17 0v20Z"/><circle cx="24" cy="18.5" r="4.6" fill="#f2a93b"/><path fill="#f2a93b" d="M20.8 43l2.1-13.5h2.2L27.2 43Z"/><path fill="#fff6e3" d="M21.9 36.2h4.2l.5 2.6h-5.2Z" opacity=".55"/></svg><span class="f-word"><strong>CIES Professionals</strong><small>Melbourne · Est. 2008</small></span></div>
         <p>Education &amp; migration consultancy, Melbourne CBD — since 2008.<br>Suite 209, Level 2, 343 Little Collins Street, Melbourne VIC 3000<br><a href="tel:+61396002680">(03) 9600 2680</a> · <a href="mailto:education@cies.net.au">education@cies.net.au</a></p>
       </div>
-      <div>
+      <div class="f-col">
         <h4>Services</h4>
         <p>Student visas · Skilled migration · Employer sponsored (482)<br>Partner &amp; family visas · Professional Year · OSHC</p>
+        <p class="f-doors"><span>Study</span><span>Work</span><span>Settle</span><span>Graduate</span></p>
       </div>
     </div>
     <p class="disc">Concept website demo prepared by PlanwellBudget for CIES Professionals — a design proposal, not the firm's official website. Photography is illustrative. Facts shown are drawn from the firm's published information and public listings (cies.net.au, Google Business Profile, education-provider agent lists). CIES Consultants Pty Ltd · ABN 18 132 987 725.</p>
