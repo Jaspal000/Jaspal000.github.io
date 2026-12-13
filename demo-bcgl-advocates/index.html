@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BCGL Advocates — Law Practice in Valletta, Malta</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20fill%3D%22%230D2C3F%22%2F%3E%3Cg%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M5%2015%20L24%205%20L43%2015%22%20stroke%3D%22%23F3EDE0%22%20stroke-width%3D%223.2%22%2F%3E%3Cpath%20d%3D%22M7%2019.5%20H41%22%20stroke%3D%22%23F3EDE0%22%20stroke-width%3D%223.2%22%2F%3E%3Cpath%20d%3D%22M11%2024%20V34%20M19%2024%20V34%20M29%2024%20V34%20M37%2024%20V34%22%20stroke%3D%22%23F3EDE0%22%20stroke-width%3D%223.2%22%2F%3E%3Cpath%20d%3D%22M4%2039.5%20q5-4.5%2010%200%20t10%200%20t10%200%20t10%200%22%20stroke%3D%22%23F0C98F%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M9%2044.5%20q5-4.5%2010%200%20t10%200%20t10%200%22%20stroke%3D%22%23C97B4A%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <meta name="description" content="BCGL Advocates, 56 Melita Street, Valletta. Civil, Planning, Employment, Property, Constitutional, Family and Commercial law — litigation at the core. Book a consultation.">
 <script>history.scrollRestoration="manual";if(location.hash){history.replaceState(null,"",location.pathname+location.search);}</script>
 <style>
@@ -351,10 +352,79 @@ footer a:hover{border-bottom-color:#fff}
   .rv{opacity:1;transform:none}
   .hero h1 .w span{transform:none}
 }
+
+/* ===== WAVE7 flagship component pass (identity preserved) ===== */
+.brand-mark{width:46px;height:46px;flex:0 0 auto;filter:drop-shadow(0 1px 6px rgba(10,30,44,.65))}
+.loader-mark{width:88px;height:88px;animation:rise .7s var(--ease) both}
+.foot-mark{width:54px;height:54px;flex:0 0 auto}
+.foot-lockup{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.foot-name{font-family:var(--serif);font-weight:700;font-size:21px;line-height:1.05;color:#fff}
+.foot-sub{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:#F0C98F;font-weight:700}
+.head-rule{background:linear-gradient(90deg,var(--terra) 0 64px,rgba(243,237,224,.38) 64px)}
+footer{border-top:4px solid var(--terra)}
+/* ledger stat tiles: one anchor, number over label, uniform padding/heights */
+.ledger .wrap{padding:0}
+.lg-cell{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:9px;padding:24px 22px 26px}
+.lg-cell:first-child{padding-left:22px}
+.lg-cell::before{content:"";width:24px;height:3px;background:var(--terra-soft);display:block}
+.lg-cell b{font-size:40px;white-space:nowrap}
+.lg-cell>span{font-size:10.5px;letter-spacing:.09em;line-height:1.6}
+/* practice tiles: uniform padding, fixed number column so titles share one anchor */
+.p-row,.p-row:nth-child(odd),.p-row:nth-child(even){padding:26px 28px}
+.p-row .no{flex:0 0 34px}
+.p-row .go{flex:0 0 24px;text-align:right}
+/* people tiles: equal heights, source pinned, aligned role block */
+.person .src{margin-top:auto}
+.person p:not(.role):not(.src){margin-bottom:20px}
+.person{padding-bottom:28px}
+.person .role{min-height:2.7em}
+.person .mono{box-shadow:inset 0 -5px 0 var(--terra)}
+/* booking option tiles: uniform, last fills the row (no void) */
+.opt-grid{grid-auto-rows:1fr}
+.opt{min-height:78px}
+.opt:last-child{grid-column:1/-1}
+.tod-row .tod{flex:1 1 0;text-align:center}
+.day{min-height:74px}
+/* carousel: fixed glyph column */
+.car-panel .big{flex:0 0 128px;min-width:128px;font-size:56px}
+.car-bar{min-height:64px}
+/* footer even columns */
+.foot-grid{align-items:start}
+@media (max-width:900px){
+  .ledger .wrap{padding:0}
+  .lg-cell:nth-child(3){padding-left:22px}
+  .p-row,.p-row:nth-child(odd),.p-row:nth-child(even){padding:24px 4px}
+}
+@media (max-width:760px){
+  .brand-mark{width:40px;height:40px}
+  .head-main{position:relative}
+  nav.main{flex-basis:auto;width:calc(100% - 46px);margin-right:46px;padding:2px 20px 6px 0;
+    mask-image:linear-gradient(90deg,#000 76%,transparent 100%);-webkit-mask-image:linear-gradient(90deg,#000 76%,transparent 100%)}
+  nav.main a:last-child{padding-right:6px}
+  .nav-more{right:0;bottom:8px;width:32px;height:32px;background:var(--terra);color:#fff;font-size:19px;line-height:1}
+  .hero-spacer{min-height:204px}
+  .lg-cell{padding:18px 16px 20px}
+  .lg-cell:first-child,.lg-cell:nth-child(3){padding-left:16px}
+  .lg-cell b{font-size:34px}
+  .car-panel .big{flex-basis:auto;min-width:0;font-size:44px}
+  .opt:last-child{grid-column:auto}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:34px 26px}
+  .foot-brand{grid-column:1/-1}
+  footer li{font-size:13.5px}
+  .person .role{min-height:0}
+}
+@media (max-width:760px) and (max-height:760px){
+  .hero-sub{display:block}
+  .hero-spacer{min-height:182px}
+  .hero h1{font-size:31px}
+  .hb-grid{padding:18px 20px 16px}
+  .hb-side{padding-top:14px;margin-top:14px;gap:10px}
+  .trust{padding:10px 20px 12px}
+}
 </style>
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="mono">BCGL</div><div class="sub">Advocates · Valletta</div></div>
+<div id="loader" aria-hidden="true"><svg class="loader-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M5 15 L24 5 L43 15" stroke="#F3EDE0" stroke-width="3.2" stroke-linecap="square"/><path d="M7 19.5 H41" stroke="#F3EDE0" stroke-width="3.2"/><path d="M11 24 V34 M19 24 V34 M29 24 V34 M37 24 V34" stroke="#F3EDE0" stroke-width="3.2"/><path d="M4 39.5 q5-4.5 10 0 t10 0 t10 0 t10 0" stroke="#F0C98F" stroke-width="3" stroke-linecap="round"/><path d="M9 44.5 q5-4.5 10 0 t10 0 t10 0" stroke="#C97B4A" stroke-width="2.6" stroke-linecap="round"/></svg><div class="mono">BCGL</div><div class="sub">Advocates · Valletta</div></div>
 
 <header class="site">
   <div class="head-in">
@@ -365,7 +435,7 @@ footer a:hover{border-bottom-color:#fff}
     <div class="head-rule" aria-hidden="true"></div>
     <div class="head-main">
       <a class="brand" href="#top" aria-label="BCGL Advocates — home">
-        <span class="mark">BC</span>
+        <svg class="brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M5 15 L24 5 L43 15" stroke="#F3EDE0" stroke-width="3.2" stroke-linecap="square"/><path d="M7 19.5 H41" stroke="#F3EDE0" stroke-width="3.2"/><path d="M11 24 V34 M19 24 V34 M29 24 V34 M37 24 V34" stroke="#F3EDE0" stroke-width="3.2"/><path d="M4 39.5 q5-4.5 10 0 t10 0 t10 0 t10 0" stroke="#F0C98F" stroke-width="3" stroke-linecap="round"/><path d="M9 44.5 q5-4.5 10 0 t10 0 t10 0" stroke="#C97B4A" stroke-width="2.6" stroke-linecap="round"/></svg>
         <span><span class="bname">BCGL Advocates</span><br><span class="bsub">Valletta · Malta</span></span>
       </a>
       <nav class="main" id="mainnav" aria-label="Main navigation">
@@ -658,8 +728,7 @@ footer a:hover{border-bottom-color:#fff}
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <div class="mark">BC</div>
-        <h4>BCGL Advocates</h4>
+        <div class="foot-lockup"><svg class="foot-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M5 15 L24 5 L43 15" stroke="#F3EDE0" stroke-width="3.2" stroke-linecap="square"/><path d="M7 19.5 H41" stroke="#F3EDE0" stroke-width="3.2"/><path d="M11 24 V34 M19 24 V34 M29 24 V34 M37 24 V34" stroke="#F3EDE0" stroke-width="3.2"/><path d="M4 39.5 q5-4.5 10 0 t10 0 t10 0 t10 0" stroke="#F0C98F" stroke-width="3" stroke-linecap="round"/><path d="M9 44.5 q5-4.5 10 0 t10 0 t10 0" stroke="#C97B4A" stroke-width="2.6" stroke-linecap="round"/></svg><span><span class="foot-name">BCGL Advocates</span><br><span class="foot-sub">Valletta · Malta</span></span></div>
         <p>Law practice in Valletta, Malta. Civil, Planning, Employment, Property, Constitutional, Family and Commercial law — litigation at the core.</p>
         <p style="margin-top:12px">56, Melita Street, Valletta, VLT 1122, Malta<br><a href="tel:+35621238004">+356 2123 8004</a> · <a href="mailto:info@bcgladvocates.com">info@bcgladvocates.com</a></p>
       </div>
