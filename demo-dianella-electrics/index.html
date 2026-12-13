@@ -352,17 +352,44 @@ footer{background:#101112;color:var(--txt-dim)}
   #loader{display:none}
 }
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%229%22%20fill%3D%22%2317181a%22%2F%3E%3Cpath%20d%3D%22M13%206v36M13%206h11q15%200%2015%2018t-15%2018H13%22%20stroke%3D%22%23f2a63b%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M26%2015l-6.5%2010H25l-2%208%207-11h-5.5L26%2015z%22%20fill%3D%22%23f4efe6%22%2F%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%226%22%20r%3D%222.6%22%20fill%3D%22%23f4efe6%22%2F%3E%3Ccircle%20cx%3D%2213%22%20cy%3D%2242%22%20r%3D%222.6%22%20fill%3D%22%23f4efe6%22%2F%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2224%22%20r%3D%222.4%22%20fill%3D%22%23e08a1e%22%2F%3E%3C%2Fsvg%3E">
+<style id="w12-flagship">
+.w12logo{width:36px;height:36px;flex:none}
+#loader .w12logo{width:72px;height:72px;display:block;margin:0 auto 16px}
+.foot-brand .w12logo{width:44px;height:44px;display:block;margin-bottom:14px}
+.brand{align-items:center}
+.topbar{border-bottom:1px solid rgba(242,166,59,.55)}
+footer{border-top:3px solid var(--amber)}
+.foot-col h4::before{content:"▸ ";color:var(--amber)}
+.foot-disc{color:#a49d8d}
+.counter{display:flex;flex-direction:column}.counter .c-num{min-height:1.05em;display:flex;align-items:flex-start;gap:6px}
+.counter .c-num i{font-size:.52em;padding-top:.55em}
+.cred{height:100%}
+.chip{min-height:50px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.car-panel{overflow:hidden}
+.hero p{text-shadow:0 2px 18px rgba(0,0,0,.85)}
+@media(max-width:900px){
+ .topbar{flex-wrap:wrap;height:auto;padding:10px 16px 8px;row-gap:2px;background:rgba(23,24,26,.97)}
+ .topnav{order:3;flex:1 1 100%;gap:24px;padding:7px 0 5px}
+ .top-cta{margin-left:auto}.top-phone{display:none!important}
+ .topnav{display:flex!important;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:52px;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}.topnav::-webkit-scrollbar{display:none}.topnav a{white-space:nowrap;flex:none}}
+
+@media(max-width:900px){.topbar::after{content:"\203A";position:absolute;right:10px;bottom:7px;width:30px;height:30px;border-radius:50%;background:#b06a12;color:#fff;font-size:20px;line-height:28px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:5;animation:w12nudge 1.8s ease-in-out infinite;pointer-events:none}}
+@keyframes w12nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+@media(prefers-reduced-motion:reduce){.topbar::after{animation:none}}@media(max-width:700px){.chips{display:grid;grid-template-columns:1fr 1fr;gap:10px}.chip{width:100%;min-height:56px}}
+html{overflow-anchor:none}
+</style>
 </head>
 <body>
 
 <div id="loader" aria-hidden="true">
-  <div class="l-mark">Dianella <em>Electrics</em></div>
+  <svg class="w12logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M13 6v36M13 6h11q15 0 15 18t-15 18H13" stroke="#f2a63b" stroke-width="3" stroke-linecap="round"/><path d="M26 15l-6.5 10H25l-2 8 7-11h-5.5L26 15z" fill="#f4efe6"/><circle cx="13" cy="6" r="2.6" fill="#f4efe6"/><circle cx="13" cy="42" r="2.6" fill="#f4efe6"/><circle cx="39" cy="24" r="2.4" fill="#e08a1e"/></svg><div class="l-mark">Dianella <em>Electrics</em></div>
   <div class="l-rule"></div>
   <div class="l-sub">Bunbury · Western Australia · Est. 1969</div>
 </div>
 
 <header class="topbar">
-  <a class="brand" href="#top" aria-label="Dianella Electrics — home">
+  <a class="brand" href="#top" aria-label="Dianella Electrics — home"><svg class="w12logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M13 6v36M13 6h11q15 0 15 18t-15 18H13" stroke="#f2a63b" stroke-width="3" stroke-linecap="round"/><path d="M26 15l-6.5 10H25l-2 8 7-11h-5.5L26 15z" fill="#f4efe6"/><circle cx="13" cy="6" r="2.6" fill="#f4efe6"/><circle cx="13" cy="42" r="2.6" fill="#f4efe6"/><circle cx="39" cy="24" r="2.4" fill="#e08a1e"/></svg>
     <span class="b-mark">Dianella <em>Electrics</em></span>
     <span class="b-sub">Est. 1969</span>
   </a>
@@ -766,7 +793,7 @@ footer{background:#101112;color:var(--txt-dim)}
 
 <footer>
   <div class="foot-grid">
-    <div class="foot-brand">
+    <div class="foot-brand"><svg class="w12logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M13 6v36M13 6h11q15 0 15 18t-15 18H13" stroke="#f2a63b" stroke-width="3" stroke-linecap="round"/><path d="M26 15l-6.5 10H25l-2 8 7-11h-5.5L26 15z" fill="#f4efe6"/><circle cx="13" cy="6" r="2.6" fill="#f4efe6"/><circle cx="13" cy="42" r="2.6" fill="#f4efe6"/><circle cx="39" cy="24" r="2.4" fill="#e08a1e"/></svg>
       <div class="b-mark">Dianella <em>Electrics</em></div>
       <p>Commercial &amp; industrial electrical contractors. Family-owned since 1969 — Bunbury, Western Australia, servicing all regions of WA.</p>
     </div>
@@ -1051,5 +1078,12 @@ document.querySelectorAll('.path[data-service]').forEach(function(tile){
 });
 })();
 </script>
+<script id="w12-top">(function(){try{history.scrollRestoration="manual"}catch(e){}
+var locked=true;function top(){if(locked)window.scrollTo({top:0,left:0,behavior:"instant"})}
+if(location.hash){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}
+top();window.addEventListener("load",top);[300,800,1600].forEach(function(t){setTimeout(top,t)});
+["touchstart","wheel","pointerdown","keydown"].forEach(function(ev){window.addEventListener(ev,function(){locked=false},{once:true,passive:true})});
+window.addEventListener("pageshow",function(e){if(e.persisted){locked=true;top();setTimeout(top,300)}});
+})();</script>
 </body>
 </html>
