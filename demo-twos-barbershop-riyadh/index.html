@@ -106,6 +106,16 @@ section{padding:88px 0}
 .tile .price small{font-size:13px;font-family:"IBM Plex Sans Arabic",sans-serif;font-weight:600}
 .tile .book{border:1px solid var(--amber);background:none;color:var(--amber);border-radius:99px;padding:7px 16px;font-weight:700;font-size:14px;transition:.35s var(--ease)}
 .tile .book:hover{background:var(--amber);color:var(--ink)}
+.tile .note{color:var(--cream2);font-size:13.5px;line-height:1.65;min-height:3.3em}
+.cat-head{grid-column:1/-1;display:flex;align-items:center;gap:14px;margin-top:22px}
+.cat-head:first-child{margin-top:0}
+.cat-head h3{font-size:24px;color:var(--amber);white-space:nowrap}
+.cat-head i{flex:1;height:1px;background:rgba(224,164,88,.3)}
+.cat-head span{color:var(--cream2);font-size:13.5px;font-weight:600;white-space:nowrap}
+.svc-grid{max-height:460px;overflow-y:auto;padding-inline-end:4px}
+.team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:1020px){.team-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.cat-head h3{font-size:20px}.tile .note{min-height:0}}
 /* editorial / counters */
 .edit{background:var(--ink2);border-block:1px solid var(--line)}
 .edit-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
@@ -302,7 +312,7 @@ html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.js .plate{animation:
 <div class="wrap">
 <div class="sec-head rv">
 <aside class="rail" aria-hidden="true"><span class="dot"></span><span class="vert">القائمة</span></aside>
-<div><div class="kicker">الخدمات والأسعار</div><h2>قائمة واضحة، بلا مفاجآت</h2><p>35 خدمة على Fresha — هذه أبرزها بأسعارها ومددها كما هي منشورة. اختر خدمتك واحجز في خطوات.</p></div>
+<div><div class="kicker">الخدمات والأسعار</div><h2>قائمة واضحة، بلا مفاجآت</h2><p>القائمة الكاملة كما هي منشورة على Fresha: 31 خدمة وباقة في 7 فئات (35 خياراً مع خيارات البخار)، بأسعار من 5 إلى 400 ر.س ومددها كما هي. اختر خدمتك واحجز في خطوات.</p></div>
 </div>
 <div class="tiles" id="tiles"></div>
 </div>
@@ -323,6 +333,26 @@ html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.js .plate{animation:
 </div>
 </div>
 <div class="ph rv" role="img" aria-label="حلاق يقص شعر عميل بدقة داخل الصالون"></div>
+</div>
+</section>
+
+<!-- TEAM + GIFT -->
+<section id="team">
+<div class="wrap">
+<div class="sec-head rv">
+<aside class="rail" aria-hidden="true"><span class="dot"></span><span class="vert">الفريق</span></aside>
+<div><div class="kicker">فريق توز</div><h2>أربعة حلاقين، كرسي واحد يليق بك</h2><p>الفريق كما هو منشور على Fresha — اختر حلاقك عند الحجز. الحجز على Fresha بتأكيد فوري، وبطاقات الهدايا متاحة لإهداء صديق.</p></div>
+</div>
+<div class="team-grid">
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span><h3>Abdulrahman</h3><p>حلاق — Barber</p></div>
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span><h3>Bakr</h3><p>حلاق — Barber</p></div>
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span><h3>Mostafa</h3><p>حلاق — Barber</p></div>
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg></span><h3>Youssef</h3><p>حلاق — Barber</p></div>
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8s-4 0-4-2.5S12 3 12 8zm0 0s4 0 4-2.5S12 3 12 8z"/></svg></span><h3>بطاقات هدايا</h3><p>أهدِ صديقاً جلسة عناية — بطاقات الهدايا متاحة عبر Fresha، وللاستفسار اتصل بنا.</p></div>
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg></span><h3>الدفع</h3><p>نقداً وبطاقات الائتمان وبطاقات الخصم — الأسعار من 5 إلى 400 ر.س.</p></div>
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><path d="M13 2L4 14h6l-1 8 9-12h-6z"/></svg></span><h3>تأكيد فوري</h3><p>حجزك على Fresha يُؤكَّد فوراً — أو احجز بالهاتف على <span class="num">+966 53 635 0577</span>.</p></div>
+<div class="vtile rv"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.5 7.5L20 19M8.5 16.5L20 5"/></svg></span><h3>باقة العائلة</h3><p>باقة توز العائلية للأب وابنه بـ99 ر.س بدل 114 — وفّر 13% في 45 دقيقة.</p></div>
+</div>
 </div>
 </section>
 
@@ -377,6 +407,7 @@ html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.js .plate{animation:
 <article class="rev on"><blockquote>«دائماً يوسف خدمته متقنة وحريص ماتطلع من عنده إلا راضي تماماً»</blockquote><div class="who"><span class="stars">★★★★★</span><span>Mohammed A — حلاقة دقن، تقييم على Fresha</span></div></article>
 <article class="rev"><blockquote>«خدمة رائعة والحلاق في قمة الاخلاق وحسن التعامل والاحترافية»</blockquote><div class="who"><span class="stars">★★★★★</span><span>مطلق العتيبي — تقييم على Fresha</span></div></article>
 <article class="rev"><blockquote>«ابو بكر رجل ذوق ومحترم والاهم انه فاهم ويعرف شغله كويس»</blockquote><div class="who"><span class="stars">★★★★★</span><span>MOAHD A — الباقة الكلاسيكية، تقييم على Fresha</span></div></article>
+<article class="rev"><blockquote>«شكرا الحلاق عبدالرحمن و احمد عزام اسلوب واخلاق وحلاقة 💯💯»</blockquote><div class="who"><span class="stars">★★★★★</span><span>Qussay — قص شعر، تقييم على Fresha</span></div></article>
 </div>
 <div class="revbar"><i id="revLine"></i></div>
 <div class="revdots" id="revDots"></div>
@@ -405,9 +436,11 @@ html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.js .plate{animation:
 <div class="faq-list">
 <details><summary>ما ساعات عمل توز باربرشوب؟<span class="pm">+</span></summary><p>نفتح كل يوم من الساعة 1:00 ظهراً حتى 1:00 صباحاً — اثنتا عشرة ساعة يومياً، بما فيها عطلة نهاية الأسبوع.</p></details>
 <details><summary>أين يقع الصالون بالضبط؟<span class="pm">+</span></summary><p>في شارع الحسين بن علي، حي التعاون، الرياض 12475. للاستفسار عن أقرب معلم أو موقف، اتصل بنا على <span dir="ltr">+966 53 635 0577</span>.</p></details>
-<details><summary>كم سعر قص الشعر وحلاقة الدقن معاً؟<span class="pm">+</span></summary><p>الباقة الكلاسيكية للشعر والدقن تبدأ من 79 ر.س وتستغرق 45 دقيقة، وباقة سيجنيشر تبدأ من 110 ر.س في 55 دقيقة. قص الشعر وحده 45 ر.س (25 دقيقة) وحلاقة الدقن 35 ر.س (20 دقيقة).</p></details>
-<details><summary>هل توجد خدمات عناية بالبشرة؟<span class="pm">+</span></summary><p>نعم — جلسة تنظيف بشرة بـ40 ر.س (15 دقيقة)، وجلسة تخفيف هالات العين بـ20 ر.س (10 دقائق)، ولصقة تنظيف أنف بـ5 ر.س (5 دقائق)، ضمن قائمة من 35 خدمة.</p></details>
+<details><summary>كم سعر قص الشعر وحلاقة الدقن معاً؟<span class="pm">+</span></summary><p>الباقة الكلاسيكية للشعر والدقن تبدأ من 79 ر.س وتستغرق 45 دقيقة، وباقة سيجنيشر تبدأ من 110 ر.س في 55 دقيقة. قص الشعر وحده من 40 ر.س (25 دقيقة، حتى 45 على Fresha) وحلاقة الدقن من 30 ر.س (20 دقيقة، ومع البخار 40). باقة توز للشعر 59 ر.س (35 دقيقة)، والباقة العائلية للأب وابنه 99 ر.س بدل 114 (وفّر 13%).</p></details>
+<details><summary>هل توجد خدمات عناية بالبشرة؟<span class="pm">+</span></summary><p>نعم وبأكثر من خيار — تنظيف بشرة باتشينوس بـ40 ر.س (15 دقيقة) أو نيتروجينا بـ80 ر.س (20 دقيقة)، تخفيف هالات العين بـ20 ر.س، ماسك فحم أو طين من لوريال بـ30 ر.س، ولصقة تنظيف أنف بـ5 ر.س، ضمن قائمة كاملة من 31 خدمة وباقة في 7 فئات تشمل معالجات الشعر والصبغة والعناية المكملة — كلها معروضة أعلاه بأسعارها ومددها.</p></details>
 <details><summary>كيف أحجز موعداً؟<span class="pm">+</span></summary><p>اختر خدمتك ووقتك من قسم الحجز في هذه الصفحة، أو اتصل مباشرة على <span dir="ltr">+966 53 635 0577</span> ضمن ساعات العمل. يمكنك أيضاً متابعتنا على إنستغرام <span dir="ltr">@twosbarbershop</span>.</p></details>
+<details><summary>هل توجد بطاقات هدايا أو باقة للأب وابنه؟<span class="plus">+</span></summary><div class="a">نعم — بطاقات الهدايا متاحة عبر Fresha لإهداء صديق، وباقة توز العائلية تجمع قص وتصفيف وغسيل الأب والابن مع حلاقة دقن وتنظيف بشرة عميق للأب بـ99 ر.س بدل 114 ر.س (وفّر 13%) في 45 دقيقة.</div></details>
+<details><summary>من هم حلاقو توز وكيف أدفع؟<span class="plus">+</span></summary><div class="a">الفريق المنشور على Fresha: Abdulrahman وBakr وMostafa وYoussef. الدفع نقداً وبطاقات الائتمان وبطاقات الخصم، والحجز على Fresha بتأكيد فوري.</div></details>
 <details><summary>من أين جاء تقييم 4.9؟<span class="pm">+</span></summary><p>من منصة Fresha، حيث جمع الصالون 7,248 تقييماً بمتوسط 4.9 من 5 — وهو الرقم المعروض في أعلى هذه الصفحة كما هو منشور هناك.</p></details>
 </div>
 </div>
@@ -454,20 +487,45 @@ window.addEventListener('pageshow',function(e){if(e.persisted){locked=true;top()
 })();
 /* data */
 var SERVICES=[
-{n:'باقة توز الكلاسيكية للشعر والدقن',p:79,from:true,d:45,img:'var(--img-cut)',pos:'center 30%'},
-{n:'باقة توز سيجنيشر للشعر والدقن',p:110,from:true,d:55,img:'var(--img-beard)',pos:'center 40%'},
-{n:'قص شعر',p:45,d:25,img:'var(--img-interior)',pos:'center 60%'},
-{n:'حلاقة دقن',p:35,d:20,img:'var(--img-beard)',pos:'left center'},
-{n:'باقة توز للدقن',p:49,from:true,d:30,img:'var(--img-tools)',pos:'center'},
-{n:'جلسة تنظيف بشرة',p:40,d:15,img:'var(--img-tools)',pos:'right center'},
-{n:'جلسة تخفيف هالات العين',p:20,d:10,img:'var(--img-interior)',pos:'left center'},
-{n:'لصقة تنظيف أنف',p:5,d:5,img:'var(--img-cut)',pos:'right 30%'}
+{cat:'الباقات',n:'باقة توز الكلاسيكية للشعر والدقن',p:79,from:true,d:45,img:'var(--img-cut)',pos:'center 30%',note:'قص وتصفيف وغسيل شعر + حلاقة دقن وتنظيف بشرة بمناشف باردة وحارة. بدون بخار 79 · مع بخار 89 ر.س'},
+{cat:'الباقات',n:'باقة توز للدقن',p:49,from:true,d:30,img:'var(--img-tools)',pos:'center',note:'حلاقة دقن دقيقة + تنظيف عميق للبشرة بمناشف باردة وحارة. بدون بخار 49 · مع بخار 59 ر.س'},
+{cat:'الباقات',n:'باقة توز للشعر',p:59,d:35,img:'var(--img-interior)',pos:'center 60%',note:'قص وتصفيف وغسيل شعر + حمام زيت مغذٍّ بمنتجات عالية الجودة'},
+{cat:'الباقات',n:'باقة توز سيجنيشر للشعر والدقن',p:110,from:true,d:55,img:'var(--img-beard)',pos:'center 40%',note:'قص وتصفيف وغسيل + حلاقة دقن وتنظيف عميق للبشرة وحمام زيت. بدون بخار 110 · مع بخار 120 ر.س'},
+{cat:'الباقات',n:'باقة توز العائلية (أب وابنه)',p:99,d:45,img:'var(--img-cut)',pos:'left center',note:'قص وتصفيف وغسيل للأب والابن + حلاقة دقن وتنظيف بشرة عميق للأب. وفّر 13% — 99 بدل 114 ر.س'},
+{cat:'خدمات الشعر',n:'قص شعر',p:40,from:true,d:25,img:'var(--img-interior)',pos:'center 60%',note:'قصة احترافية تناسب أسلوبك — 40 إلى 45 ر.س على Fresha'},
+{cat:'خدمات الشعر',n:'قص شعر أطفال',p:30,from:true,d:20,img:'var(--img-cut)',pos:'center',note:'قص لطيف واحترافي للأطفال في أجواء مريحة — 30 إلى 35 ر.س على Fresha'},
+{cat:'خدمات الشعر',n:'استشوار وتصفيف شعر',p:30,from:true,d:15,img:'var(--img-tools)',pos:'right center',note:'غسيل ثم تجفيف وتصفيف دقيق — 30 إلى 35 ر.س على Fresha'},
+{cat:'خدمات الدقن',n:'حلاقة دقن',p:30,from:true,d:20,img:'var(--img-beard)',pos:'left center',note:'عناية دقيقة وتشذيب مثالي. بدون بخار 30 · مع بخار 40 ر.س'},
+{cat:'معالجات الشعر',n:'العناية بالشعر الجاف والتالف (لوريال)',p:60,d:15,img:'var(--img-tools)',pos:'center',note:'Absolut Repair من لوريال لإصلاح ألياف الشعر التالف والجاف وتقويتها'},
+{cat:'معالجات الشعر',n:'العناية بفروة الرأس الدهنية (لوريال)',p:60,d:15,img:'var(--img-interior)',pos:'left center',note:'ديتوكس لوريال يزيل المعادن والأملاح المتراكمة من الغسيل اليومي'},
+{cat:'معالجات الشعر',n:'جلسة زيت/بخار محدودة للشعر',p:50,d:15,img:'var(--img-beard)',pos:'center 40%',note:'جلسة زيت وبخار أساسية للعناية بالشعر'},
+{cat:'معالجات الشعر',n:'جلسة بروتين للشعر',p:250,d:90,img:'var(--img-cut)',pos:'right 30%',note:'ترميم عميق يعوّض البروتين المفقود ويعيد للشعر قوته وحيويته'},
+{cat:'معالجات الشعر',n:'جلسة بروتين للدقن',p:120,d:40,img:'var(--img-beard)',pos:'left center',note:'ترميم عميق يعيد للحية قوتها وكثافتها ويقوّي الشعيرات من الداخل'},
+{cat:'معالجات البشرة',n:'جلسة تخفيف هالات العين (باتشينوس)',p:20,d:10,img:'var(--img-interior)',pos:'left center',note:'ترطيب منطقة العين وتقليل الانتفاخ والهالات بجهاز مساج خاص'},
+{cat:'معالجات البشرة',n:'جلسة تنظيف بشرة (باتشينوس)',p:40,d:15,img:'var(--img-tools)',pos:'right center',note:'جلسة تنظيف بشرة Pacinos'},
+{cat:'معالجات البشرة',n:'جلسة تنظيف بشرة (نيتروجينا)',p:80,d:20,img:'var(--img-tools)',pos:'center',note:'جلسة تنظيف بشرة Neutrogena'},
+{cat:'معالجات البشرة',n:'ماسك الفحم (لوريال)',p:30,d:5,img:'var(--img-cut)',pos:'center 30%',note:'ينظّف البشرة بعمق ويساعد على تفتيح المسامات وإزالة الرؤوس السوداء'},
+{cat:'معالجات البشرة',n:'ماسك الطين (لوريال)',p:30,d:5,img:'var(--img-interior)',pos:'center 60%',note:'مثالي للبشرة الدهنية — يزيل الشوائب ويترك البشرة منتعشة ونقية'},
+{cat:'خدمات الصبغة',n:'رينساج شعر',p:50,d:10,img:'var(--img-tools)',pos:'right center',note:'تصحيح لون الشعر الأبيض أو الفاتح وتوحيد درجة اللون'},
+{cat:'خدمات الصبغة',n:'حناء شعر',p:40,d:15,img:'var(--img-beard)',pos:'center 40%',note:'صبغ تقليدي بمكونات طبيعية مع تغطية معتدلة للشعر الأبيض'},
+{cat:'خدمات الصبغة',n:'حناء دقن',p:40,d:15,img:'var(--img-beard)',pos:'left center',note:'حناء طبيعية للدقن مع تغطية معتدلة للشعر الأبيض'},
+{cat:'خدمات الصبغة',n:'صبغة لوريال شعر غامق',p:75,d:30,img:'var(--img-cut)',pos:'center',note:'صبغة لوريال للشعر بدرجة غامقة'},
+{cat:'خدمات الصبغة',n:'صبغة لوريال دقن غامق',p:55,d:20,img:'var(--img-beard)',pos:'center 40%',note:'صبغة لوريال للدقن بدرجة غامقة'},
+{cat:'خدمات الصبغة',n:'صبغة بايجن للشعر',p:50,d:15,img:'var(--img-tools)',pos:'center',note:'صبغة Bigen للشعر'},
+{cat:'خدمات الصبغة',n:'صبغة بايجن دقن',p:40,d:15,img:'var(--img-beard)',pos:'left center',note:'صبغة Bigen للدقن'},
+{cat:'خدمات الصبغة',n:'صبغة لوريال شعر فاتح',p:400,d:90,img:'var(--img-interior)',pos:'center 60%',note:'صبغة لوريال للشعر بدرجة فاتحة'},
+{cat:'عناية مكملة',n:'لصقة تنظيف أنف',p:5,d:5,img:'var(--img-cut)',pos:'right 30%',note:'تنظيف مسام الأنف وإزالة الشوائب والرؤوس السوداء الظاهرة'},
+{cat:'عناية مكملة',n:'إزالة شعر الوجه بالخيط',p:10,d:5,img:'var(--img-tools)',pos:'right center',note:'إزالة شعر الوجه بالخيط'},
+{cat:'عناية مكملة',n:'شمع أنف أو أذن',p:15,d:5,img:'var(--img-interior)',pos:'left center',note:'إزالة الشعر من الجذور مع تقشير لطيف للبشرة'},
+{cat:'عناية مكملة',n:'شمع للوجه',p:30,d:5,img:'var(--img-tools)',pos:'center',note:'إزالة فعّالة لشعر الوجه من الجذور مع تقشير للبشرة'}
 ];
 var clockSvg='<svg viewBox="0 0 24 24" fill="none" stroke="#e0a458" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>';
 var tiles=document.getElementById('tiles');
+var lastCat='';
 SERVICES.forEach(function(s,i){
+if(s.cat!==lastCat){lastCat=s.cat;var ch=document.createElement('div');ch.className='cat-head rv';var cnt=SERVICES.filter(function(x){return x.cat===s.cat}).length;ch.innerHTML='<h3>'+s.cat+'</h3><i></i><span>'+cnt+' '+(cnt===1?'خدمة':'خدمات')+'</span>';tiles.appendChild(ch)}
 var t=document.createElement('article');t.className='tile rv';
-t.innerHTML='<div class="ph" style="background-image:'+s.img+';background-position:'+s.pos+'"></div><div class="bd"><h3>'+s.n+'</h3><div class="dur">'+clockSvg+s.d+' دقيقة</div><div class="pr"><span class="price">'+(s.from?'<small>من </small>':'')+s.p+' <small>ر.س</small></span><button class="book" data-svc="'+i+'">احجز</button></div></div>';
+t.innerHTML='<div class="ph" style="background-image:'+s.img+';background-position:'+s.pos+'"></div><div class="bd"><h3>'+s.n+'</h3><div class="dur">'+clockSvg+s.d+' دقيقة</div><p class="note">'+s.note+'</p><div class="pr"><span class="price">'+(s.from?'<small>من </small>':'')+s.p+' <small>ر.س</small></span><button class="book" data-svc="'+i+'">احجز</button></div></div>';
 tiles.appendChild(t);
 });
 /* open-now Asia/Riyadh, 13:00-01:00 */
