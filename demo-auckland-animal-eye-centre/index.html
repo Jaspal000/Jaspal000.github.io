@@ -263,28 +263,49 @@ html.no-js .rise{opacity:1;transform:none}
 html.no-js #loader{display:none}
 html.no-js .hero .plate.p1{opacity:1}
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%229%22%20fill%3D%22%230B2429%22%2F%3E%3Cpath%20d%3D%22M3%2024Q24%205%2045%2024Q24%2043%203%2024Z%22%20stroke%3D%22%23F5F0E6%22%20stroke-width%3D%222.4%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%229.5%22%20stroke%3D%22%23D9A03F%22%20stroke-width%3D%222.6%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%223.6%22%20fill%3D%22%23D9A03F%22%2F%3E%3Ccircle%20cx%3D%2227.5%22%20cy%3D%2220.5%22%20r%3D%221.6%22%20fill%3D%22%23F5F0E6%22%2F%3E%3Ccircle%20cx%3D%2215%22%20cy%3D%229%22%20r%3D%221.8%22%20fill%3D%22%238FAFA0%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%226.5%22%20r%3D%221.8%22%20fill%3D%22%238FAFA0%22%2F%3E%3Ccircle%20cx%3D%2233%22%20cy%3D%229%22%20r%3D%221.8%22%20fill%3D%22%238FAFA0%22%2F%3E%3C%2Fsvg%3E">
+<style id="w12-flagship">
+.w12logo{width:38px;height:38px;flex:none}
+#loader .w12logo{width:76px;height:76px;display:block;margin:0 auto 14px}
+footer .w12logo{width:44px;height:44px;display:block;margin-bottom:14px}
+header{border-bottom:1px solid rgba(217,160,63,.45)}
+header nav a{padding:6px 2px;border-bottom:2px solid transparent}
+header nav a:hover{border-color:var(--amber)}
+footer{border-top:3px solid var(--amber)}
+.foot-grid h5::before{content:"◆ ";color:var(--amber);font-size:8px;vertical-align:2px}
+footer .fine{color:rgba(245,240,230,.68)}
+.stats .grid{align-items:stretch}.stat{display:flex;flex-direction:column;border-top:2px solid rgba(217,160,63,.55);padding-top:18px}
+.stat .n{min-height:1.05em;display:flex;align-items:flex-start;gap:4px}.stat .t{margin-top:10px}
+.cond{min-height:118px;align-content:start}.cond h3{min-height:1.2em}
+.cred{display:flex;flex-wrap:wrap;gap:10px}.cred .chip,.chip{min-height:46px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.step{height:100%}
+h2 em,.sec-head em{color:#7FB3A8}
+.hero p,.hero .lede{text-shadow:0 2px 18px rgba(0,0,0,.75)}
+@media(max-width:900px){
+ header{background:rgba(11,36,41,.96);backdrop-filter:blur(10px)}
+ header .bar{flex-wrap:wrap;padding:10px 16px 8px;row-gap:4px}
+ header nav{order:3;flex:1 1 100%;gap:22px;padding:6px 0 4px}
+ header nav a:not(.keep){display:block!important}
+ header nav a.keep{margin-left:auto}
+ .brand .bt span{display:block!important;font-size:8.5px}
+ header nav{display:flex!important;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;margin-right:52px;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}header nav::-webkit-scrollbar{display:none}header nav a{white-space:nowrap;flex:none}}
+
+@media(max-width:900px){header::after{content:"\203A";position:absolute;right:10px;bottom:7px;width:30px;height:30px;border-radius:50%;background:#A87B22;color:#fff;font-size:20px;line-height:28px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:5;animation:w12nudge 1.8s ease-in-out infinite;pointer-events:none}}
+@keyframes w12nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+@media(prefers-reduced-motion:reduce){header::after{animation:none}}@media(max-width:900px){header .bar>.keep{margin-left:auto;padding:9px 14px;white-space:nowrap}}
+html{overflow-anchor:none}
+</style>
 </head>
 <body>
 <div id="loader" aria-hidden="true">
-  <svg class="rings" viewBox="0 0 100 100" fill="none" aria-hidden="true">
-    <circle cx="50" cy="50" r="46" stroke="#D9A03F" stroke-width="1.4"/>
-    <circle cx="50" cy="50" r="34" stroke="#F5F0E6" stroke-width="1" opacity=".55"/>
-    <circle cx="50" cy="50" r="22" stroke="#D9A03F" stroke-width="1" opacity=".7"/>
-    <circle cx="50" cy="50" r="10" fill="#D9A03F"/>
-  </svg>
+  <svg class="w12logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M3 24Q24 5 45 24Q24 43 3 24Z" stroke="#F5F0E6" stroke-width="2.4"/><circle cx="24" cy="24" r="9.5" stroke="#D9A03F" stroke-width="2.6"/><circle cx="24" cy="24" r="3.6" fill="#D9A03F"/><circle cx="27.5" cy="20.5" r="1.6" fill="#F5F0E6"/><circle cx="15" cy="9" r="1.8" fill="#8FAFA0"/><circle cx="24" cy="6.5" r="1.8" fill="#8FAFA0"/><circle cx="33" cy="9" r="1.8" fill="#8FAFA0"/></svg>
   <div class="lm">Auckland <i>Animal Eye</i> Centre</div>
   <div class="lt">Veterinary Ophthalmology · Est. 1996</div>
 </div>
 
 <header id="siteHeader">
   <div class="bar">
-    <a class="brand" href="#top" aria-label="Auckland Animal Eye Centre — home">
-      <svg viewBox="0 0 100 100" fill="none" aria-hidden="true">
-        <circle cx="50" cy="50" r="46" stroke="#D9A03F" stroke-width="3"/>
-        <circle cx="50" cy="50" r="33" stroke="#F5F0E6" stroke-width="2" opacity=".8"/>
-        <circle cx="50" cy="50" r="20" stroke="#D9A03F" stroke-width="2" opacity=".9"/>
-        <circle cx="50" cy="50" r="9" fill="#D9A03F"/>
-      </svg>
+    <a class="brand" href="#top" aria-label="Auckland Animal Eye Centre — home"><svg class="w12logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M3 24Q24 5 45 24Q24 43 3 24Z" stroke="#F5F0E6" stroke-width="2.4"/><circle cx="24" cy="24" r="9.5" stroke="#D9A03F" stroke-width="2.6"/><circle cx="24" cy="24" r="3.6" fill="#D9A03F"/><circle cx="27.5" cy="20.5" r="1.6" fill="#F5F0E6"/><circle cx="15" cy="9" r="1.8" fill="#8FAFA0"/><circle cx="24" cy="6.5" r="1.8" fill="#8FAFA0"/><circle cx="33" cy="9" r="1.8" fill="#8FAFA0"/></svg>
       <span class="bt"><b>Auckland Animal Eye Centre</b><span>Veterinary Ophthalmology</span></span>
     </a>
     <nav>
@@ -293,8 +314,7 @@ html.no-js .hero .plate.p1{opacity:1}
       <a href="#specialist">The specialist</a>
       <a href="#faq">Questions</a>
       <a href="#visit">Find us</a>
-      <a class="btn sm keep" href="#refer">Refer a patient</a>
-    </nav>
+    </nav><a class="btn sm keep" href="#refer">Refer a patient</a>
   </div>
 </header>
 
@@ -580,7 +600,7 @@ html.no-js .hero .plate.p1{opacity:1}
   <div class="wrap">
     <div class="foot-grid">
       <div>
-        <h3>Auckland <em>Animal Eye</em> Centre</h3>
+        <svg class="w12logo" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M3 24Q24 5 45 24Q24 43 3 24Z" stroke="#F5F0E6" stroke-width="2.4"/><circle cx="24" cy="24" r="9.5" stroke="#D9A03F" stroke-width="2.6"/><circle cx="24" cy="24" r="3.6" fill="#D9A03F"/><circle cx="27.5" cy="20.5" r="1.6" fill="#F5F0E6"/><circle cx="15" cy="9" r="1.8" fill="#8FAFA0"/><circle cx="24" cy="6.5" r="1.8" fill="#8FAFA0"/><circle cx="33" cy="9" r="1.8" fill="#8FAFA0"/></svg><h3>Auckland <em>Animal Eye</em> Centre</h3>
         <p>Veterinary ophthalmology — New Zealand&rsquo;s first standalone referral eye practice, Mt Wellington, Auckland, since 1996. Eyes are all we do.</p>
       </div>
       <div>
@@ -803,5 +823,12 @@ document.getElementById('againBtn').addEventListener('click', function(){
 });
 })();
 </script>
+<script id="w12-top">(function(){try{history.scrollRestoration="manual"}catch(e){}
+var locked=true;function top(){if(locked)window.scrollTo({top:0,left:0,behavior:"instant"})}
+if(location.hash){try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}
+top();window.addEventListener("load",top);[300,800,1600].forEach(function(t){setTimeout(top,t)});
+["touchstart","wheel","pointerdown","keydown"].forEach(function(ev){window.addEventListener(ev,function(){locked=false},{once:true,passive:true})});
+window.addEventListener("pageshow",function(e){if(e.persisted){locked=true;top();setTimeout(top,300)}});
+})();</script>
 </body>
 </html>
