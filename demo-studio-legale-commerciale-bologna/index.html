@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Studio Legale Commerciale — Avvocati e Commercialisti a Bologna</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%233a0f1a%22%2F%3E%3Cpath%20d%3D%22M13%2052V30a19%2019%200%200%201%2038%200v22%22%20fill%3D%22none%22%20stroke%3D%22%23f7f1e5%22%20stroke-width%3D%223.4%22%2F%3E%3Cpath%20d%3D%22M20.5%2052V31a11.5%2011.5%200%200%201%2023%200v21%22%20fill%3D%22none%22%20stroke%3D%22%23c08a3e%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M26%2039v13M38%2039v13%22%20stroke%3D%22%23f7f1e5%22%20stroke-width%3D%222.8%22%2F%3E%3Cpath%20d%3D%22M23%2039h6M35%2039h6M23%2052h6M35%2052h6%22%20stroke%3D%22%23c08a3e%22%20stroke-width%3D%222.2%22%2F%3E%3Cpath%20d%3D%22M9%2056.5h46M14%2061h36%22%20stroke%3D%22%23c08a3e%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M32%205.5%2035.5%2010%2032%2014.5%2028.5%2010Z%22%20fill%3D%22%23c08a3e%22%2F%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#3a0f1a">
 <meta name="description" content="Studio Legale Commerciale, Via Saragozza 81, Bologna. Avvocati, commercialisti e amministrativi in un'unica struttura: consulenza legale e fiscale coordinata per privati ed imprese. Ricevimento su appuntamento.">
 <script>
 /* ALWAYS-START-AT-TOP v2 — must run before any layout settles */
@@ -309,12 +311,65 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:upp
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
   .hero-photo .plate img{animation:none}
 }
+
+/* ===== WAVE7 UNIVERSAL FLAGSHIP: logo, frieze, uniform tiles, nav badge ===== */
+.logo-mark{display:block;width:100%;height:100%}
+#loader .mono{width:88px;height:88px;border:0;outline:0;padding:0}
+.brand .mono{width:46px;height:46px;border:0;flex:none}
+.ft-brand .mono{width:52px;height:52px;border:0;margin:0;flex:none}
+.ft-lockup{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.ft-lockup .bname{display:block;font-family:var(--serif);font-weight:600;font-size:24px;line-height:1.05;color:#fdf6e9}
+.ft-lockup .bsub{display:block;font-size:9.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--ocra);margin-top:5px}
+/* portico frieze: repeating arch scallops under header / above footer */
+header::after{content:"";position:absolute;left:0;right:0;bottom:0;height:11px;pointer-events:none;background-image:radial-gradient(circle at 50% 115%,transparent 7px,rgba(192,138,62,.45) 7.6px,transparent 8.8px);background-size:24px 11px;background-repeat:repeat-x}
+footer{position:relative}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:11px;pointer-events:none;background-image:radial-gradient(circle at 50% -15%,transparent 7px,rgba(192,138,62,.45) 7.6px,transparent 8.8px);background-size:24px 11px;background-repeat:repeat-x}
+/* uniform ledger / step / team / contact rows: same anchor, padding, min-height */
+.lrow{min-height:82px;align-items:start;padding:20px 10px}
+.lrow .n,.lrow .area,.lrow .desc,.lrow .per{padding-top:2px}
+.step{min-height:132px;align-items:start}
+.trow{min-height:74px;align-items:center;padding:16px 10px}
+.cont-row{min-height:58px;align-items:center}
+.faq-q{min-height:72px;align-items:center}
+/* counters: uniform number line + label block */
+.counter{display:flex;flex-direction:column}
+.counter .cv{height:46px;line-height:46px;white-space:nowrap}
+.counter .cl{min-height:50px}
+/* booking tiles: uniform chip/day/step heights */
+.chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px;text-align:center}
+.day{min-height:78px}
+.bstep{min-height:50px}
+.bnav .btn{min-height:52px}
+/* hero trust strip: equal columns */
+.hp-scheda{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 22px}
+.hp-scheda div{align-items:flex-start}
+@media(max-width:760px){
+  .brand .mono{width:38px;height:38px}
+  /* nav badge in CLEAR reserved space: scroll area ends before badge zone */
+  .navwrap{padding-right:50px}
+  .navwrap::after{content:"";position:absolute;right:49px;top:8px;bottom:8px;width:1px;background:var(--linea-ch)}
+  .nm-scroll{-webkit-mask-image:linear-gradient(to right,#000 82%,transparent 100%);mask-image:linear-gradient(to right,#000 82%,transparent 100%);padding-right:8px}
+  .nm-more{right:11px}
+  .hp-scheda{grid-template-columns:1fr 1fr;gap:10px 18px}
+  .hp-scheda div:last-child{grid-column:1/-1}
+  .lrow{min-height:0;padding:16px 4px}
+  .step{min-height:0}
+  .trow{grid-template-columns:1fr;gap:3px;min-height:0;padding:16px 4px}
+  .trow .tr{text-align:left}
+  .counter .cv{height:32px;line-height:32px}
+  .counter .cl{font-size:10px;letter-spacing:.12em;min-height:45px}
+  .chip{min-height:44px}
+  .bnav .btn{flex:1}
+  .ft-lockup .bname{font-size:20px;white-space:nowrap}
+  .ft-lockup .bsub{font-size:8px;letter-spacing:.2em;white-space:nowrap}
+  footer{padding-top:56px}
+}
 </style>
 </head>
 <body id="top">
 
 <div id="loader" aria-hidden="true">
-  <div class="mono">SLC</div>
+  <div class="mono"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M13 52V30a19 19 0 0 1 38 0v22" fill="none" stroke="#f7f1e5" stroke-width="3.4"/><path d="M20.5 52V31a11.5 11.5 0 0 1 23 0v21" fill="none" stroke="#c08a3e" stroke-width="2.6"/><path d="M26 39v13M38 39v13" stroke="#f7f1e5" stroke-width="2.8"/><path d="M23 39h6M35 39h6M23 52h6M35 52h6" stroke="#c08a3e" stroke-width="2.2"/><path d="M9 56.5h46M14 61h36" stroke="#c08a3e" stroke-width="2.6"/><path d="M32 5.5 35.5 10 32 14.5 28.5 10Z" fill="#c08a3e"/></svg></div>
   <div class="lname">Studio Legale Commerciale</div>
   <div class="lbar"><i></i></div>
 </div>
@@ -322,7 +377,7 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:upp
 <header>
   <div class="hd-in">
     <a class="brand" href="#top" aria-label="Studio Legale Commerciale — Bologna">
-      <span class="mono">SLC</span>
+      <span class="mono"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M13 52V30a19 19 0 0 1 38 0v22" fill="none" stroke="#f7f1e5" stroke-width="3.4"/><path d="M20.5 52V31a11.5 11.5 0 0 1 23 0v21" fill="none" stroke="#c08a3e" stroke-width="2.6"/><path d="M26 39v13M38 39v13" stroke="#f7f1e5" stroke-width="2.8"/><path d="M23 39h6M35 39h6M23 52h6M35 52h6" stroke="#c08a3e" stroke-width="2.2"/><path d="M9 56.5h46M14 61h36" stroke="#c08a3e" stroke-width="2.6"/><path d="M32 5.5 35.5 10 32 14.5 28.5 10Z" fill="#c08a3e"/></svg></span>
       <span><span class="bname">Studio Legale Commerciale</span><span class="bsub" style="display:block">Avvocati · Commercialisti · Bologna</span></span>
     </a>
     <nav class="main" aria-label="Navigazione principale">
@@ -662,7 +717,7 @@ footer h4{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:upp
   <div class="wrap">
     <div class="ft-grid">
       <div class="ft-brand">
-        <div class="mono">SLC</div>
+        <div class="ft-lockup"><span class="mono"><svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M13 52V30a19 19 0 0 1 38 0v22" fill="none" stroke="#f7f1e5" stroke-width="3.4"/><path d="M20.5 52V31a11.5 11.5 0 0 1 23 0v21" fill="none" stroke="#c08a3e" stroke-width="2.6"/><path d="M26 39v13M38 39v13" stroke="#f7f1e5" stroke-width="2.8"/><path d="M23 39h6M35 39h6M23 52h6M35 52h6" stroke="#c08a3e" stroke-width="2.2"/><path d="M9 56.5h46M14 61h36" stroke="#c08a3e" stroke-width="2.6"/><path d="M32 5.5 35.5 10 32 14.5 28.5 10Z" fill="#c08a3e"/></svg></span><span><span class="bname">Studio Legale Commerciale</span><span class="bsub">Avvocati · Commercialisti · Bologna</span></span></div>
         <p>Studio Legale Commerciale — avvocati, commercialisti e amministrativi a Bologna. Consulenza legale e fiscale coordinata per privati ed imprese.</p>
       </div>
       <div>
