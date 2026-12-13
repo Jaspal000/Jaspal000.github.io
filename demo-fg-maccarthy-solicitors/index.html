@@ -294,10 +294,48 @@ footer .disc b{color:#C6D8CB}
   .hero .plates img{animation:none}
   .hero .plates img.on{opacity:1}
 }
+
+/* ===== WAVE8 flagship component pass (identity preserved) ===== */
+.brand .mark{border:0;background:var(--green);border-radius:4px;width:48px;height:48px;flex-basis:48px;padding:5px;box-sizing:border-box}
+.brand-mark-svg{width:100%;height:100%;display:block}
+#loader .mono{line-height:0}
+.loader-mark{width:96px;height:96px}
+.foot-lockup{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.foot-mark{width:52px;height:52px;flex:0 0 auto}
+.foot-name{font-family:var(--serif);font-weight:800;font-size:22px;line-height:1.05;color:#fff}
+.foot-sub{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:#D9B96A;font-weight:700}
+footer{border-top:4px solid var(--brass)}
+footer h4{display:flex;align-items:center;gap:9px}
+footer h4::before{content:"";width:18px;height:2px;background:var(--brass);flex:0 0 auto}
+/* practice tiles: equal heights per row, same anchor/padding, rule pinned */
+.pgrid{grid-auto-rows:1fr}
+.pcard{display:flex;flex-direction:column;height:100%;box-sizing:border-box}
+.pcard .k{min-height:1.4em}
+.pcard h3{min-height:1.25em}
+.pcard p:last-child{flex:1}
+/* trust stat strip: ONE number size, labels aligned, equal cells */
+.trust .wrap{align-items:stretch}
+.trust .t{display:flex;flex-direction:column;gap:7px}
+.trust .t b{font-size:42px;white-space:nowrap;line-height:1}
+.trust .t>span{margin-top:0;flex:1}
+.trust .t b span{font-size:inherit;letter-spacing:0;color:inherit;display:inline;margin:0}
+@media (max-width:760px){
+  .mast .wrap{padding-left:20px;padding-right:20px;position:relative}
+  .brand{margin:0;min-width:0}
+  .brand .mark{width:38px;height:38px;flex-basis:38px}
+  nav.main{order:3;flex-basis:auto;width:calc(100% - 48px);margin-right:48px;padding-right:14px;
+    -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}
+  .nav-more{position:absolute;right:14px;bottom:7px;width:32px;height:32px;z-index:3}
+  .trust .t b{font-size:25px}
+  .trust .t>span{font-size:10px;line-height:1.45}
+  .trust .wrap{padding-top:16px;padding-bottom:16px}
+}
+
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%231C2E22%22%2F%3E%3Cpath%20d%3D%22M6%2013.5%20L24%205.5%20L42%2013.5%22%20stroke%3D%22%23EFE7D3%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22square%22%2F%3E%3Cpath%20d%3D%22M13%2020%20V37%22%20stroke%3D%22%23EFE7D3%22%20stroke-width%3D%223.4%22%2F%3E%3Cpath%20d%3D%22M9.6%2017.5%20H16.4%22%20stroke%3D%22%23D9B96A%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M24%2020%20V37%22%20stroke%3D%22%23EFE7D3%22%20stroke-width%3D%223.4%22%2F%3E%3Cpath%20d%3D%22M20.6%2017.5%20H27.4%22%20stroke%3D%22%23D9B96A%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M35%2020%20V37%22%20stroke%3D%22%23EFE7D3%22%20stroke-width%3D%223.4%22%2F%3E%3Cpath%20d%3D%22M31.6%2017.5%20H38.4%22%20stroke%3D%22%23D9B96A%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M7%2040.5%20H41%22%20stroke%3D%22%23EFE7D3%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M7%2044.5%20H41%22%20stroke%3D%22%23D9B96A%22%20stroke-width%3D%222.2%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="mono">F<em>·</em>G<em>·</em>M</div><div class="lname">F.G. MacCarthy · Solicitors LLP</div><div class="rule2"></div></div>
+<div id="loader" aria-hidden="true"><div class="mono"><svg class="loader-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M6 13.5 L24 5.5 L42 13.5" stroke="#EFE7D3" stroke-width="3" stroke-linecap="square"/><path d="M13 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M9.6 17.5 H16.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M24 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M20.6 17.5 H27.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M35 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M31.6 17.5 H38.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M7 40.5 H41" stroke="#EFE7D3" stroke-width="3"/><path d="M7 44.5 H41" stroke="#D9B96A" stroke-width="2.2"/></svg></div><div class="lname">F.G. MacCarthy · Solicitors LLP</div><div class="rule2"></div></div>
 
 <div class="util"><div class="wrap">
   <span class="loc">Dunkellin Street, Loughrea — solicitors for over 75 years</span>
@@ -307,7 +345,7 @@ footer .disc b{color:#C6D8CB}
 
 <header class="mast"><div class="wrap">
   <a class="brand" href="#top" aria-label="F.G. MacCarthy Solicitors LLP — home">
-    <span class="mark">F·G·M</span>
+    <span class="mark"><svg class="brand-mark-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M6 13.5 L24 5.5 L42 13.5" stroke="#EFE7D3" stroke-width="3" stroke-linecap="square"/><path d="M13 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M9.6 17.5 H16.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M24 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M20.6 17.5 H27.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M35 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M31.6 17.5 H38.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M7 40.5 H41" stroke="#EFE7D3" stroke-width="3"/><path d="M7 44.5 H41" stroke="#D9B96A" stroke-width="2.2"/></svg></span>
     <span><span class="bname">F.G. MacCarthy</span><span class="bsub">Solicitors LLP · Loughrea</span></span>
   </a>
   <a class="btn small" href="#enquiry">Book a consultation</a>
@@ -548,7 +586,7 @@ footer .disc b{color:#C6D8CB}
 
 <footer><div class="wrap">
   <div class="fgrid">
-    <div><h4>F.G. MacCarthy Solicitors LLP</h4>
+    <div><div class="foot-lockup"><svg class="foot-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M6 13.5 L24 5.5 L42 13.5" stroke="#EFE7D3" stroke-width="3" stroke-linecap="square"/><path d="M13 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M9.6 17.5 H16.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M24 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M20.6 17.5 H27.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M35 20 V37" stroke="#EFE7D3" stroke-width="3.4"/><path d="M31.6 17.5 H38.4" stroke="#D9B96A" stroke-width="2.4"/><path d="M7 40.5 H41" stroke="#EFE7D3" stroke-width="3"/><path d="M7 44.5 H41" stroke="#D9B96A" stroke-width="2.2"/></svg><span><span class="foot-name">F.G. MacCarthy</span><br><span class="foot-sub">Solicitors LLP · Loughrea</span></span></div>
       <p>Trusted advisors to clients in County Galway and the West of Ireland for over 75 years — conveyancing, personal injury, family law, commercial law and litigation.</p>
       <p>Dunkellin Street, Loughrea, Co. Galway, H62 CY58</p></div>
     <div><h4>Contact</h4>
