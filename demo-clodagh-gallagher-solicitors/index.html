@@ -282,15 +282,46 @@ footer .disc b{color:#C9D6CB}
   html{scroll-behavior:auto}
   .js [data-reveal]{opacity:1;transform:none}
 }
+
+/* ===== WAVE8 flagship component pass (identity preserved) ===== */
+.brand-zone .mark{border:0;width:46px;height:46px;flex-basis:46px}
+.brand-mark-svg{width:44px;height:44px;display:block}
+#loader .mono{line-height:0}
+.loader-mark{width:96px;height:96px}
+.foot-lockup{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.foot-mark{width:52px;height:52px;flex:0 0 auto}
+.foot-name{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.05;color:#fff}
+.foot-sub{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-l);font-weight:700}
+footer{border-top:4px solid var(--brass)}
+footer h4{display:flex;align-items:center;gap:9px}
+footer h4::before{content:"";width:18px;height:2px;background:var(--brass);flex:0 0 auto}
+.site-head{box-shadow:0 1px 0 var(--brass-l)}
+/* practice index rows: fixed number/arrow columns, titles share one anchor */
+.irow{align-items:start}
+.irow .no{padding-top:3px}
+.irow .arr{padding-top:4px}
+.irow .mid h3{margin-top:0}
+/* journey steps + statements uniform */
+.step{min-height:100%}
+.statement{align-items:start}
+@media (max-width:760px){
+  .brand-zone .mark{width:36px;height:36px;flex-basis:36px}
+  .brand-mark-svg{width:35px;height:35px}
+  .mnav{padding-right:56px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent calc(100% - 40px));mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent calc(100% - 40px))}
+  .nav-badge{right:10px;width:30px;height:30px}
+  .irow{padding:19px 2px}
+}
+
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%230C332C%22%2F%3E%3Cpath%20d%3D%22M13%2041%20V25%20a11%2011%200%200%201%2022%200%20V41%22%20stroke%3D%22%23F7F2E7%22%20stroke-width%3D%223%22%2F%3E%3Cpath%20d%3D%22M19.5%2041%20V27%20a4.5%204.5%200%200%201%209%200%20V41%22%20stroke%3D%22%23F7F2E7%22%20stroke-width%3D%222.2%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M24%208.5%20l3.4%204.4%20-3.4%204.4%20-3.4-4.4%20Z%22%20fill%3D%22%23D3AC55%22%2F%3E%3Cpath%20d%3D%22M6%2044.5%20q6-4%2012%200%20t12%200%20t12%200%22%20stroke%3D%22%23D3AC55%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="mono">C<i>·</i>G</div><div class="lname">Clodagh M. Gallagher · Solicitors</div><div class="rule2"></div></div>
+<div id="loader" aria-hidden="true"><div class="mono"><svg class="loader-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M13 41 V25 a11 11 0 0 1 22 0 V41" stroke="#F7F2E7" stroke-width="3"/><path d="M19.5 41 V27 a4.5 4.5 0 0 1 9 0 V41" stroke="#F7F2E7" stroke-width="2.2" opacity=".65"/><path d="M24 8.5 l3.4 4.4 -3.4 4.4 -3.4-4.4 Z" fill="#D3AC55"/><path d="M6 44.5 q6-4 12 0 t12 0 t12 0" stroke="#D3AC55" stroke-width="2.6" stroke-linecap="round"/></svg></div><div class="lname">Clodagh M. Gallagher · Solicitors</div><div class="rule2"></div></div>
 
 <header class="site-head">
   <div class="head-in">
     <a class="brand-zone" href="#top" aria-label="Clodagh M. Gallagher Solicitors — home">
-      <span class="mark">C<i>·</i>G</span>
+      <span class="mark"><svg class="brand-mark-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M13 41 V25 a11 11 0 0 1 22 0 V41" stroke="#F7F2E7" stroke-width="3"/><path d="M19.5 41 V27 a4.5 4.5 0 0 1 9 0 V41" stroke="#F7F2E7" stroke-width="2.2" opacity=".65"/><path d="M24 8.5 l3.4 4.4 -3.4 4.4 -3.4-4.4 Z" fill="#D3AC55"/><path d="M6 44.5 q6-4 12 0 t12 0 t12 0" stroke="#D3AC55" stroke-width="2.6" stroke-linecap="round"/></svg></span>
       <span><span class="bname">Clodagh M. Gallagher</span><span class="bsub">Solicitors · Knocknacarra, Galway</span></span>
     </a>
     <div class="nav-zone">
@@ -538,7 +569,7 @@ footer .disc b{color:#C9D6CB}
 
 <footer><div class="wrap">
   <div class="fgrid">
-    <div><h4>Clodagh M. Gallagher Solicitors</h4>
+    <div><div class="foot-lockup"><svg class="foot-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M13 41 V25 a11 11 0 0 1 22 0 V41" stroke="#F7F2E7" stroke-width="3"/><path d="M19.5 41 V27 a4.5 4.5 0 0 1 9 0 V41" stroke="#F7F2E7" stroke-width="2.2" opacity=".65"/><path d="M24 8.5 l3.4 4.4 -3.4 4.4 -3.4-4.4 Z" fill="#D3AC55"/><path d="M6 44.5 q6-4 12 0 t12 0 t12 0" stroke="#A87C2A" stroke-width="2.6" stroke-linecap="round"/></svg><span><span class="foot-name">Clodagh M. Gallagher</span><br><span class="foot-sub">Solicitors · Knocknacarra, Galway</span></span></div>
       <p>General law practice, Knocknacarra, Galway. Accessible and affordable legal service — conveyancing, family law, wills &amp; probate, litigation, debt recovery and company law.</p>
       <p>43 Slí Na Sruthán, Clybaun Road, Knocknacarra, Galway, H91 YT57</p></div>
     <div><h4>Contact</h4>
