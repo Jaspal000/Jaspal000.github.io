@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20fill%3D%22%23171310%22%2F%3E%3Cpath%20d%3D%22M4%2029%20L18%2016%22%20stroke%3D%22%23F3EEE2%22%20stroke-width%3D%224.4%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M30%2016%20L44%2029%22%20stroke%3D%22%23F3EEE2%22%20stroke-width%3D%224.4%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2214.5%22%20r%3D%225.6%22%20stroke%3D%22%23C08A2C%22%20stroke-width%3D%224.4%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M24%2020.5%20V40%22%20stroke%3D%22%23C08A2C%22%20stroke-width%3D%224.4%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M24%2031%20H31.5%20M24%2038.5%20H29.5%22%20stroke%3D%22%23C08A2C%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%20fill%3D%22none%22%2F%3E%3Cpath%20d%3D%22M6%2044%20H42%22%20stroke%3D%22%23F3EEE2%22%20stroke-width%3D%223%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.55%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E">
 <title>Erik Sepper — Mortgage Agent, Hamilton ON | Your mortgage, worked out in the open</title>
 <meta name="description" content="Erik Sepper, licensed mortgage agent in Hamilton, Ontario. Mortgages from 200+ lenders — purchase, refinance, renewal, first-time buyers and more. Book a mortgage review.">
 <script>
@@ -329,14 +330,134 @@ footer{background:#100D0A;color:var(--mut-l);padding:56px 0 40px;font-size:14px}
   .rise{opacity:1;transform:none}
   .hero h1 .w>span,h2 .w>span{transform:none}
 }
+
+/* ===== WAVE2 UNIVERSAL FLAGSHIP UPGRADE 2026-12-13 ===== */
+/* --- bespoke logo lockups --- */
+.brand-logo,.ft-logo,.vc-logo,.l-logo{flex:none;display:block}
+#loader .l-logo{animation:lRise .6s var(--ease) both}
+.brand{align-items:center;gap:13px}
+.brand-txt{display:flex;flex-direction:column;gap:3px;line-height:1}
+.brand-txt b{font-size:16px}
+.brand-txt>span{font-size:9.5px;letter-spacing:.22em;color:var(--brass-l)}
+/* --- special dossier header: brass rule + perforated file edge --- */
+header{border-bottom:none;box-shadow:inset 0 3px 0 var(--brass)}
+header::after{content:"";display:block;height:5px;background:radial-gradient(circle at 6px 2.5px,rgba(243,238,226,.34) 1.6px,transparent 1.7px) 0 0/18px 5px repeat-x;border-bottom:1px solid var(--line-l)}
+.hd-in{height:64px}
+nav.mainnav a{position:relative;padding:8px 2px}
+nav.mainnav a::after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:2px;background:var(--brass);transition:right .3s var(--ease)}
+nav.mainnav a:hover::after{right:0}
+/* --- hero: filetab padding + contrast + ledger plate --- */
+.filetab{padding-right:6px}
+.filetab span:last-child{flex:none;text-align:right;padding-right:2px}
+.hero-shade{background:linear-gradient(90deg,rgba(15,12,9,.9) 0%,rgba(15,12,9,.68) 46%,rgba(15,12,9,.3) 78%,rgba(15,12,9,.4) 100%),linear-gradient(0deg,rgba(15,12,9,.88) 0%,rgba(15,12,9,0) 46%)}
+.ledger-strip{background:rgba(15,12,9,.66);border:1px solid rgba(243,238,226,.28);border-bottom:none}
+.ledger-strip .cell{padding:16px 20px 18px;display:flex;flex-direction:column}
+.ledger-strip .cell:first-child{padding-left:20px}
+.ledger-strip .n{margin-top:auto;padding-top:4px}
+.ledger-src{background:rgba(15,12,9,.66);border:1px solid rgba(243,238,226,.28);border-top:1px solid rgba(243,238,226,.16);padding:10px 20px 12px}
+/* --- uniform tile system: counters --- */
+.counters{grid-auto-rows:1fr}
+.counter{display:flex;flex-direction:column;padding:24px 22px 20px}
+.counter .cl{flex:1;font-size:10.5px;letter-spacing:.12em;line-height:1.6}
+.counter::after{content:"";width:34px;height:3px;background:var(--brass);margin-top:16px}
+/* --- rate rows: title anchor aligned to value top --- */
+.rate-row{align-items:start}
+.rate-row .rn{padding-top:11px}
+/* --- services ledger rows: even rhythm --- */
+.svc-row{min-height:78px}
+/* --- photo tiles: one card system, file tabs, equal heights --- */
+.tiles{grid-auto-rows:1fr;counter-reset:tile}
+.tile{display:flex;flex-direction:column;height:100%;background:var(--ink2);border:1px solid var(--line-l);counter-increment:tile}
+.tile figure{position:relative;flex:none}
+.tile figure::after{content:"FILE 0" counter(tile);position:absolute;left:0;bottom:0;background:var(--brass);color:#171310;font-family:var(--mono);font-size:10px;font-weight:600;letter-spacing:.18em;padding:6px 12px}
+.tile h3{padding:20px 22px 0;margin-top:0}
+.tile p{padding:8px 22px 22px;margin-top:0;flex:1}
+/* --- process / about plates: matched captions --- */
+.proc-plate figcaption,.about-plate figcaption{border-left:3px solid var(--brass);padding-left:12px;line-height:1.6}
+.proc-step{min-height:0}
+/* --- booking machine tiles: equal rows, footer anchored --- */
+.prod-grid{grid-auto-rows:1fr}
+.prod{display:flex;flex-direction:column;height:100%}
+.prod .pq{margin-top:auto;padding-top:14px}
+.day-strip{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,#000 88%,transparent 100%)}
+.step-tab{text-align:center}
+/* --- article cards: link anchored, equal heights --- */
+.art-grid{grid-auto-rows:1fr}
+.art-card{display:flex;flex-direction:column;height:100%}
+.art-card .al{margin-top:auto;padding-top:22px;align-self:flex-start}
+/* --- visit dossier card --- */
+.visit-card{margin-top:34px;border:1px solid var(--line-l);background:var(--ink2);padding:22px;display:flex;gap:20px;align-items:center}
+.vc-k{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-l);margin-top:10px}
+.vc-k:first-child{margin-top:0}
+.vc-v{font-size:16px;color:var(--txt-l);margin-top:2px}
+/* --- special footer: roofline rule, lockup, nav, contact, bar --- */
+footer{position:relative;padding:0 0 34px}
+footer::before{content:"";display:block;height:14px;margin-bottom:48px;background:linear-gradient(45deg,transparent 47%,var(--brass) 47%,var(--brass) 53%,transparent 53%) 0 0/28px 14px repeat-x,linear-gradient(-45deg,transparent 47%,var(--brass) 47%,var(--brass) 53%,transparent 53%) 14px 0/28px 14px repeat-x;opacity:.8}
+.ft-top{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:48px;padding-bottom:38px;border-bottom:1px solid var(--line-l);align-items:start}
+.ft-lockup{display:flex;gap:16px;align-items:center}
+.ft-brand{font-size:19px;letter-spacing:.16em}
+.ft-sub{font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass-l);margin-top:6px}
+.ft-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px 24px}
+.ft-nav a{font-family:var(--mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut-l);text-decoration:none}
+.ft-nav a:hover{color:var(--txt-l)}
+.ft-contact p{margin-top:0;line-height:1.8}
+.ft-grid{grid-template-columns:1fr 1fr;gap:48px;padding:36px 0 4px}
+.ft-bar{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line-l);margin-top:32px;padding-top:22px;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut-l)}
+@media (max-width:760px){
+  .hd-in{height:56px;min-height:56px;padding:0 18px;flex-wrap:nowrap}
+  .brand{gap:10px}
+  .brand-logo{width:32px;height:32px}
+  .brand-txt b{font-size:13.5px;letter-spacing:.12em}
+  .brand-txt>span{display:block;font-size:8px;letter-spacing:.18em}
+  .mobilenav{top:61px}
+  .mn-in::after{content:"";position:absolute;right:0;top:0;bottom:0;width:54px;background:linear-gradient(90deg,transparent,var(--ink) 38%);pointer-events:none;z-index:1}
+  .mn-scroll{padding:0 58px 0 18px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 78px),transparent calc(100% - 54px));mask-image:linear-gradient(90deg,#000 calc(100% - 78px),transparent calc(100% - 54px))}
+  .mn-next{right:14px;width:28px;height:28px}
+  .hero-in{padding:14px 20px 0}
+  .filetab{font-size:9px;letter-spacing:.1em;gap:10px;padding-right:4px}
+  .hero h1{margin:10px 0 9px}
+  .hero-ctas{margin:14px 0 16px}
+  .hero-ctas .btn{padding:12px 18px}
+  .ledger-strip .cell{padding:9px 14px 10px}
+  .ledger-strip .cell:first-child,.ledger-strip .cell:nth-child(odd){padding-left:14px}
+  .ledger-strip .cell:nth-child(even){border-left:1px solid rgba(243,238,226,.16)}
+  .ledger-strip .k{font-size:9.5px;letter-spacing:.12em}
+  .ledger-strip .n{font-size:9.5px;letter-spacing:.08em}
+  .ledger-src{padding:8px 14px 10px}
+  .tiles{gap:22px}
+  .tile h3{padding:18px 20px 0}
+  .tile p{padding:7px 20px 20px}
+  .counter{padding:20px 18px 18px}
+  .counter .cn{font-size:31px}
+  .svc-row{min-height:0}
+  .rate-row .rn{padding-top:8px}
+  .ft-top{grid-template-columns:1fr;gap:30px;padding-bottom:30px}
+  .ft-grid{grid-template-columns:1fr;gap:28px;padding-top:30px}
+  .ft-bar{flex-direction:column;gap:10px}
+  footer::before{margin-bottom:38px}
+  .visit-card{padding:20px}
+  .machine-head .mh-s{line-height:1.7}
+}
+
+/* wave2 fixes: brand visibility, nav fade reserve, filetab plate */
+header .brand .brand-txt{display:flex}
+.filetab{background:rgba(15,12,9,.55);border-top:2px solid var(--brass);padding:10px 14px 9px}
+@media (max-width:760px){
+  header .brand .brand-txt>span{display:block}
+  .mn-in::after{width:66px;background:linear-gradient(90deg,transparent,var(--ink) 34%)}
+  .mn-scroll{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 96px),transparent calc(100% - 66px));mask-image:linear-gradient(90deg,#000 calc(100% - 96px),transparent calc(100% - 66px))}
+  .filetab{padding:8px 12px 7px}
+}
+
+.ft-contact .fk{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-l);margin-bottom:12px}
 </style>
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="l-name">Erik Sepper</div><div class="l-rule"></div><div class="l-sub">Mortgage Agent · Hamilton</div></div>
+<div id="loader" aria-hidden="true"><svg class="l-logo" width="64" height="64" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M4 29 L18 16" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><path d="M30 16 L44 29" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><circle cx="24" cy="14.5" r="5.6" stroke="#C08A2C" stroke-width="4.4"/><path d="M24 20.5 V40" stroke="#C08A2C" stroke-width="4.4" stroke-linecap="round"/><path d="M24 31 H31.5 M24 38.5 H29.5" stroke="#C08A2C" stroke-width="4" stroke-linecap="round"/><path d="M6 44 H42" stroke="#F3EEE2" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg><div class="l-name">Erik Sepper</div><div class="l-rule"></div><div class="l-sub">Mortgage Agent · Hamilton</div></div>
 
 <header>
   <div class="hd-in">
-    <a class="brand" href="#top"><span class="dot"></span><b>ERIK SEPPER</b><span>Mortgage Agent · M20000494</span></a>
+    <a class="brand" href="#top" aria-label="Erik Sepper — Mortgage Agent, Hamilton"><svg class="brand-logo" width="38" height="38" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M4 29 L18 16" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><path d="M30 16 L44 29" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><circle cx="24" cy="14.5" r="5.6" stroke="#C08A2C" stroke-width="4.4"/><path d="M24 20.5 V40" stroke="#C08A2C" stroke-width="4.4" stroke-linecap="round"/><path d="M24 31 H31.5 M24 38.5 H29.5" stroke="#C08A2C" stroke-width="4" stroke-linecap="round"/><path d="M6 44 H42" stroke="#F3EEE2" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg><span class="brand-txt"><b>ERIK SEPPER</b><span>Mortgage Agent · M20000494</span></span></a>
     <nav class="mainnav" aria-label="Main">
       <a href="#rates">Rate Watch</a><a href="#services">Services</a><a href="#process">Process</a><a href="#articles">Articles</a><a href="#visit">Visit</a>
     </nav>
@@ -595,6 +716,7 @@ footer{background:#100D0A;color:var(--mut-l);padding:56px 0 40px;font-size:14px}
         <p class="vline">Phone — <a href="tel:+12895274202">(289) 527-4202</a></p>
         <p class="vline">Email — <a href="mailto:mortgages@eriksepper.com">mortgages@eriksepper.com</a></p>
         <p class="vline"><a href="https://www.google.com/maps/search/?api=1&amp;query=59+John+St+S+Hamilton+ON+L8N+2B9" target="_blank" rel="noopener">Get directions on Google Maps →</a></p>
+        <div class="visit-card"><svg class="vc-logo" width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M4 29 L18 16" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><path d="M30 16 L44 29" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><circle cx="24" cy="14.5" r="5.6" stroke="#C08A2C" stroke-width="4.4"/><path d="M24 20.5 V40" stroke="#C08A2C" stroke-width="4.4" stroke-linecap="round"/><path d="M24 31 H31.5 M24 38.5 H29.5" stroke="#C08A2C" stroke-width="4" stroke-linecap="round"/><path d="M6 44 H42" stroke="#F3EEE2" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg><div><p class="vc-k">Mortgage Agent licence</p><p class="vc-v">M20000494</p><p class="vc-k">Brokerage</p><p class="vc-v">Mission35 Mortgages, Lic. 12844</p></div></div>
       </div>
       <div class="visit-block rise">
         <h3>Office hours — Toronto time</h3>
@@ -607,17 +729,32 @@ footer{background:#100D0A;color:var(--mut-l);padding:56px 0 40px;font-size:14px}
 </main>
 
 <footer>
-  <div class="wrap ft-grid">
-    <div>
-      <div class="ft-brand">Erik Sepper — Mortgage Agent</div>
-      <p>Mortgage Agent, Lic. No. M20000494 · Mission35 Mortgages, Lic. No. 12844 · 59 John St S, Hamilton, ON L8N 2B9 · (289) 527-4202 · mortgages@eriksepper.com</p>
-      <p>Bank of Canada figures on this page are from Erik Sepper&rsquo;s article of December 9, 2026, and are shown for information only — they are not a rate offer. Lender rates are quoted after a mortgage review.</p>
+  <div class="wrap">
+    <div class="ft-top">
+      <div class="ft-lockup"><svg class="ft-logo" width="52" height="52" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M4 29 L18 16" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><path d="M30 16 L44 29" stroke="#F3EEE2" stroke-width="4.4" stroke-linecap="round"/><circle cx="24" cy="14.5" r="5.6" stroke="#C08A2C" stroke-width="4.4"/><path d="M24 20.5 V40" stroke="#C08A2C" stroke-width="4.4" stroke-linecap="round"/><path d="M24 31 H31.5 M24 38.5 H29.5" stroke="#C08A2C" stroke-width="4" stroke-linecap="round"/><path d="M6 44 H42" stroke="#F3EEE2" stroke-width="3" stroke-linecap="round" opacity=".55"/></svg><div>
+        <div class="ft-brand">Erik Sepper</div>
+        <div class="ft-sub">Mortgage Agent · Hamilton, ON</div>
+      </div></div>
+      <nav class="ft-nav" aria-label="Footer">
+        <a href="#rates">Rate Watch</a><a href="#services">Services</a><a href="#process">Process</a><a href="#book">Book a review</a><a href="#articles">Articles</a><a href="#visit">Visit</a>
+      </nav>
+      <div class="ft-contact">
+        <div class="fk">The office</div>
+        <p>59 John St S, Hamilton, ON L8N 2B9<br><a href="tel:+12895274202">(289) 527-4202</a><br><a href="mailto:mortgages@eriksepper.com">mortgages@eriksepper.com</a></p>
+      </div>
     </div>
-    <div>
-      <div class="fk">About this page</div>
-      <p>This is a demonstration website built to show what Erik Sepper&rsquo;s new site could look like. Photography is illustrative, not of the real office. The booking flow is a demonstration — on the live site it sends your request straight to Erik. Nothing here is financial or mortgage advice; speak with a licensed mortgage professional about your specific situation.</p>
-      <p style="margin-top:18px">Demo concept by <a href="https://planwellbudget.gumroad.com" target="_blank" rel="noopener">PlanwellBudget</a></p>
+    <div class="ft-grid">
+      <div>
+        <div class="fk">Licence &amp; figures</div>
+        <p>Mortgage Agent, Lic. No. M20000494 · Mission35 Mortgages, Lic. No. 12844 · 59 John St S, Hamilton, ON L8N 2B9 · (289) 527-4202 · mortgages@eriksepper.com</p>
+        <p>Bank of Canada figures on this page are from Erik Sepper&rsquo;s article of December 9, 2026, and are shown for information only — they are not a rate offer. Lender rates are quoted after a mortgage review.</p>
+      </div>
+      <div>
+        <div class="fk">About this page</div>
+        <p>This is a demonstration website built to show what Erik Sepper&rsquo;s new site could look like. Photography is illustrative, not of the real office. The booking flow is a demonstration — on the live site it sends your request straight to Erik. Nothing here is financial or mortgage advice; speak with a licensed mortgage professional about your specific situation.</p>
+      </div>
     </div>
+    <div class="ft-bar"><span>Erik Sepper — Mortgage Agent · 59 John St S, Hamilton</span><span>Demo concept by <a href="https://planwellbudget.gumroad.com" target="_blank" rel="noopener">PlanwellBudget</a></span></div>
   </div>
 </footer>
 
@@ -825,7 +962,7 @@ document.querySelectorAll('a[href^="#"]').forEach(function(a){
     var id=a.getAttribute("href");if(id.length<2)return;
     var t=document.querySelector(id);if(!t)return;
     e.preventDefault();
-    var y=t.getBoundingClientRect().top+window.scrollY-(id==="#book"?70:64);
+    var y=t.getBoundingClientRect().top+window.scrollY-(window.innerWidth<=760?112:78);
     window.scrollTo({top:y,behavior:"smooth"});
     __topLock=false;
   });
