@@ -174,12 +174,19 @@ footer a:hover{color:#fff;text-decoration:underline}
  #loader{display:none}
 }
 </style>
-<style>/*parent-navfix-2026-12-13*/@media(max-width:760px){.bnav{width:calc(100% - 46px)!important}}</style></head>
+<style>/*parent-navfix-2026-12-13*/@media(max-width:760px){.bnav{width:calc(100% - 46px)!important}}</style><style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true">
-<svg class="lg" width="72" height="72" viewBox="0 0 64 64"><circle cx="32" cy="28" r="13" fill="#D9A441"/><path d="M8 44c10-9 18-13 24-13s14 4 24 13" fill="none" stroke="#F6EBDD" stroke-width="5" stroke-linecap="round"/><path d="M14 53c7-6 12-8 18-8s11 2 18 8" fill="none" stroke="#C65A2E" stroke-width="5" stroke-linecap="round"/></svg>
-<p>Alegría y Salud</p>
-</div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" width="72" height="72" viewBox="0 0 64 64"><circle cx="32" cy="28" r="13" fill="#D9A441"/><path d="M8 44c10-9 18-13 24-13s14 4 24 13" fill="none" stroke="#F6EBDD" stroke-width="5" stroke-linecap="round"/><path d="M14 53c7-6 12-8 18-8s11 2 18 8" fill="none" stroke="#C65A2E" stroke-width="5" stroke-linecap="round"/></svg><div class="lf-name">Clínica Alegría y Salud</div><div class="lf-tag">Villanueva de la Jara</div><div class="lf-bar"><i></i></div></div></div>
 
 <header>
 <div class="wrap">
