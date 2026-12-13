@@ -263,10 +263,47 @@ footer .disc b{color:#C9D2C9}
   .bnav{flex-direction:column}
   .bnav .btn{width:100%}
 }
+
+/* ===== WAVE8 flagship component pass (identity preserved) ===== */
+.brand .mono{background:transparent;padding:0}
+.brand-mark-svg{width:48px;height:48px;display:block}
+#loader .mono{width:104px;height:104px;border:0}
+.loader-mark{width:100%;height:100%}
+.foot-lockup{display:flex;align-items:center;gap:15px;margin-bottom:18px}
+.foot-mark{width:54px;height:54px;flex:0 0 auto}
+.foot-name{font-family:"DM Serif Display",serif;font-size:24px;line-height:1.05;color:#FFFDF7}
+.foot-sub{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--maize);font-weight:800}
+footer{border-top:4px solid var(--maize)}
+footer h3{display:flex;align-items:center;gap:9px}
+footer .fgrid>div:nth-child(n+2) h3::before{content:"";width:18px;height:2px;background:var(--maize);flex:0 0 auto}
+/* motivo rows: fixed number column, fee pinned same line */
+.motivo{align-items:start}
+.motivo .n{line-height:1.1}
+.motivo .fee{margin-top:10px}
+/* doctor cards: equal heights, same anchor */
+.docs{grid-auto-rows:1fr}
+.doc{display:flex;flex-direction:column;align-items:center;height:100%;box-sizing:border-box}
+.doc h3{min-height:1.3em;text-align:center}
+/* stats: ONE size, 3-across, unit never blows the line */
+.stats .c{display:flex;flex-direction:column;gap:8px;align-items:center}
+.stats .c b{font-size:46px;white-space:nowrap}
+@media (max-width:760px){
+  .mast .wrap{position:relative}
+  .brand-mark-svg{width:40px;height:40px}
+  nav.main{margin-right:48px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 26px),transparent)}
+  nav.main ul{padding-right:16px}
+  .nav-more{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:32px;height:32px;z-index:3}
+  .stats .wrap{grid-template-columns:repeat(3,1fr);gap:8px;padding-top:34px;padding-bottom:34px}
+  .stats .c b{font-size:29px}
+  .stats .c>span{font-size:10px;letter-spacing:.07em;line-height:1.5}
+  .motivo{grid-template-columns:44px 1fr;gap:14px}
+}
+
 </style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%23173627%22%2F%3E%3Cpath%20d%3D%22M41.0%2022.0%20L44.5%2022.0%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M36.0%2034.0%20L38.5%2036.5%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M24.0%2039.0%20L24.0%2042.5%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M12.0%2034.0%20L9.5%2036.5%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7.0%2022.0%20L3.5%2022.0%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M12.0%2010.0%20L9.5%207.5%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M24.0%205.0%20L24.0%201.5%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M36.0%2010.0%20L38.5%207.5%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2222%22%20r%3D%2214.5%22%20stroke%3D%22%23E9B44C%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M24%209c-2.8-2.4-7.6-2.9-10.6-.2C10%2012%2011.4%2016.4%2012.4%2020.2c.8%203.2%201.3%207.6%202.1%2010.6.6%202.3%203.3%202.5%204.1.2l2.4-4.9c.8-2.3%205.2-2.3%206%200l2.4%204.9c.8%202.3%203.5%202.1%204.1-.2.8-3%201.3-7.4%202.1-10.6%201-3.8%202.4-8.2-1-11.4C31.6%206.1%2026.8%206.6%2024%209Z%22%20fill%3D%22%23FBF6EC%22%20stroke%3D%22%23173627%22%20stroke-width%3D%222.6%22%20transform%3D%22translate%287.2%2C6.2%29%20scale%28.7%29%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="mono">SD</div><div class="lname">Souri Dent</div><div class="ltag">¡Solo Souri!</div></div>
+<div id="loader" aria-hidden="true"><div class="mono"><svg class="loader-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M41.0 22.0 L44.5 22.0" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M36.0 34.0 L38.5 36.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M24.0 39.0 L24.0 42.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M12.0 34.0 L9.5 36.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M7.0 22.0 L3.5 22.0" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M12.0 10.0 L9.5 7.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M24.0 5.0 L24.0 1.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M36.0 10.0 L38.5 7.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><circle cx="24" cy="22" r="14.5" stroke="#E9B44C" stroke-width="2.4"/><path d="M24 9c-2.8-2.4-7.6-2.9-10.6-.2C10 12 11.4 16.4 12.4 20.2c.8 3.2 1.3 7.6 2.1 10.6.6 2.3 3.3 2.5 4.1.2l2.4-4.9c.8-2.3 5.2-2.3 6 0l2.4 4.9c.8 2.3 3.5 2.1 4.1-.2.8-3 1.3-7.4 2.1-10.6 1-3.8 2.4-8.2-1-11.4C31.6 6.1 26.8 6.6 24 9Z" fill="#FBF6EC" stroke="#173627" stroke-width="2.6" transform="translate(7.2,6.2) scale(.7)"/></svg></div><div class="lname">Souri Dent</div><div class="ltag">¡Solo Souri!</div></div>
 
 <div class="topbar">
   <div class="wrap">
@@ -279,7 +316,7 @@ footer .disc b{color:#C9D2C9}
 <header class="mast">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Souri Dent — inicio">
-      <span class="mono">SD</span>
+      <span class="mono"><svg class="brand-mark-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M41.0 22.0 L44.5 22.0" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M36.0 34.0 L38.5 36.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M24.0 39.0 L24.0 42.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M12.0 34.0 L9.5 36.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M7.0 22.0 L3.5 22.0" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M12.0 10.0 L9.5 7.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M24.0 5.0 L24.0 1.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M36.0 10.0 L38.5 7.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><circle cx="24" cy="22" r="14.5" stroke="#E9B44C" stroke-width="2.4"/><path d="M24 9c-2.8-2.4-7.6-2.9-10.6-.2C10 12 11.4 16.4 12.4 20.2c.8 3.2 1.3 7.6 2.1 10.6.6 2.3 3.3 2.5 4.1.2l2.4-4.9c.8-2.3 5.2-2.3 6 0l2.4 4.9c.8 2.3 3.5 2.1 4.1-.2.8-3 1.3-7.4 2.1-10.6 1-3.8 2.4-8.2-1-11.4C31.6 6.1 26.8 6.6 24 9Z" fill="#FBF6EC" stroke="#24513F" stroke-width="2.6" transform="translate(7.2,6.2) scale(.7)"/></svg></span>
       <span><span class="bname">Souri Dent</span><span class="bcity" style="display:block">San Ignacio de Acosta</span></span>
     </a>
     <nav class="main" aria-label="Navegación principal">
@@ -513,8 +550,7 @@ footer .disc b{color:#C9D2C9}
 <footer>
   <div class="wrap">
     <div class="fgrid">
-      <div>
-        <h3>Souri Dent</h3>
+      <div><div class="foot-lockup"><svg class="foot-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M41.0 22.0 L44.5 22.0" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M36.0 34.0 L38.5 36.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M24.0 39.0 L24.0 42.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M12.0 34.0 L9.5 36.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M7.0 22.0 L3.5 22.0" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M12.0 10.0 L9.5 7.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M24.0 5.0 L24.0 1.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><path d="M36.0 10.0 L38.5 7.5" stroke="#E9B44C" stroke-width="2.6" stroke-linecap="round"/><circle cx="24" cy="22" r="14.5" stroke="#E9B44C" stroke-width="2.4"/><path d="M24 9c-2.8-2.4-7.6-2.9-10.6-.2C10 12 11.4 16.4 12.4 20.2c.8 3.2 1.3 7.6 2.1 10.6.6 2.3 3.3 2.5 4.1.2l2.4-4.9c.8-2.3 5.2-2.3 6 0l2.4 4.9c.8 2.3 3.5 2.1 4.1-.2.8-3 1.3-7.4 2.1-10.6 1-3.8 2.4-8.2-1-11.4C31.6 6.1 26.8 6.6 24 9Z" fill="#FBF6EC" stroke="#173627" stroke-width="2.6" transform="translate(7.2,6.2) scale(.7)"/></svg><span><span class="foot-name">Souri Dent</span><br><span class="foot-sub">San Ignacio de Acosta</span></span></div>
         <p>Clínica de especialidades odontológicas en San Ignacio de Acosta. Tratamientos dentales integrales para la comunidad, con excelencia, calidad, confianza y tranquilidad.</p>
         <p style="margin-top:14px;font-family:'DM Serif Display',serif;font-size:18px;color:var(--maize)">¡Solo Souri!</p>
       </div>
