@@ -257,12 +257,19 @@ section{padding:60px 0}
 html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}.js .plate{animation:none}.plate.p1{opacity:1}
 }
 </style>
-</head>
+<style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true">
-<svg class="lg" viewBox="0 0 64 64"><path d="M14 56V30a18 18 0 0 1 36 0v26" fill="none" stroke="#e0a458" stroke-width="4"/><path d="M25 56V32a7 7 0 0 1 14 0v24" fill="none" stroke="#f3e7d3" stroke-width="3.4"/><circle cx="32" cy="46" r="3" fill="#e0a458"/></svg>
-<div class="bar"><i></i></div>
-</div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" viewBox="0 0 64 64"><path d="M14 56V30a18 18 0 0 1 36 0v26" fill="none" stroke="#e0a458" stroke-width="4"/><path d="M25 56V32a7 7 0 0 1 14 0v24" fill="none" stroke="#f3e7d3" stroke-width="3.4"/><circle cx="32" cy="46" r="3" fill="#e0a458"/></svg><div class="lf-name">توز باربرشوب</div><div class="lf-tag">الرياض</div><div class="lf-bar"><i></i></div></div></div>
 
 <header>
 <div class="wrap hrow">
@@ -615,7 +622,7 @@ dots.querySelectorAll('button').forEach(function(b,j){b.classList.toggle('on',j=
 line.classList.remove('run');void line.offsetWidth;if(!reduced)line.classList.add('run')}
 function restartRev(){clearInterval(rtimer);if(!reduced)rtimer=setInterval(function(){showRev((ri+1)%revs.length)},6000)}
 showRev(0);restartRev();
-setTimeout(function(){var l=document.getElementById('loader');if(l)l.remove()},1500);
+setTimeout(function(){var l=document.getElementById('loader');if(l)l.remove()},900);
 </script>
 </body>
 </html>
