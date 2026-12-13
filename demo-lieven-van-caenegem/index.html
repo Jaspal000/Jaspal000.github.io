@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%224%205%2056%2056%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23f7f3ea%22%2F%3E%3Cpath%20d%3D%22M13%2054V29h8v-8h7v-7h8v7h7v8h8v25%22%20fill%3D%22none%22%20stroke%3D%22%2320241f%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M25%2027h14M32%2027v13%22%20stroke%3D%22%2320241f%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M21%2048q5.5-5%2011%200t11%200%22%20fill%3D%22none%22%20stroke%3D%22%2346543c%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2220%22%20r%3D%222.6%22%20fill%3D%22%2346543c%22%2F%3E%3C%2Fsvg%3E">
 <title>Lieven Van Caenegem — Advocaat in Nazareth | Personenrecht, Verkeer, Familie, Jeugdrecht</title>
 <meta name="description" content="Advocaat Lieven Van Caenegem in Nazareth (Leiestreek). Personenrecht, verkeer & aansprakelijkheid, jeugdrecht en familiaal vermogensrecht. Op afspraak — bel 09 225 66 51.">
 <script>history.scrollRestoration="manual";if(location.hash){history.replaceState(null,"",location.pathname+location.search);}</script>
@@ -269,10 +270,92 @@ footer ul{list-style:none;display:grid;gap:8px}
   .js .rv{opacity:1;transform:none}
   .hero-plates img{animation:none}
 }
+
+/* ===== WAVE7 flagship component elevation (identity preserved) ===== */
+#loader .l-logo{width:72px;height:72px}
+.brand{flex-direction:row;align-items:center;gap:16px;text-align:left}
+.brand .b-logo{width:52px;height:52px;flex:0 0 auto}
+.brand .b-text{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+header.site{box-shadow:inset 0 3px 0 var(--sage-deep)}
+.head-in{padding-top:18px}
+.navrow{position:relative}
+footer{box-shadow:inset 0 3px 0 var(--sage)}
+.foot-brand{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.foot-brand .f-logo{width:48px;height:48px;flex:0 0 auto}
+.foot-brand .f-text{display:flex;flex-direction:column;gap:4px}
+.foot-brand .f-name{font-family:"Bitter",serif;font-weight:700;font-size:20px;line-height:1.05;color:var(--paper)}
+.foot-brand .f-tag{font-size:9.5px;letter-spacing:.26em;text-transform:uppercase;color:var(--sage-soft);font-weight:700}
+/* uniform tile system: areas + steps */
+.tile-ic{width:46px;height:46px;border-radius:50%;background:var(--sage-bg);color:var(--sage-deep);display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto}
+.tile-ic svg{width:25px;height:25px}
+.areas{gap:22px}
+.area{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--sage);padding:26px;flex-direction:column;gap:0;height:100%}
+.a-top,.s-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.area .a-n{padding-top:0;font-size:16px}
+.a-body{display:flex;flex-direction:column;flex:1}
+.area h3{min-height:2.24em}
+.area .go{margin-top:auto;padding-top:6px}
+.steps{gap:22px;border-top:0}
+.step{background:var(--white);border:1px solid var(--line);border-top:3px solid var(--sage);padding:26px;height:100%;display:flex;flex-direction:column}
+.step:first-child{border-left:1px solid var(--line);padding-left:26px}
+.step .s-n{font-size:34px;color:var(--sage)}
+.step h3{margin:0 0 8px;min-height:2.24em}
+/* stats: uniform centred tiles */
+.counters .wrap{gap:18px}
+.stat{background:rgba(255,253,247,.55);border:1px solid rgba(70,84,60,.22);padding:22px 16px;text-align:center;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-start}
+.stat b{font-size:42px;white-space:nowrap}
+.stat>span{display:block;margin-top:8px;min-height:2.2em;line-height:1.3}.stat b .count{font:inherit;color:inherit;letter-spacing:inherit}
+/* creds: uniform grid tiles */
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.chip{border-radius:12px;padding:14px 16px;display:flex;align-items:center;height:100%;line-height:1.4}
+/* booking chips: uniform grids */
+#topicChips{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#topicChips .chipbtn{height:100%;min-height:52px;border-radius:14px;text-align:center}
+#topicChips .chipbtn:last-child{grid-column:1/-1}
+#partChips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#partChips .chipbtn{min-height:52px;border-radius:14px;padding:12px 8px}
+.day{min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.book-steps div{white-space:nowrap}
+@media(max-width:960px){
+  .step:nth-child(3){border-left:1px solid var(--line);padding-left:26px}
+  .area h3,.step h3{min-height:0}
+}
+@media(max-width:700px){
+  .head-in{padding-top:10px}
+  .brand{gap:11px}
+  .brand .b-logo{width:38px;height:38px}
+  .brand .b-text{align-items:flex-start;text-align:left;gap:2px}
+  .brand .b-name{font-size:20px}
+  .brand .b-tag{display:block;font-size:8.5px;letter-spacing:.24em}
+  .navrow{margin-top:9px;padding-right:46px}
+  nav.main{-webkit-mask-image:linear-gradient(90deg,#000 78%,transparent 94%);mask-image:linear-gradient(90deg,#000 78%,transparent 94%)}
+  nav.main ul{padding-right:26px}
+  .nav-more{position:absolute;right:0;top:50%;transform:translateY(-50%);margin-left:0;width:32px;height:32px;animation:none}
+  .hero{padding:26px 0 42px}
+  .hero h1{font-size:30px;margin:12px auto 10px}
+  .hero-ctas{margin-top:18px}
+  .hero-ctas .btn{width:100%}
+  .trust{margin-top:14px}
+  .counters .wrap{gap:12px}
+  .stat{padding:18px 10px}
+  .stat b{font-size:34px}
+  .area,.step{padding:22px}
+  .step:first-child,.step:nth-child(3){padding-left:22px}
+  .steps{gap:16px}
+  .step{border-top:3px solid var(--sage)}
+  .creds{grid-template-columns:1fr}
+  .book-steps{padding:0 14px;overflow:visible}
+  .book-steps{padding:0 12px}.book-steps div{padding:13px 7px 13px 0;font-size:10px;letter-spacing:0}
+  .book-steps div:last-child{padding-right:0}
+  .book-steps div i{width:18px;height:18px;line-height:15px;margin-right:4px;font-size:10px}
+  .book-nav .btn{flex:1}
+  .foot-grid{gap:26px}
+  footer{padding:44px 0 30px}
+}
 </style>
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="l-mark">Lieven Van Caenegem</div><div class="l-bar"><i></i></div><div class="l-sub">Advocaat · Nazareth</div></div>
+<div id="loader" aria-hidden="true"><svg class="l-logo" viewBox="8 9 48 50" fill="none" aria-hidden="true" focusable="false"><path d="M13 54V29h8v-8h7v-7h8v7h7v8h8v25" stroke="#20241f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 27h14M32 27v13" stroke="#20241f" stroke-width="4" stroke-linecap="round"/><path d="M21 48q5.5-5 11 0t11 0" stroke="#46543c" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="20" r="2.6" fill="#46543c"/></svg><div class="l-mark">Lieven Van Caenegem</div><div class="l-bar"><i></i></div><div class="l-sub">Advocaat · Nazareth</div></div>
 
 <div class="topstrip"><div class="wrap">
   <span><span class="dot"></span>Op afspraak · Nazareth<span class="u-extra">, in de Leiestreek</span></span>
@@ -280,7 +363,7 @@ footer ul{list-style:none;display:grid;gap:8px}
 </div></div>
 
 <header class="site"><div class="wrap head-in">
-  <a class="brand" href="#top"><span class="b-name">Lieven Van Caenegem</span><span class="b-tag">Advocaat · Nazareth · Balie Gent</span></a>
+  <a class="brand" href="#top"><svg class="b-logo" viewBox="8 9 48 50" fill="none" aria-hidden="true" focusable="false"><path d="M13 54V29h8v-8h7v-7h8v7h7v8h8v25" stroke="#20241f" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 27h14M32 27v13" stroke="#20241f" stroke-width="4" stroke-linecap="round"/><path d="M21 48q5.5-5 11 0t11 0" stroke="#46543c" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="20" r="2.6" fill="#46543c"/></svg><span class="b-text"><span class="b-name">Lieven Van Caenegem</span><span class="b-tag">Advocaat · Nazareth · Balie Gent</span></span></a>
   <div class="navrow">
     <nav class="main" aria-label="Hoofdnavigatie"><ul>
       <li><a href="#rechtsdomeinen">Rechtsdomeinen</a></li>
@@ -332,20 +415,20 @@ footer ul{list-style:none;display:grid;gap:8px}
   </div>
   <div class="areas">
     <article class="area rv">
-      <span class="a-n">01</span>
-      <div><h3>Verkeer &amp; aansprakelijkheid</h3><p>Dagvaarding voor de politierechtbank, een ongeval of schade door een ander — of schade die u zelf veroorzaakte. Wij verdedigen uw rechten en regelen de afhandeling met de verzekeraar.</p><a class="go" href="#afspraak" data-topic="Verkeer &amp; aansprakelijkheid">Boek een gesprek →</a></div>
+      <div class="a-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16l1.6-5.2A2 2 0 0 1 7.5 9.4h9a2 2 0 0 1 1.9 1.4L20 16"/><path d="M3 16h18v3h-2.2"/><path d="M3 19h2.2"/><circle cx="7.5" cy="19" r="1.6"/><circle cx="16.5" cy="19" r="1.6"/><path d="M9.1 19h5.8"/></svg></span><span class="a-n">01</span></div>
+      <div class="a-body"><h3>Verkeer &amp; aansprakelijkheid</h3><p>Dagvaarding voor de politierechtbank, een ongeval of schade door een ander — of schade die u zelf veroorzaakte. Wij verdedigen uw rechten en regelen de afhandeling met de verzekeraar.</p><a class="go" href="#afspraak" data-topic="Verkeer &amp; aansprakelijkheid">Boek een gesprek →</a></div>
     </article>
     <article class="area rv">
-      <span class="a-n">02</span>
-      <div><h3>Familie &amp; familiaal vermogensrecht</h3><p>Relatieproblemen, een scheiding, de verdeling van een vermogen of een erfenis. Wij houden het klaar en duidelijk — en zoeken de oplossing die uw gezin het minste kost.</p><a class="go" href="#afspraak" data-topic="Familie &amp; familiaal vermogensrecht">Boek een gesprek →</a></div>
+      <div class="a-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7"/><path d="M6 9.5V20h12V9.5"/><path d="M12 16.8s-2.6-1.6-2.6-3.2c0-.9.7-1.5 1.4-1.5.5 0 1 .3 1.2.7.2-.4.7-.7 1.2-.7.7 0 1.4.6 1.4 1.5 0 1.6-2.6 3.2-2.6 3.2z"/></svg></span><span class="a-n">02</span></div>
+      <div class="a-body"><h3>Familie &amp; familiaal vermogensrecht</h3><p>Relatieproblemen, een scheiding, de verdeling van een vermogen of een erfenis. Wij houden het klaar en duidelijk — en zoeken de oplossing die uw gezin het minste kost.</p><a class="go" href="#afspraak" data-topic="Familie &amp; familiaal vermogensrecht">Boek een gesprek →</a></div>
     </article>
     <article class="area rv">
-      <span class="a-n">03</span>
-      <div><h3>Personenrecht</h3><p>Juridisch advies, bijstand bij geschillen voor de rechtbank en onderhandelingen — voor iedereen die een probleem wil voorkomen, of er al een heeft.</p><a class="go" href="#afspraak" data-topic="Personenrecht">Boek een gesprek →</a></div>
+      <div class="a-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c1.2-3.4 3.8-5 7-5s5.8 1.6 7 5"/></svg></span><span class="a-n">03</span></div>
+      <div class="a-body"><h3>Personenrecht</h3><p>Juridisch advies, bijstand bij geschillen voor de rechtbank en onderhandelingen — voor iedereen die een probleem wil voorkomen, of er al een heeft.</p><a class="go" href="#afspraak" data-topic="Personenrecht">Boek een gesprek →</a></div>
     </article>
     <article class="area rv">
-      <span class="a-n">04</span>
-      <div><h3>Jeugdrecht</h3><p>Bijzondere opleiding jeugdrecht en Salduz-opleiding: bijstand voor jongeren en hun ouders, met de zorg en de discretie die een jonge cliënt verdient.</p><a class="go" href="#afspraak" data-topic="Jeugdrecht">Boek een gesprek →</a></div>
+      <div class="a-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.6V11c0 4.6-3 8-7 10-4-2-7-5.4-7-10V5.6z"/><path d="M12 16v-5"/><path d="M12 11c0-2 1.4-3.4 3.4-3.4 0 2-1.4 3.4-3.4 3.4z"/><path d="M12 12.5C12 10.8 10.8 9.6 9 9.6c0 1.8 1.2 2.9 3 2.9z"/></svg></span><span class="a-n">04</span></div>
+      <div class="a-body"><h3>Jeugdrecht</h3><p>Bijzondere opleiding jeugdrecht en Salduz-opleiding: bijstand voor jongeren en hun ouders, met de zorg en de discretie die een jonge cliënt verdient.</p><a class="go" href="#afspraak" data-topic="Jeugdrecht">Boek een gesprek →</a></div>
     </article>
   </div>
 </div></section>
@@ -377,10 +460,10 @@ footer ul{list-style:none;display:grid;gap:8px}
     <p class="rv">Zo verloopt een dossier bij ons — van het eerste telefoontje tot de oplossing.</p>
   </div>
   <div class="steps">
-    <div class="step rv"><div class="s-n">01</div><h3>Kennismaking</h3><p>U vertelt uw verhaal, in alle rust. Wij luisteren — en zeggen eerlijk wat er wel en niet haalbaar is.</p></div>
-    <div class="step rv"><div class="s-n">02</div><h3>Dossieranalyse</h3><p>Wij bestuderen uw documenten en de feiten, en leggen u in klare taal uit waar u staat.</p></div>
-    <div class="step rv"><div class="s-n">03</div><h3>Strategie</h3><p>Samen kiezen we de weg: advies, onderhandeling of bijstand voor de rechtbank.</p></div>
-    <div class="step rv"><div class="s-n">04</div><h3>Bijstand &amp; oplossing</h3><p>Wij zetten alles op alles voor de meest gunstige oplossing — en houden u stap voor stap op de hoogte.</p></div>
+    <div class="step rv"><div class="s-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12.5h5"/></svg></span><div class="s-n">01</div></div><h3>Kennismaking</h3><p>U vertelt uw verhaal, in alle rust. Wij luisteren — en zeggen eerlijk wat er wel en niet haalbaar is.</p></div>
+    <div class="step rv"><div class="s-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><circle cx="11.5" cy="13.5" r="2.6"/><path d="M13.4 15.4L16 18"/></svg></span><div class="s-n">02</div></div><h3>Dossieranalyse</h3><p>Wij bestuderen uw documenten en de feiten, en leggen u in klare taal uit waar u staat.</p></div>
+    <div class="step rv"><div class="s-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span><div class="s-n">03</div></div><h3>Strategie</h3><p>Samen kiezen we de weg: advies, onderhandeling of bijstand voor de rechtbank.</p></div>
+    <div class="step rv"><div class="s-top"><span class="tile-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 2.6V11c0 4.6-3 8-7 10-4-2-7-5.4-7-10V5.6z"/><path d="M9 11.8l2.2 2.2L15.4 9.8"/></svg></span><div class="s-n">04</div></div><h3>Bijstand &amp; oplossing</h3><p>Wij zetten alles op alles voor de meest gunstige oplossing — en houden u stap voor stap op de hoogte.</p></div>
   </div>
 </div></section>
 
@@ -505,7 +588,7 @@ footer ul{list-style:none;display:grid;gap:8px}
 <footer><div class="wrap">
   <div class="foot-grid">
     <div>
-      <h4>Lieven Van Caenegem</h4>
+      <div class="foot-brand"><svg class="f-logo" viewBox="8 9 48 50" fill="none" aria-hidden="true" focusable="false"><path d="M13 54V29h8v-8h7v-7h8v7h7v8h8v25" stroke="#f7f3ea" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><path d="M25 27h14M32 27v13" stroke="#f7f3ea" stroke-width="4" stroke-linecap="round"/><path d="M21 48q5.5-5 11 0t11 0" stroke="#b7c4a6" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="20" r="2.6" fill="#b7c4a6"/></svg><span class="f-text"><span class="f-name">Lieven Van Caenegem</span><span class="f-tag">Advocaat · Nazareth · Balie Gent</span></span></div>
       <p>Advocaat aan de Balie Gent.<br>'s Gravenstraat 217, 9810 Nazareth<br><a href="tel:+3292256651">09 225 66 51</a> · <a href="mailto:lievenvancaenegem@advocaat.be">lievenvancaenegem@advocaat.be</a></p>
     </div>
     <div>
