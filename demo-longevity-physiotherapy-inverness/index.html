@@ -269,10 +269,56 @@ footer.site .fine{margin-top:44px;padding-top:20px;border-top:1px solid rgba(255
   .hero-media figure{animation:none;opacity:1}
   .hero-media figure:nth-child(n+2){display:none}
 }
+
+/* ===== WAVE5 UNIVERSAL FLAGSHIP UPGRADE 2026-12-13 ===== */
+.brand{align-items:center;gap:12px}
+.brand .logo-mark{--logo-a:#2F4234;--logo-b:#66795F;--logo-c:#A9805A;width:46px;height:46px;background:none;box-shadow:none;border-radius:0}
+.brand .wm{display:flex;flex-direction:column;gap:3px}
+.brand .sub{font-size:10px}
+header.site{border-bottom:2px solid var(--sage-lt);box-shadow:0 1px 0 var(--stone)}
+#loader .loader-mark{--logo-a:#F8F5EE;--logo-b:#A9B8A4;--logo-c:#D8B98A;width:84px;height:84px}
+footer.site{border-top:4px solid var(--clay)}
+footer.site .f-lock{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+footer.site .f-lock h4{margin:0}
+footer.site .f-mark{--logo-a:#F8F5EE;--logo-b:#A9B8A4;--logo-c:#D8B98A;width:46px;height:46px;flex:none}
+footer.site .grid{align-items:start}
+footer.site h4{position:relative;padding-bottom:8px}
+footer.site h4::after{content:"";position:absolute;left:0;bottom:0;width:28px;height:2px;background:var(--clay)}
+footer.site .f-lock h4::after{display:none}
+/* uniform programme tiles */
+.timeline{align-items:stretch}
+.tcard{display:flex;flex-direction:column;height:100%;box-sizing:border-box}
+.tcard .dur{align-self:flex-start}
+.tcard p{flex:0 0 auto}
+.tcard .price-note{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.tcard .pick{margin-top:14px;align-self:flex-start}
+.stats .wrap{align-items:stretch}
+.stat{display:flex;flex-direction:column;align-items:center;gap:6px}
+.stat span{min-height:2.6em}
+.class-times{align-items:stretch}.ctime{height:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:4px}
+@media (max-width:640px){
+  .brand .logo-mark{width:40px;height:40px}
+  .brand .sub{display:block;font-size:8.5px;letter-spacing:.16em}
+  .mast{padding:9px 0 7px}
+  .navwrap{padding-right:52px}
+  nav.main .navscroll{padding:6px 4px 10px 0;
+    -webkit-mask-image:linear-gradient(90deg,#000 74%,transparent 99%);mask-image:linear-gradient(90deg,#000 74%,transparent 99%)}
+  .nav-more{right:10px;top:1px}
+  .tcard{padding:24px 22px 22px}
+}
+
+/* WAVE5 fix round 2 */
+
+nav.main .navscroll{display:flex;gap:26px;align-items:center}
+.stat b .count{font-size:inherit;letter-spacing:0;text-transform:none;color:inherit;min-height:0}
+.stat>span{min-height:2.6em}
+@media (max-width:640px){nav.main .navscroll{gap:22px}}
 </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%23F8F5EE%22%2F%3E%3Ccircle%20cx%3D%2245%22%20cy%3D%2215%22%20r%3D%226%22%20fill%3D%22%23A9805A%22%2F%3E%3Cpath%20d%3D%22M5%2047L22%2025l10%2013%209-15%2018%2024%22%20fill%3D%22none%22%20stroke%3D%22%232F4234%22%20stroke-width%3D%224.5%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M5%2055q14-9%2027-2t27-2%22%20fill%3D%22none%22%20stroke%3D%22%2366795F%22%20stroke-width%3D%224%22%20stroke-linecap%3D%22round%22%2F%3E%3Cpath%20d%3D%22M22%2025q-1-9%207-13-1%209-7%2013z%22%20fill%3D%22%2366795F%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="lm">Longevity</div><div class="ls">Physiotherapy &amp; Coaching</div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="lon-mark" viewBox="0 0 64 64"><circle cx="45" cy="15" r="6" fill="var(--logo-c)"/><path d="M5 47L22 25l10 13 9-15 18 24" fill="none" stroke="var(--logo-a)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M5 55q14-9 27-2t27-2" fill="none" stroke="var(--logo-b)" stroke-width="4" stroke-linecap="round"/><path d="M22 25q-1-9 7-13-1 9-7 13z" fill="var(--logo-b)"/></symbol></defs></svg>
+<div id="loader" aria-hidden="true"><svg class="loader-mark" aria-hidden="true"><use href="#lon-mark"/></svg><div class="lm">Longevity</div><div class="ls">Physiotherapy &amp; Coaching</div></div>
 
 <div class="topstrip"><div class="wrap">
   <span class="ts-loc">Physiotherapy &amp; Coaching <span class="dot">·</span> Inverness, Highland</span>
@@ -283,9 +329,8 @@ footer.site .fine{margin-top:44px;padding-top:20px;border-top:1px solid rgba(255
   <div class="wrap">
     <div class="mast">
       <a class="brand" href="#top" aria-label="Longevity Physiotherapy and Coaching — home">
-        <span class="mark" aria-hidden="true"></span>
-        <span class="name">Longevity</span>
-        <span class="sub">Physiotherapy &amp; Coaching</span>
+        <svg class="mark logo-mark" aria-hidden="true"><use href="#lon-mark"/></svg>
+        <span class="wm"><span class="name">Longevity</span><span class="sub">Physiotherapy &amp; Coaching</span></span>
       </a>
       <a class="btn btn-solid" href="#booking">Book an enquiry</a>
     </div>
@@ -534,7 +579,7 @@ footer.site .fine{margin-top:44px;padding-top:20px;border-top:1px solid rgba(255
 <footer class="site"><div class="wrap">
   <div class="grid">
     <div>
-      <h4>Longevity</h4>
+      <div class="f-lock"><svg class="f-mark" aria-hidden="true"><use href="#lon-mark"/></svg><h4>Longevity</h4></div>
       <p>Physiotherapy, mobility training &amp; strength coaching in Inverness — move well, stay strong, for the long run.</p>
     </div>
     <div>
