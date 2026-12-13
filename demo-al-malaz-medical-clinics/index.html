@@ -223,12 +223,19 @@ html{scroll-behavior:auto}
 .plates img{transform:none}
 }
 </style>
-</head>
+<style id="loader-flagship-fix">
+#loader .lf-lockup{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px}
+#loader .lf-mark{width:118px!important;height:118px!important;max-width:38vw;max-height:38vw;display:block}
+#loader .lf-name{font-size:clamp(26px,7vw,34px);font-weight:700;line-height:1.25;letter-spacing:.01em}
+#loader .lf-tag{font-size:14px;opacity:.75;letter-spacing:.06em;line-height:1.5}
+#loader .lf-bar{width:150px;height:2px;background:currentColor;opacity:.25;overflow:hidden;border-radius:2px;margin-top:6px}
+#loader .lf-bar i{display:block;height:100%;width:45%;background:currentColor;animation:lfslide .8s ease-in-out infinite alternate}
+@keyframes lfslide{from{transform:translateX(-60%)}to{transform:translateX(180%)}}
+#loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
+@media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
+</style></head>
 <body>
-<div id="loader" aria-hidden="true">
-<svg class="brand-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 4C20 13 12 21 12 33v23h40V33C52 21 44 13 32 4Z" fill="none" stroke="#c79a45" stroke-width="4"/><path d="M32 13c-8 6-13 11-13 20v23h26V33c0-9-5-14-13-20Z" fill="none" stroke="#f4ead9" stroke-width="3"/><path d="M32 25v18M23 34h18" stroke="#f4ead9" stroke-width="5" stroke-linecap="round"/><path d="M32 6.5 35 10l-3 3.5L29 10Z" fill="#c79a45"/><path d="M9 59h46" stroke="#c79a45" stroke-width="3" stroke-linecap="round"/></svg>
-<p>مجمع عيادات الملز الطبي</p>
-</div>
+<div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 4C20 13 12 21 12 33v23h40V33C52 21 44 13 32 4Z" fill="none" stroke="#c79a45" stroke-width="4"/><path d="M32 13c-8 6-13 11-13 20v23h26V33c0-9-5-14-13-20Z" fill="none" stroke="#f4ead9" stroke-width="3"/><path d="M32 25v18M23 34h18" stroke="#f4ead9" stroke-width="5" stroke-linecap="round"/><path d="M32 6.5 35 10l-3 3.5L29 10Z" fill="#c79a45"/><path d="M9 59h46" stroke="#c79a45" stroke-width="3" stroke-linecap="round"/></svg><div class="lf-name">مجمع عيادات الملز الطبي</div><div class="lf-tag">الرياض</div><div class="lf-bar"><i></i></div></div></div>
 
 <aside class="rail">
 <div class="brand">
