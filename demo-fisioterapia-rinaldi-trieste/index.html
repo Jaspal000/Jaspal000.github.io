@@ -79,12 +79,12 @@ button{font:inherit;cursor:pointer}
 .hero-plate{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.8s var(--ease);transform:scale(1.02)}
 .hero-plate.on{opacity:1;animation:kb 8.5s var(--ease) forwards}
 @keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.1)}}
-.hero-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,38,35,.18) 0%,rgba(10,38,35,.06) 38%,rgba(10,38,35,.62) 78%,rgba(10,38,35,.82) 100%)}
+.hero-scrim{position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,32,29,.78) 0%,rgba(7,32,29,.58) 42%,rgba(7,32,29,.18) 78%,rgba(7,32,29,.05) 100%),linear-gradient(180deg,rgba(7,32,29,.42) 0%,rgba(7,32,29,.30) 34%,rgba(7,32,29,.72) 72%,rgba(7,32,29,.90) 100%)}
 .hero-in{position:relative;z-index:2;width:100%;max-width:1280px;margin:0 auto;padding:110px 28px 54px;color:#fff}
 .hero-kick{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#f3e9d2}
 .hero-kick::before{content:"";width:34px;height:1.5px;background:var(--terra)}
 .hero h1{font-family:"Newsreader",Georgia,serif;font-weight:500;font-size:clamp(44px,6.4vw,84px);line-height:1.02;letter-spacing:-.015em;margin:18px 0 20px;max-width:13ch}
-.hero h1 em{font-style:italic;color:#bfe3d8}
+.hero h1 em{font-style:italic;color:#d8f3e8}
 .hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.08em;margin-bottom:-.08em}
 .hero h1 .w>span{display:inline-block;transform:translateY(110%);transition:transform .9s var(--ease)}
 .js .hero h1 .w>span{transform:translateY(110%)}
@@ -393,11 +393,47 @@ button{font:inherit;cursor:pointer}
   .js .rv{opacity:1;transform:none}
   .js .hero h1 .w>span{transform:none}
 }
+
+/* ===== WAVE8 flagship component pass (identity preserved) ===== */
+.brand-mark{background:transparent!important;border-radius:0;overflow:visible}
+.brand-mark-svg{width:46px;height:46px;display:block}
+.foot-brand .brand-mark{width:52px;height:52px}
+.foot-brand .brand-mark .foot-mark{width:52px;height:52px}
+.ld-mark{background:transparent!important;border:0!important;width:auto;height:auto;display:block;line-height:0;margin-bottom:12px}
+.loader-mark{display:block}
+.loader-mark{width:84px;height:84px}
+.site-head{border-bottom:3px double rgba(31,110,104,.45)}
+.site-foot{border-top:4px solid var(--terra)}
+.foot-col h4{display:flex;align-items:center;gap:9px}
+.foot-col h4::before{content:"";width:18px;height:2px;background:var(--terra);flex:0 0 auto}
+/* uniform service + gallery tiles: equal heights, same anchor, body fills */
+.svc-grid,.gal-grid{grid-auto-rows:1fr}
+.svc-card,.gal-card{display:flex;flex-direction:column;height:100%}
+.svc-body,.gal-card figcaption{flex:1;display:flex;flex-direction:column}
+.svc-body h3,.gal-card figcaption h3{min-height:2.35em}
+.svc-body p,.gal-card figcaption p{flex:1}
+.svc-tag{align-self:flex-start}
+/* counters: one size, number over label, equal cells */
+.counters{align-items:stretch}
+.counter{display:flex;flex-direction:column;gap:8px}
+.counter .num{font-size:44px;white-space:nowrap;line-height:1}
+.counter .cap{margin-top:0;flex:1}
+/* team rows uniform */
+.team-grid{align-items:stretch}
+@media (max-width:760px){
+  .brand-mark-svg{width:38px;height:38px}
+  .head-nav .nav-scroll{padding-right:56px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent calc(100% - 40px));mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent calc(100% - 40px))}
+  .nav-more{right:10px;width:32px;height:32px}
+  .counter .num{font-size:34px}
+  .svc-body h3,.gal-card figcaption h3{min-height:0}
+}
+
 </style>
-</head>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2210%22%20fill%3D%22%230c3a36%22%2F%3E%3Cpath%20d%3D%22M11%2039%20Q17%2024%2030%2013%22%20stroke%3D%22%239fd8cb%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-dasharray%3D%220.1%205%22%2F%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2238%22%20r%3D%225%22%20fill%3D%22%235fb3a6%22%2F%3E%3Ccircle%20cx%3D%2217%22%20cy%3D%2228%22%20r%3D%225.6%22%20fill%3D%22%239fd8cb%22%2F%3E%3Ccircle%20cx%3D%2224.5%22%20cy%3D%2219%22%20r%3D%226.2%22%20fill%3D%22%23fcfaf4%22%2F%3E%3Ccircle%20cx%3D%2234%22%20cy%3D%2210.5%22%20r%3D%224.6%22%20fill%3D%22%23e8a583%22%2F%3E%3Cpath%20d%3D%22M5%2045.5%20q6-4%2012%200%20t12%200%20t12%200%22%20stroke%3D%22%23e8a583%22%20stroke-width%3D%222.6%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
+<style>/*wave9 rinaldi contrast*/.hero-kick,.hero h1,.hero-stand,.hero-trust{text-shadow:0 2px 18px rgba(4,24,21,.65),0 1px 4px rgba(4,24,21,.8)}.hero-stand{color:#fff}</style></head>
 <body>
 <div id="loader" aria-hidden="true">
-  <div class="ld-mark">R</div>
+  <div class="ld-mark"><svg class="loader-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M11 39 Q17 24 30 13" stroke="#1f6e68" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 5"/><circle cx="11" cy="38" r="5" fill="#2e8a80"/><circle cx="17" cy="28" r="5.6" fill="#1f6e68"/><circle cx="24.5" cy="19" r="6.2" fill="#17443f"/><circle cx="34" cy="10.5" r="4.6" fill="#c4643f"/><path d="M5 45.5 q6-4 12 0 t12 0 t12 0" stroke="#c4643f" stroke-width="2.6" stroke-linecap="round"/></svg></div>
   <div class="ld-name">Fisioterapia Rinaldi</div>
   <div class="ld-rule"></div>
   <div class="ld-sub">Trieste · dal 1964</div>
@@ -406,7 +442,7 @@ button{font:inherit;cursor:pointer}
 <header class="site-head">
   <div class="head-in">
     <a class="brand" href="#top" aria-label="Fisioterapia Rinaldi — torna all'inizio">
-      <span class="brand-mark">R</span>
+      <span class="brand-mark"><svg class="brand-mark-svg" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M11 39 Q17 24 30 13" stroke="#1f6e68" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 5"/><circle cx="11" cy="38" r="5" fill="#2e8a80"/><circle cx="17" cy="28" r="5.6" fill="#1f6e68"/><circle cx="24.5" cy="19" r="6.2" fill="#17443f"/><circle cx="34" cy="10.5" r="4.6" fill="#c4643f"/><path d="M5 45.5 q6-4 12 0 t12 0 t12 0" stroke="#c4643f" stroke-width="2.6" stroke-linecap="round"/></svg></span>
       <span><span class="brand-name">Fisioterapia <b>Rinaldi</b></span><span class="brand-sub">Trieste · dal 1964</span></span>
     </a>
     <span class="head-status" id="headStatus"><span class="dot"></span><span id="headStatusTxt">Orari delle terapie…</span></span>
@@ -785,7 +821,7 @@ button{font:inherit;cursor:pointer}
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="#top" style="text-decoration:none"><span class="brand-mark">R</span><span><span class="brand-name">Fisioterapia <b>Rinaldi</b></span><span class="brand-sub">Trieste · dal 1964</span></span></a>
+        <a class="brand" href="#top" style="text-decoration:none"><span class="brand-mark"><svg class="foot-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true" focusable="false"><path d="M11 39 Q17 24 30 13" stroke="#5fb3a6" stroke-width="2.4" stroke-linecap="round" stroke-dasharray="0.1 5"/><circle cx="11" cy="38" r="5" fill="#2e8a80"/><circle cx="17" cy="28" r="5.6" fill="#5fb3a6"/><circle cx="24.5" cy="19" r="6.2" fill="#9fd8cb"/><circle cx="34" cy="10.5" r="4.6" fill="#e8a583"/><path d="M5 45.5 q6-4 12 0 t12 0 t12 0" stroke="#e8a583" stroke-width="2.6" stroke-linecap="round"/></svg></span><span><span class="brand-name">Fisioterapia <b>Rinaldi</b></span><span class="brand-sub">Trieste · dal 1964</span></span></a>
         <p>Studio di fisioterapia e riabilitazione a Trieste dal 1964. Fisiokinesiterapia, medicina fisica e riabilitazione, in convenzione SSR e in forma privata.</p>
       </div>
       <div class="foot-col">
