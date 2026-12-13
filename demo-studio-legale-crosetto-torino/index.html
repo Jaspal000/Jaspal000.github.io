@@ -344,15 +344,57 @@ footer .f-disc a{color:#cfc4ae;text-decoration:underline}
   .js .hero h1 .w span{transform:none}
   .hero .plates img{transition:none}
 }
+
+/* ===== WAVE5 UNIVERSAL FLAGSHIP UPGRADE 2026-12-13 ===== */
+.seal-mark,.rail-mark,.mh-mark,.f-mark{--logo-a:#efe7d5;--logo-b:#a5853f}
+#loader .seal{border:0;width:88px;height:88px}
+#loader .seal-mark{width:88px;height:88px}
+.rail .r-seal{border:0;width:66px;height:66px}
+.rail .rail-mark{width:66px;height:66px}
+.mh-brand{display:flex;align-items:center;gap:10px;min-width:0}
+.mh-mark{width:38px;height:38px;flex:none}
+footer{border-top:4px double var(--brass)}
+footer .f-lock{display:flex;align-items:center;gap:14px}
+footer .f-mark{width:54px;height:54px;flex:none}
+footer .f-cols{align-items:start}
+footer .f-cols>div{border-top:1px solid var(--line-l);padding-top:14px}
+/* uniform area tiles */
+.areas{align-items:stretch}
+.area{display:flex;flex-direction:column;height:100%;box-sizing:border-box;border-top:3px solid var(--wax)}
+.area h3{min-height:2.24em}
+.area .tags{margin-top:auto;padding-top:16px}
+.area .tags span{display:inline-flex;align-items:center;min-height:28px;box-sizing:border-box}
+.area .go{margin-top:16px;align-self:flex-start}
+.strip{align-items:stretch}
+.strip figure{display:flex;flex-direction:column;height:100%}
+.strip figcaption{flex:1}
+.counters{align-items:start}
+.counter .lbl{min-height:2.8em}
+@media (max-width:900px){
+  .mhead .mh-top{padding:8px 16px}
+  .mhead .mh-name{font-size:19.5px}
+  .mnav{padding-right:52px}
+  .mnav .mnav-row{padding:0 4px 0 16px;
+    -webkit-mask-image:linear-gradient(90deg,#000 74%,transparent 99%);mask-image:linear-gradient(90deg,#000 74%,transparent 99%)}
+  .mnav .mnav-more{right:10px;width:30px;height:30px}
+  .area h3{min-height:0}
+  footer .f-lock{gap:12px}
+}
+
+/* WAVE5 fix round 2 */
+
+.rail .r-sub{letter-spacing:.2em;line-height:1.7}
 </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2212%22%20fill%3D%22%231b1611%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2229%22%20fill%3D%22none%22%20stroke%3D%22%23a5853f%22%20stroke-width%3D%221.6%22%2F%3E%3Ccircle%20cx%3D%2232%22%20cy%3D%2232%22%20r%3D%2225.5%22%20fill%3D%22none%22%20stroke%3D%22%23a5853f%22%20stroke-width%3D%22.8%22%20opacity%3D%22.65%22%2F%3E%3Cpath%20d%3D%22M32%207l3.4%2013h-6.8z%22%20fill%3D%22%23efe7d5%22%2F%3E%3Cpath%20d%3D%22M23.5%2031q8.5-12%2017%200z%22%20fill%3D%22%23efe7d5%22%2F%3E%3Cpath%20d%3D%22M25%2031v17M29.7%2031v17M34.3%2031v17M39%2031v17%22%20stroke%3D%22%23efe7d5%22%20stroke-width%3D%222.6%22%2F%3E%3Cpath%20d%3D%22M20%2052h24M22.5%2031h19%22%20stroke%3D%22%23a5853f%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 </head>
 <body>
-<div id="loader" aria-hidden="true"><div class="seal">SC</div><div class="lname">Studio Legale Crosetto</div><div class="lrule"></div><div class="lsub">Torino · dal 2007</div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="cro-mark" viewBox="0 0 64 64"><circle cx="32" cy="32" r="29" fill="none" stroke="var(--logo-b)" stroke-width="1.6"/><circle cx="32" cy="32" r="25.5" fill="none" stroke="var(--logo-b)" stroke-width=".8" opacity=".65"/><path d="M32 7l3.4 13h-6.8z" fill="var(--logo-a)"/><path d="M23.5 31q8.5-12 17 0z" fill="var(--logo-a)"/><path d="M25 31v17M29.7 31v17M34.3 31v17M39 31v17" stroke="var(--logo-a)" stroke-width="2.6"/><path d="M20 52h24M22.5 31h19" stroke="var(--logo-b)" stroke-width="2.4" stroke-linecap="round"/></symbol></defs></svg>
+<div id="loader" aria-hidden="true"><div class="seal"><svg class="seal-mark" aria-hidden="true"><use href="#cro-mark"/></svg></div><div class="lname">Studio Legale Crosetto</div><div class="lrule"></div><div class="lsub">Torino · dal 2007</div></div>
 
 <div class="shell">
   <!-- ============ LEFT DOSSIER RAIL (desktop) ============ -->
   <aside class="rail" aria-label="Indice del fascicolo">
-    <div class="r-seal">SC</div>
+    <div class="r-seal"><svg class="rail-mark" aria-hidden="true"><use href="#cro-mark"/></svg></div>
     <div class="r-name">Studio Legale<br><em>Crosetto</em></div>
     <div class="r-sub">Avv. Simona Crosetto · Torino</div>
     <div class="r-rule"></div>
@@ -375,7 +417,7 @@ footer .f-disc a{color:#cfc4ae;text-decoration:underline}
   <!-- ============ MOBILE HEADER ============ -->
   <header class="mhead">
     <div class="mh-top">
-      <div class="mh-name">Studio Legale <em>Crosetto</em></div>
+      <div class="mh-brand"><svg class="mh-mark" aria-hidden="true"><use href="#cro-mark"/></svg><div class="mh-name">Studio Legale <em>Crosetto</em></div></div>
       <a class="mh-tel" href="tel:+390115861117">☎ Chiama</a>
     </div>
     <div class="mnav">
@@ -664,7 +706,7 @@ footer .f-disc a{color:#cfc4ae;text-decoration:underline}
     <!-- ============ FOOTER ============ -->
     <footer>
       <div class="f-in">
-        <div class="f-name">Studio Legale <em>Crosetto</em></div>
+        <div class="f-lock"><svg class="f-mark" aria-hidden="true"><use href="#cro-mark"/></svg><div class="f-name">Studio Legale <em>Crosetto</em></div></div>
         <div class="f-cols">
           <div><b>Avv. Simona Crosetto</b><br>Corso Francia, 75 — 10138 Torino<br>Tel. 011.5861.117 · 011.4335.053<br><a href="mailto:segreteria@studiolegalecrosetto.it">segreteria@studiolegalecrosetto.it</a><br>PEC: simonacrosetto@pec.ordineavvocatitorino.it</div>
           <div><b>Materie</b><br>Diritto civile · Famiglia e volontaria giurisdizione<br>Lavoro e previdenza sociale · Diritto penale<br><br><b>Ricevimento</b><br>Su appuntamento · lunedì–venerdì</div>
