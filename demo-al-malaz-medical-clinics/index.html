@@ -234,7 +234,16 @@ html{scroll-behavior:auto}
 #loader .lf-name,#loader .lf-tag,#loader .lf-bar{color:#f6efe4!important}
 @media (prefers-reduced-motion:reduce){#loader .lf-bar i{animation:none;width:100%}}
 </style><!-- navbold-2026-12-14 --><style>header nav a:not(.btn):not(.cta):not(.logo):not(.brand):not(.call):not(.nav-cta):not(.callbtn):not(.hd-call):not(.hcta):not(.mast-cta),header+nav a:not(.btn):not(.cta):not(.logo):not(.brand):not(.call):not(.nav-cta):not(.callbtn):not(.hd-call):not(.hcta):not(.mast-cta),aside.rail nav a:not(.btn):not(.cta):not(.logo):not(.brand):not(.call):not(.nav-cta):not(.callbtn):not(.hd-call):not(.hcta):not(.mast-cta){font-weight:700!important}@media(min-width:761px){header nav a:not(.btn):not(.cta):not(.logo):not(.brand):not(.call):not(.nav-cta):not(.callbtn):not(.hd-call):not(.hcta):not(.mast-cta),header+nav a:not(.btn):not(.cta):not(.logo):not(.brand):not(.call):not(.nav-cta):not(.callbtn):not(.hd-call):not(.hcta):not(.mast-cta),aside.rail nav a:not(.btn):not(.cta):not(.logo):not(.brand):not(.call):not(.nav-cta):not(.callbtn):not(.hd-call):not(.hcta):not(.mast-cta){font-size:15px!important}}</style>
-</head>
+<style>/* doctors 2026-12-15 */
+.docx-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.docx-tile{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px 16px 20px;text-align:center;display:flex;flex-direction:column;align-items:center;height:100%}
+.docx-mono{width:66px;height:66px;border-radius:50%;background:var(--sand);color:var(--teal);border:2px solid var(--gold);display:grid;place-items:center;font-size:27px;font-weight:800;margin-bottom:14px;flex:none}
+.docx-tile h3{color:var(--teal);font-size:17px;line-height:1.5;margin:0 0 4px}
+.docx-tile p{color:var(--mut);font-size:14px;line-height:1.7;margin:0;flex:1}
+.docx-tag{margin-top:12px;background:var(--sand);color:var(--teal);font-size:12px;font-weight:800;padding:4px 12px;border-radius:999px}
+@media(max-width:900px){.docx-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:640px){.docx-grid{grid-template-columns:repeat(2,1fr);gap:12px}.docx-tile{padding:20px 10px 16px}.docx-tile h3{font-size:15.5px}.docx-tile p{font-size:13px}}
+</style></head>
 <body>
 <div id="loader" aria-hidden="true"><div class="lf-lockup"><svg class="lf-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 4C20 13 12 21 12 33v23h40V33C52 21 44 13 32 4Z" fill="none" stroke="#c79a45" stroke-width="4"/><path d="M32 13c-8 6-13 11-13 20v23h26V33c0-9-5-14-13-20Z" fill="none" stroke="#f4ead9" stroke-width="3"/><path d="M32 25v18M23 34h18" stroke="#f4ead9" stroke-width="5" stroke-linecap="round"/><path d="M32 6.5 35 10l-3 3.5L29 10Z" fill="#c79a45"/><path d="M9 59h46" stroke="#c79a45" stroke-width="3" stroke-linecap="round"/></svg><div class="lf-name">مجمع عيادات الملز الطبي</div><div class="lf-tag">الرياض</div><div class="lf-bar"><i></i></div></div></div>
 
@@ -333,6 +342,37 @@ html{scroll-behavior:auto}
 <div>وحدة تفتيت الحصوات</div><div>النساء والولادة</div><div>الباطنة</div><div>الجراحة</div>
 <div>العظام</div><div>العيون</div><div>الأنف والأذن والحنجرة</div><div>المسالك البولية والذكورة والعقم</div>
 <div>الطب العام والطوارئ</div><div>الأشعة</div><div>المختبرات</div><div>صيدلية الحديقة</div>
+</div>
+</section>
+
+
+<section id="doctors">
+<div class="sec-h rv">
+<span class="k">الأطباء</span>
+<h2>أطباء تعرفهم بالاسم</h2>
+<p>الاستشاريون والأخصائيون المنشورة أسماؤهم وتخصصاتهم على موقع المجمع — من الطب العام إلى الأسنان والتقويم.</p>
+</div>
+<div class="docx-grid">
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ محمد إبراهيم جمعة</h3><p>طبيب عام</p><span class="docx-tag">قسم الطب العام</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">ا</div><h3>د/ اسمهان عبيد</h3><p>أخصائي أول مختبر</p><span class="docx-tag">قسم المختبر</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">أ</div><h3>د/ أحمد أبوغبيشة</h3><p>أخصائي الأشعة</p><span class="docx-tag">قسم الأشعة والموجات الصوتية</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">ع</div><h3>د/ عادل عوض</h3><p>أخصائي جراحة المسالك البولية</p><span class="docx-tag">قسم المسالك البولية</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">أ</div><h3>د/ أمل المقدم</h3><p>أخصائي أنف وأذن وحنجرة</p><span class="docx-tag">قسم الأنف والأذن والحنجرة</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">س</div><h3>د/ سمحسن الشريف</h3><p>أخصائي الأطفال</p><span class="docx-tag">قسم الأطفال</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ محمد كمالو</h3><p>أخصائي الأطفال</p><span class="docx-tag">قسم الأطفال</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">س</div><h3>د/ سعيد النحاس</h3><p>أخصائي الأطفال</p><span class="docx-tag">قسم الأطفال</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">أ</div><h3>د/ أحمد عبد الهادي</h3><p>أخصائي عيون</p><span class="docx-tag">قسم العيون</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">أ</div><h3>د/ أحمد مصطفى البلاح</h3><p>أخصائي جلدية</p><span class="docx-tag">قسم الجلدية</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">ع</div><h3>د/ عاطف الغزالي</h3><p>أخصائي باطنية</p><span class="docx-tag">قسم الباطنية</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ محمد جابر</h3><p>أخصائي باطنية</p><span class="docx-tag">قسم الباطنية</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">إ</div><h3>د/ إبراهيم غنيم</h3><p>استشاري باطنية</p><span class="docx-tag">قسم الباطنية</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ ماجدة زكريا</h3><p>أخصائية نساء وتوليد</p><span class="docx-tag">قسم النساء والولادة</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">ر</div><h3>د/ رئيفه مرعى</h3><p>أخصائية نساء وتوليد</p><span class="docx-tag">قسم النساء والولادة</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ معتزة الغزالي</h3><p>استشاري نساء وتوليد</p><span class="docx-tag">قسم النساء والولادة</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ مصطفى كامل</h3><p>أخصائي أسنان</p><span class="docx-tag">قسم الأسنان</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ محمد مبارك</h3><p>طبيب أسنان</p><span class="docx-tag">قسم الأسنان</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">ن</div><h3>د/ نانسي جانيبان</h3><p>طبيبة أسنان</p><span class="docx-tag">قسم الأسنان</span></article>
+<article class="docx-tile"><div class="docx-mono" aria-hidden="true">م</div><h3>د/ معتصم الحلبي</h3><p>أخصائي تقويم</p><span class="docx-tag">قسم الأسنان</span></article>
 </div>
 </section>
 
