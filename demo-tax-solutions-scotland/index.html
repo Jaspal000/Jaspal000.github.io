@@ -40,13 +40,13 @@ html.js .rv.in{opacity:1;transform:none}
 html.js .rv-d1{transition-delay:.08s} html.js .rv-d2{transition-delay:.16s} html.js .rv-d3{transition-delay:.24s}
 
 /* ---------- loader ---------- */
-#loader{position:fixed;inset:0;z-index:200;background:var(--ink);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;transition:transform .8s var(--ease),visibility 0s .8s}
+#loader{position:fixed;inset:0;z-index:200;background:var(--ink);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;padding:24px;box-sizing:border-box;text-align:center;transition:transform .8s var(--ease),visibility 0s .8s}
 #loader.done{transform:translateY(-100%);visibility:hidden}
-#loader .mark{font-family:'Newsreader',serif;font-size:54px;color:var(--cream);letter-spacing:.02em}
+#loader .mark{font-family:'Newsreader',serif;font-size:clamp(28px,8.5vw,34px);line-height:1.15;color:var(--cream);letter-spacing:.01em;text-align:center;max-width:100%;margin:0 auto}
 #loader .mark em{font-style:italic;color:var(--brass2)}
 #loader .rule{width:120px;height:1px;background:var(--brass);animation:rule 1s var(--ease) both}
 @keyframes rule{from{transform:scaleX(0)}to{transform:scaleX(1)}}
-#loader p{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:rgba(243,238,226,.6)}
+#loader p{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.22em;text-align:center;max-width:100%;margin:0 auto;line-height:1.6;text-transform:uppercase;color:rgba(243,238,226,.6)}
 
 /* ---------- top bar ---------- */
 .topbar{position:fixed;top:0;left:0;right:0;z-index:100;transition:background .4s,box-shadow .4s}
@@ -299,7 +299,7 @@ html.qa .rv,html.qa .hero h1 .w{transition:none!important}
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%229%22%20fill%3D%22%230d211c%22%2F%3E%3Cpath%20d%3D%22M12%205h24v38H12z%22%20stroke%3D%22%23c9a86a%22%20stroke-width%3D%222.4%22%2F%3E%3Cpath%20d%3D%22M18%205v38%22%20stroke%3D%22%23c9a86a%22%20stroke-width%3D%221.6%22%2F%3E%3Cpath%20d%3D%22M12%205l24%2038M36%205L12%2043%22%20stroke%3D%22%237d8c80%22%20stroke-width%3D%221.2%22%20opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M21%2015h11M21%2021h11%22%20stroke%3D%22%23f3eee2%22%20stroke-width%3D%222%22%2F%3E%3Cpath%20d%3D%22M20%2032l4.5%204.5L34%2026%22%20stroke%3D%22%23c9a86a%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E">
 <style id="w12-flagship">
 .w12logo{width:36px;height:36px;flex:none;vertical-align:-10px;margin-right:10px}
-#loader .w12logo{width:72px;height:72px;display:block;margin:0 auto 16px}
+#loader .w12logo{width:64px;height:64px;display:block;margin:0 auto}
 footer .w12logo{width:42px;height:42px}
 .topbar{border-bottom:1px solid rgba(201,168,106,.5)}
 footer{border-top:3px solid var(--brass)}
