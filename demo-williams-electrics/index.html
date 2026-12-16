@@ -452,7 +452,41 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
 }
 @media(prefers-reduced-motion:reduce){.navbadge{animation:none}}
 </style>
-<style data-navbold="2026-12-14">header nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mainnav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mob-nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]){font-weight:700!important}@media (min-width:761px){header nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mainnav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mob-nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]){font-size:15px!important}}@media (max-width:760px){header nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mainnav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mob-nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]){font-size:14px!important}}</style></head>
+<style data-navbold="2026-12-14">header nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mainnav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mob-nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]){font-weight:700!important}@media (min-width:761px){header nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mainnav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mob-nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]){font-size:15px!important}}@media (max-width:760px){header nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mainnav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]),nav.mob-nav a:not([class*="btn"]):not([class*="cta"]):not([class*="logo"]):not([class*="brand"]):not([class*="call"]):not([href^="tel:"]){font-size:14px!important}}</style><style>
+/* ===== MCB BREAKER SWITCH — bespoke, Shoaib 16 Dec ===== */
+.switch{position:relative;width:56px;height:88px;flex:none;border:0;padding:0;background:transparent;-webkit-tap-highlight-color:transparent}
+.switch .brk{position:absolute;inset:0;border-radius:9px;background:linear-gradient(160deg,#3a4540,#1c2621 55%,#121a16);box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -2px 4px rgba(0,0,0,.55),0 6px 14px rgba(21,32,25,.28);overflow:hidden;transition:box-shadow .3s var(--ease)}
+.switch .brk::before{content:"";position:absolute;left:0;right:0;top:0;height:14px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.10) 0 2px,transparent 2px 7px);border-bottom:1px solid rgba(0,0,0,.5)}
+.switch .brk::after{content:"";position:absolute;left:7px;right:7px;bottom:6px;height:5px;border-radius:3px;background:linear-gradient(90deg,#8a6a1f,#f0a500,#8a6a1f);opacity:.55;transition:opacity .3s}
+.switch .win{position:absolute;left:50%;top:19px;transform:translateX(-50%);width:26px;height:15px;border-radius:3px;background:#0b100d;box-shadow:inset 0 1px 3px #000;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:8.5px;font-weight:700;letter-spacing:.08em;color:#7d8a81;transition:all .3s}
+.switch .win::after{content:"OFF"}
+.switch .slot{position:absolute;left:50%;top:40px;transform:translateX(-50%);width:22px;height:34px;border-radius:5px;background:#0b100d;box-shadow:inset 0 2px 6px #000,inset 0 -1px 0 rgba(255,255,255,.08)}
+.switch .lever{position:absolute;left:50%;top:58px;transform:translateX(-50%);width:30px;height:15px;border-radius:4px;background:linear-gradient(180deg,#f4efe2,#cfc6ad);box-shadow:0 3px 6px rgba(0,0,0,.55),inset 0 1px 0 #fff;transition:top .22s cubic-bezier(.34,1.56,.64,1),background .25s}
+.switch .lever::before{content:"";position:absolute;inset:3px 5px;background:repeating-linear-gradient(90deg,rgba(21,32,25,.35) 0 2px,transparent 2px 5px);border-radius:2px}
+.switch .io{position:absolute;left:0;right:0;top:39px;display:flex;justify-content:space-between;padding:0 5px;font-family:var(--mono);font-size:9px;font-weight:700;color:#93a198;pointer-events:none}
+.switch:hover .brk{box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -2px 4px rgba(0,0,0,.55),0 9px 20px rgba(21,32,25,.34)}
+.switch:active .lever{filter:brightness(.92)}
+.switch:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:10px}
+.switch[aria-pressed="true"] .lever{top:42px;background:linear-gradient(180deg,#ffc233,#f0a500)}
+.switch[aria-pressed="true"] .win{background:#f0a500;color:#152019;box-shadow:0 0 12px rgba(240,165,0,.75)}
+.switch[aria-pressed="true"] .win::after{content:"ON"}
+.switch[aria-pressed="true"] .brk::after{opacity:1}
+.switch[aria-pressed="true"] .brk{box-shadow:inset 0 1px 0 rgba(255,255,255,.22),inset 0 -2px 4px rgba(0,0,0,.55),0 6px 18px rgba(240,165,0,.35)}
+@media (prefers-reduced-motion:reduce){.switch .lever,.switch .win,.switch .brk{transition:none}}
+/* ===== MARK CARD compact — no void ===== */
+.mark-card{max-width:340px;border-radius:16px;overflow:hidden;background:linear-gradient(160deg,#22352c,#152019);color:#f7f2e9;box-shadow:0 18px 40px rgba(21,32,25,.25)}
+.mark-card .mc-top{display:flex;align-items:center;gap:16px;padding:22px 22px 18px}
+.mark-card .mc-ini{width:76px;height:76px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--disp);font-size:27px;font-weight:700;letter-spacing:.04em;color:#152019;background:radial-gradient(circle at 32% 28%,#ffd766,#f0a500 70%);box-shadow:inset 0 2px 3px rgba(255,255,255,.6),0 6px 16px rgba(240,165,0,.35)}
+.mark-card b{display:block;font-family:var(--disp);font-size:23px;line-height:1.15}
+.mark-card .mc-role{display:block;margin-top:4px;font-size:13.5px;color:#c9d4cc;line-height:1.45}
+.mark-card .mc-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(247,242,233,.16)}
+.mark-card .mc-stats div{padding:14px 6px;text-align:center}
+.mark-card .mc-stats div+div{border-left:1px solid rgba(247,242,233,.16)}
+.mark-card .mc-stats strong{display:block;font-family:var(--disp);font-size:19px;color:#f0a500}
+.mark-card .mc-stats span{display:block;margin-top:2px;font-family:var(--mono);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#aebbb2}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:clip;overscroll-behavior-x:none}
+</style><style>.switch::after{content:none!important}.switch{background:transparent!important}</style></head>
 <body>
 <div id="loader" aria-hidden="true">
   <div class="lm"><svg class="lgm" width="64" height="64" viewBox="0 0 48 48" fill="none" aria-hidden="true"><path d="M7 9 L15.5 39 L24 20 L32.5 39 L41 9" stroke="#F0A500" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="9" r="4.4" fill="#152019" stroke="#F0A500" stroke-width="2.6"/><circle cx="41" cy="9" r="4.4" fill="#152019" stroke="#F0A500" stroke-width="2.6"/><circle cx="24" cy="20" r="3.6" fill="#F7F2E9"/></svg><span>Williams <span class="wm2">Electrics</span></span></div>
@@ -534,37 +568,37 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
         <span class="no">CCT 01</span>
         <div><h3>Consumer units (fuse boards)</h3><p>Replacement and upgraded fuse boards, labelled circuit by circuit, with the electrical certificate and Building Control notice that go with the job.</p><span class="added">✓ Added to your enquiry</span></div>
         <span class="tag">Written estimate</span>
-        <button class="switch" aria-pressed="false" aria-label="Add consumer unit work to enquiry"></button>
+        <button class="switch" aria-pressed="false" aria-label="Add consumer unit work to enquiry"><span class="brk" aria-hidden="true"><span class="win"></span><span class="io"><span>I</span><span>O</span></span><span class="slot"></span><span class="lever"></span></span></button>
       </div>
       <div class="circuit" data-service="House re-wiring">
         <span class="no">CCT 02</span>
         <div><h3>House re-wiring</h3><p>Full and partial rewires for homes of every age — including the old Cardiff houses where the fault takes real finding. Worked quietly, left tidy.</p><span class="added">✓ Added to your enquiry</span></div>
         <span class="tag">Written estimate</span>
-        <button class="switch" aria-pressed="false" aria-label="Add house re-wiring to enquiry"></button>
+        <button class="switch" aria-pressed="false" aria-label="Add house re-wiring to enquiry"><span class="brk" aria-hidden="true"><span class="win"></span><span class="io"><span>I</span><span>O</span></span><span class="slot"></span><span class="lever"></span></span></button>
       </div>
       <div class="circuit" data-service="Light fixtures">
         <span class="no">CCT 03</span>
         <div><h3>Light fixtures</h3><p>Installing and changing light fittings — recessed downlights, pendants, dimmers — with advice on what will actually suit the room.</p><span class="added">✓ Added to your enquiry</span></div>
         <span class="tag">Written estimate</span>
-        <button class="switch" aria-pressed="false" aria-label="Add light fixtures to enquiry"></button>
+        <button class="switch" aria-pressed="false" aria-label="Add light fixtures to enquiry"><span class="brk" aria-hidden="true"><span class="win"></span><span class="io"><span>I</span><span>O</span></span><span class="slot"></span><span class="lever"></span></span></button>
       </div>
       <div class="circuit" data-service="Additional sockets">
         <span class="no">CCT 04</span>
         <div><h3>Additional sockets</h3><p>Extra sockets where you need them — kitchens, home offices, bedrooms — fitted neatly, with no mess left behind.</p><span class="added">✓ Added to your enquiry</span></div>
         <span class="tag">Written estimate</span>
-        <button class="switch" aria-pressed="false" aria-label="Add additional sockets to enquiry"></button>
+        <button class="switch" aria-pressed="false" aria-label="Add additional sockets to enquiry"><span class="brk" aria-hidden="true"><span class="win"></span><span class="io"><span>I</span><span>O</span></span><span class="slot"></span><span class="lever"></span></span></button>
       </div>
       <div class="circuit" data-service="External lighting">
         <span class="no">CCT 05</span>
         <div><h3>External lighting</h3><p>Porch, garden and security lighting that makes the house welcoming after dark — fitted to last through Welsh weather.</p><span class="added">✓ Added to your enquiry</span></div>
         <span class="tag">Written estimate</span>
-        <button class="switch" aria-pressed="false" aria-label="Add external lighting to enquiry"></button>
+        <button class="switch" aria-pressed="false" aria-label="Add external lighting to enquiry"><span class="brk" aria-hidden="true"><span class="win"></span><span class="io"><span>I</span><span>O</span></span><span class="slot"></span><span class="lever"></span></span></button>
       </div>
       <div class="circuit" data-service="Power to garages &amp; sheds">
         <span class="no">CCT 06</span>
         <div><h3>Power to garages &amp; sheds</h3><p>Power run out to garages, sheds and garden rooms — plus fault-finding, fire alarms, and cooker and hob circuits.</p><span class="added">✓ Added to your enquiry</span></div>
         <span class="tag">Written estimate</span>
-        <button class="switch" aria-pressed="false" aria-label="Add power to garages and sheds to enquiry"></button>
+        <button class="switch" aria-pressed="false" aria-label="Add power to garages and sheds to enquiry"><span class="brk" aria-hidden="true"><span class="win"></span><span class="io"><span>I</span><span>O</span></span><span class="slot"></span><span class="lever"></span></span></button>
       </div>
       <div class="board-note"><span><b>No call-out charge.</b> Every job starts with a written estimate — time and materials agreed before work begins.</span><span>Itemised invoice within 24 hours of the work.</span></div>
     </div>
@@ -644,7 +678,7 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;back
 <section id="about">
   <div class="wrap mark-grid">
     <div class="rv">
-      <style>.teamJ-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:26px;max-width:760px}.teamJ-tile{margin:0;max-width:280px}.teamJ-tile img,.teamJ-ini{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:14px}.teamJ-ini{display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:700;letter-spacing:.06em;background:rgba(127,127,127,.18);border:1px solid rgba(127,127,127,.35)}.teamJ-tile figcaption{margin-top:10px}.teamJ-tile b{display:block;font-size:17px}.teamJ-tile span{display:block;font-size:13.5px;opacity:.75;margin-top:2px;line-height:1.45}</style><figure class="teamJ-tile" style="max-width:340px"><div class="teamJ-ini" aria-hidden="true">MW</div><figcaption><b>Mark Williams</b><span>Electrician · Williams Electrics, Cardiff since 2009.</span></figcaption></figure>
+      <figure class="mark-card"><div class="mc-top"><div class="mc-ini" aria-hidden="true">MW</div><figcaption><b>Mark Williams</b><span class="mc-role">Electrician · Williams Electrics, Cardiff since 2009.</span></figcaption></div><div class="mc-stats"><div><strong>5.0★</strong><span>95 reviews</span></div><div><strong>100%</strong><span>Recommended</span></div><div><strong>2009</strong><span>Established</span></div></div></figure>
     </div>
     <div class="rv rv-d1">
       <div class="kicker">The man behind the switchboard</div>
