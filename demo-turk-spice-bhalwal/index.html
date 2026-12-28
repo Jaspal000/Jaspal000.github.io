@@ -104,7 +104,7 @@ h1 .g{color:var(--green)}
 .slide-cat{grid-area:cat;justify-self:start;min-width:0;max-width:100%;overflow:hidden;text-overflow:ellipsis;font-size:12.5px;font-weight:900;color:#FFE9C9;border:2px solid rgba(232,160,32,.65);border-radius:99px;padding:5px 11px;white-space:nowrap}
 .slide-count{grid-area:count;font-weight:800;font-size:12.5px;color:#FFE9C9;background:rgba(255,248,238,.10);border-radius:99px;padding:6px 11px;direction:ltr;white-space:nowrap}
 .slide-nav{grid-area:nav;display:flex;gap:8px}
-#pauseSlide{position:absolute;top:10px;inset-inline-end:10px;z-index:5;width:44px;height:44px;border-radius:99px;background:rgba(29,14,7,.72);border:2px solid rgba(255,233,201,.65);color:#FFE9C9;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center}
+#pauseSlide{position:absolute;top:10px;inset-inline-start:10px;z-index:5;width:44px;height:44px;border-radius:99px;background:rgba(29,14,7,.72);border:2px solid rgba(255,233,201,.65);color:#FFE9C9;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .slide-nav button{width:44px;height:44px;border-radius:99px;background:rgba(255,248,238,.08);border:2px solid rgba(255,233,201,.45);color:#FFE9C9;font-size:20px;font-weight:900;display:flex;align-items:center;justify-content:center}
 .slide-name{grid-area:name;min-width:0;font-family:'Barlow Condensed';font-weight:800;font-size:clamp(28px,7.4vw,42px);line-height:1.02;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 [dir=rtl] .slide-name{font-family:'Noto Naskh Arabic';font-weight:700;font-size:clamp(25px,6.6vw,36px);line-height:1.5}
@@ -533,9 +533,9 @@ const ITEMS=[
   ur:'۲ زنگر برگر + ۱۰ ونگز + ۱ چکن شاورما + ۱ زنگر شاورما + آدھی چیز والی فرائز + آدھا پاستا + بڑا پیزا + ۱.۵ لیٹر مشروب (۱۵۰۰ ملی لیٹر)'},
  // shawarma & rolls
  {id:'ch-shawarma',cat:'shawarma',img:'ch-shawarma',name:'Chicken Shawarma',nameUr:'چکن شاورما',v:V.s140,
-  ru:'Grill kiya hua chicken, khaas sauce aur taaza salad — naram roll mein lapeta hua.',ur:'گرل کیا ہوا چکن، خاص ساس اور تازہ سلاد — نرم رول میں لپٹا ہوا۔'},
+  ru:'Grill kiya hua chicken, khaas sauce aur khaas sauce — naram roll mein lapeta hua.',ur:'گرل کیا ہوا چکن، خاص ساس اور تازہ سلاد — نرم رول میں لپٹا ہوا۔'},
  {id:'z-shawarma',cat:'shawarma',img:'z-shawarma',name:'Zinger Shawarma',nameUr:'زنگر شاورما',v:V.s190,
-  ru:'Karara zinger chicken, sauce aur salad ke saath bharpoor roll.',ur:'کرکرا زنگر چکن، ساس اور سلاد کے ساتھ بھرپور رول۔'},
+  ru:'Karara zinger chicken, sauce aur khaas sauce ke saath bharpoor roll.',ur:'کرکرا زنگر چکن، ساس اور سلاد کے ساتھ بھرپور رول۔'},
  {id:'ch-durum',cat:'shawarma',img:'ch-durum',name:'Chicken Turkish Durum',nameUr:'چکن ترکش دورم',v:one(180),
   ru:'Turkish andaaz ka durum — grill chicken, sauce aur salad.',ur:'ترکش انداز کا دورم — گرل چکن، ساس اور سلاد۔'},
  {id:'kebab-durum',cat:'shawarma',img:'kebab-durum',name:'Turkish Kebab Durum',nameUr:'ترکش کباب دورم',v:one(230),
@@ -546,7 +546,7 @@ const ITEMS=[
   ru:'Karara zinger chicken parat daar paratha roll mein.',ur:'کرکرا زنگر چکن پرت دار پراٹھا رول میں۔'},
  // burgers
  {id:'ch-burger',cat:'burgers',img:'ch-burger',name:'Chicken Burger',nameUr:'چکن برگر',v:one(200),
-  ru:'Grill kiya hua chicken fillet, taaza salad aur sauce — naram bun mein.',ur:'گرل کیا ہوا چکن فلے، تازہ سلاد اور ساس — نرم بن میں۔'},
+  ru:'Grill kiya hua chicken fillet, khaas sauce aur sauce — naram bun mein.',ur:'گرل کیا ہوا چکن فلے، تازہ سلاد اور ساس — نرم بن میں۔'},
  {id:'z-burger',cat:'burgers',img:'z-burger',name:'Zinger Burger',nameUr:'زنگر برگر',v:one(230),
   ru:'Karara zinger fillet, salad aur khaas sauce.',ur:'کرکرا زنگر فلے، سلاد اور خاص ساس۔'},
  {id:'turk-burger',cat:'burgers',img:'turk-burger',name:'Turk Special Burger',nameUr:'ترک خاص برگر',badge:'special',v:one(390),extra:{ru:'Izafi cheese ki parat',ur:'اضافی چیز کی پرت',price:80},
