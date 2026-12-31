@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaspal000.github.io/demo-twig-men-care-sharjah/sitemap.xml
